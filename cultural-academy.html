@@ -1,0 +1,878 @@
+<!DOCTYPE html>
+<html lang="bn" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ইউকা কালচারাল একাডেমি | সহশিক্ষা ও মেধার বিকাশ বনশ্রী, রামপুরা | UKA Cultural Academy Banasree</title>
+  <meta name="description" content="ইউকা কালচারাল একাডেমি - ক্বিরাত, নাশিদ, ক্যালিগ্রাফি, বিতর্ক, বিজ্ঞান মেলা ও সুস্থ সাংস্কৃতিক বিকাশ। বনশ্রী, রামপুরা ও আফতাবনগর এলাকার শিক্ষার্থীদের নৈতিক ও নান্দনিক চর্চাকেন্দ্র।">
+  <meta name="keywords" content="best school in banasree, best school in rampura, best school in aftab nagar, best school in khilgaon, top english medium school in banasree, top school in banasree dhaka, best islamic school in banasree, best hifz school in banasree, school admission 2027 banasree, uka school banasree, uka collegiate school, ইউকা কলেজিয়েট স্কুল, বনশ্রী সেরা স্কুল, রামপুরা সেরা স্কুল, আফতাবনগর সেরা স্কুল, খিলগাঁও সেরা স্কুল, বনশ্রী ইংলিশ ভার্সন স্কুল">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ukacollegiate.school/cultural-academy.html">
+  <meta property="og:title" content="ইউকা কালচারাল একাডেমি | মেধার বিকাশে শিল্প-সংস্কৃতি">
+  <meta property="og:description" content="“এসো সংস্কৃতির ছোঁয়ায়” — সুস্থ, সৃজনশীল ও মূল্যবোধনির্ভর সংস্কৃতিচর্চায় সংগীত, আবৃত্তি ও ক্যালিগ্রাফি বিভাগ।">
+  <meta property="og:image" content="uka school logo.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png?v=2028z1">
+  <link rel="apple-touch-icon" href="favicon.png?v=2028z1">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            uka: {
+              cyan: '#0891b2',
+              'cyan-dark': '#0e7490',
+              'cyan-deep': '#155e75',
+              navy: '#0f172a',
+              teal: '#0d9488',
+              gold: '#f59e0b',
+              'gold-dark': '#d97706',
+              surface: '#f8fafc',
+            }
+          },
+          fontFamily: {
+            bengali: ['"Hind Siliguri"', 'sans-serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Google Fonts: Hind Siliguri & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="css/style.css?v=2028s32">
+
+  <!-- Smooth, Graceful & Slow Scroll Sliding Animations (0.95s Clearly Observable Transition) -->
+  <style>
+    /* Homepage Signature Glass Clean Effect */
+    .glass-clean {
+      background: rgba(255, 255, 255, 0.78);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.7);
+      box-shadow: 0 10px 30px -10px rgba(8, 145, 178, 0.08);
+    }
+
+    .glass-card-light {
+      background: rgba(255, 255, 255, 0.88);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(224, 242, 254, 0.8);
+      box-shadow: 0 12px 32px -8px rgba(15, 23, 42, 0.06);
+    }
+
+    /* Graceful, Slower & Clearly Observable Scroll Transitions (0.95s Smooth Curve) */
+    .slide-in-left {
+      opacity: 0;
+      transform: translate3d(-48px, 0, 0);
+      transition: opacity 0.95s cubic-bezier(0.16, 1, 0.3, 1), transform 0.95s cubic-bezier(0.16, 1, 0.3, 1) !important;
+      will-change: opacity, transform;
+    }
+    .slide-in-right {
+      opacity: 0;
+      transform: translate3d(48px, 0, 0);
+      transition: opacity 0.95s cubic-bezier(0.16, 1, 0.3, 1), transform 0.95s cubic-bezier(0.16, 1, 0.3, 1) !important;
+      will-change: opacity, transform;
+    }
+    .slide-in-up {
+      opacity: 0;
+      transform: translate3d(0, 36px, 0);
+      transition: opacity 0.95s cubic-bezier(0.16, 1, 0.3, 1), transform 0.95s cubic-bezier(0.16, 1, 0.3, 1) !important;
+      will-change: opacity, transform;
+    }
+    .reveal-on-scroll,
+    .reveal-scale,
+    .reveal-from-left,
+    .reveal-from-right {
+      transition-duration: 0.95s !important;
+      transition-timing-function: cubic-bezier(0.16, 1, 0.3, 1) !important;
+    }
+
+    .slide-in-left.is-visible,
+    .slide-in-right.is-visible,
+    .slide-in-up.is-visible {
+      opacity: 1 !important;
+      transform: translate3d(0, 0, 0) !important;
+    }
+
+    /* Moving Objects Keyframes */
+    @keyframes cultFloatOrb1 {
+      0%, 100% { transform: translate(0px, 0px) scale(1); }
+      50% { transform: translate(24px, -20px) scale(1.08); }
+    }
+    @keyframes cultFloatOrb2 {
+      0%, 100% { transform: translate(0px, 0px) scale(1); }
+      50% { transform: translate(-20px, 22px) scale(1.06); }
+    }
+    @keyframes cultFloatOrb3 {
+      0%, 100% { transform: translate(0px, 0px) scale(1); }
+      50% { transform: translate(16px, 18px) scale(0.95); }
+    }
+    @keyframes cultFloatBadge {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-6px); }
+    }
+
+    .cult-orb-1 { animation: cultFloatOrb1 8s ease-in-out infinite; }
+    .cult-orb-2 { animation: cultFloatOrb2 10s ease-in-out infinite; }
+    .cult-orb-3 { animation: cultFloatOrb3 9s ease-in-out infinite; }
+    .cult-float-badge { animation: cultFloatBadge 4.5s ease-in-out infinite; }
+
+    /* Hover Lift & Zoom */
+    .hover-lift {
+      transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.3s ease;
+    }
+    .hover-lift:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 18px 36px -10px rgba(8, 145, 178, 0.16);
+      border-color: rgba(8, 145, 178, 0.35);
+    }
+
+    .img-zoom-box {
+      overflow: hidden;
+    }
+    .img-zoom-box img {
+      transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .img-zoom-box:hover img {
+      transform: scale(1.06);
+    }
+  </style>
+  <!-- Local SEO Geo Meta Tags (Targeting Banasree, Rampura, Aftab Nagar, Khilgaon) -->
+  <meta name="geo.region" content="BD-13">
+  <meta name="geo.placename" content="Banasree, Rampura, Aftab Nagar, Khilgaon, Dhaka">
+  <meta name="geo.position" content="23.7646;90.4357">
+  <meta name="ICBM" content="23.7646, 90.4357">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <link rel="canonical" href="https://ukacollegiate.school/cultural-academy.html ">
+
+  <!-- Comprehensive Local SEO & Educational Organization Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "School",
+    "@id": "https://ukacollegiate.school/#school",
+    "name": "ইউকা কলেজিয়েট স্কুল (UKA Collegiate School)",
+    "alternateName": [
+      "UKA Collegiate School Banasree",
+      "Best School in Banasree",
+      "Best School in Rampura",
+      "Best School in Aftab Nagar",
+      "Best School in Khilgaon",
+      "ইউকা স্কুল বনশ্রী"
+    ],
+    "url": "https://ukacollegiate.school",
+    "logo": "https://ukacollegiate.school/uka%20school%20logo.png",
+    "image": "https://ukacollegiate.school/uka%20school%20logo.png",
+    "description": "ইউকা কলেজিয়েট স্কুল (UKA Collegiate School) - বনশ্রী, রামপুরা, আফতাবনগর ও খিলগাঁও এলাকার সেরা আধুনিক ইসলামিক ও ইংলিশ ভার্সন স্কুল। প্লে থেকে ১০ম শ্রেণি ও হিফযুল কুরআন।",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "House: 12, Road: Avenue-8, Block: M, Banasree, Dhaka, Bangladesh, 1219",
+      "addressLocality": "Rampura, Dhaka",
+      "addressRegion": "Dhaka",
+      "postalCode": "1219",
+      "addressCountry": "BD"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 23.7646,
+      "longitude": 90.4357
+    },
+    "areaServed": [
+      {"@type": "Place", "name": "Banasree"},
+      {"@type": "Place", "name": "Rampura"},
+      {"@type": "Place", "name": "Aftab Nagar"},
+      {"@type": "Place", "name": "Khilgaon"},
+      {"@type": "Place", "name": "South Banasree"},
+      {"@type": "Place", "name": "Mahanagar Project"},
+      {"@type": "Place", "name": "Malibagh"},
+      {"@type": "Place", "name": "Badda"},
+      {"@type": "Place", "name": "Dhaka"}
+    ],
+    "telephone": "+8801844040404",
+    "email": "info@ukacollegiate.school",
+    "priceRange": "৳৳",
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Educational Programs",
+      "itemListElement": [
+        {"@type": "Offer", "itemOffered": {"@type": "Course", "name": "Play to Grade 10 English & Bangla Version"}},
+        {"@type": "Offer", "itemOffered": {"@type": "Course", "name": "Hifzul Quran with Modern Academic Schooling"}},
+        {"@type": "Offer", "itemOffered": {"@type": "Course", "name": "Daycare and Residential Hostel Facility"}}
+      ]
+    }
+  }
+  </script>
+
+</head>
+
+<body class="font-bengali bg-slate-50 text-slate-800 antialiased selection:bg-cyan-500 selection:text-white flex flex-col min-h-screen overflow-x-clip">
+
+  <!-- Mount point for dynamic Announcement Bar -->
+  <div id="top-announcement-root"></div>
+
+  <!-- Mount point for dynamic Navbar -->
+  <div id="navbar-root"></div>
+
+  <!-- Main Content -->
+  <main class="flex-grow">
+
+    <!-- ========================================================
+         HERO SECTION: ইউকা কালচারাল একাডেমি (Prospectus Page 46)
+         ======================================================== -->
+    <section class="relative bg-gradient-to-b from-cyan-50/80 via-sky-50/50 to-white text-slate-900 pt-7 sm:pt-9 pb-16 sm:pb-20 overflow-hidden border-b border-cyan-100/60">
+      
+      <!-- Background Ambient Glow & Soft Grid Pattern -->
+      <div class="absolute -top-20 -left-20 w-96 h-96 bg-cyan-300/25 rounded-full blur-3xl pointer-events-none cult-orb-1"></div>
+      <div class="absolute top-1/3 -right-20 w-96 h-96 bg-amber-300/20 rounded-full blur-3xl pointer-events-none cult-orb-2"></div>
+      <div class="absolute -bottom-20 left-1/3 w-80 h-80 bg-teal-300/20 rounded-full blur-3xl pointer-events-none cult-orb-3"></div>
+      <div class="absolute inset-0 bg-[radial-gradient(#0891b2_1px,transparent_1px)] [background-size:28px_28px] opacity-10 pointer-events-none"></div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        
+        <!-- Breadcrumb -->
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+          
+          <!-- Left Column: Hero Text & Badges (Slide-In-Left) -->
+          <div class="lg:col-span-7 space-y-5 text-left slide-in-left">
+            
+            <div class="flex flex-wrap items-center gap-2">
+              <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-cyan-100/90 border border-cyan-300/80 text-cyan-900 text-xs font-bold tracking-wide shadow-xs backdrop-blur-md">
+                <span class="w-2 h-2 rounded-full bg-cyan-600 animate-ping"></span>
+                <span class="cms-cultural-hero-badge">“এসো সংস্কৃতির ছোঁয়ায়”</span>
+              </div>
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 border border-amber-200 text-amber-800 shadow-2xs">
+                <span class="w-1.5 h-1.5 rounded-full bg-amber-500"></span>
+                <span>মেধার বিকাশে শিল্প-সংস্কৃতি</span>
+              </span>
+            </div>
+
+            <h1 class="text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-slate-900 leading-tight">
+              আপডেটেড নলেজ একাডেমি <br>
+              <span class="bg-gradient-to-r from-cyan-700 via-teal-600 to-cyan-800 bg-clip-text text-transparent cms-cultural-hero-title">
+                ইউকা কালচারাল একাডেমি — মেধার বিকাশে সুস্থ ও আদর্শিক শিল্প-সংস্কৃতি
+              </span>
+            </h1>
+
+            <!-- Slogan Card (Prospectus Page 46 Exact Slogan) -->
+            <div class="inline-block px-5 py-2.5 rounded-2xl glass-clean border border-cyan-200/80 shadow-sm cult-float-badge">
+              <p class="text-base sm:text-lg text-cyan-950 font-bold tracking-wide">
+                “<span class="cms-cultural-hero-slogan">এসো সংস্কৃতির ছোঁয়ায়</span>”
+              </p>
+            </div>
+
+            <!-- Exact Prospectus Page 46 Text -->
+            <p class="text-sm sm:text-base text-slate-600 leading-relaxed font-normal cms-cultural-hero-sub">
+              “এসো সংস্কৃতির ছোঁয়ায়” — এই অনুপ্রেরণাদায়ক স্লোগানকে ধারণ করে ইউকা কালচারাল একাডেমি সুস্থ, সৃজনশীল ও মূল্যবোধনির্ভর সংস্কৃতিচর্চার মাধ্যমে নতুন প্রজন্মের প্রতিভা বিকাশে নিরলসভাবে কাজ করে যাচ্ছে। আমাদের বিশ্বাস, পাঠ্যশিক্ষার পাশাপাশি শিল্প-সংস্কৃতির চর্চা একজন শিক্ষার্থীর আত্মবিশ্বাস, সৃজনশীলতা, নান্দনিক রুচি, নেতৃত্বের গুণাবলি এবং মানবিক মূল্যবোধ বিকাশে গুরুত্বপূর্ণ ভূমিকা পালন করে।
+            </p>
+
+            <!-- Action Buttons -->
+            <div class="flex flex-wrap items-center gap-3 pt-2">
+              <a href="#culturalVideos" class="px-6 py-3.5 rounded-2xl bg-gradient-to-r from-cyan-600 via-teal-600 to-cyan-700 hover:from-cyan-700 hover:to-teal-700 text-white font-extrabold text-xs sm:text-sm shadow-xl shadow-cyan-600/20 hover:-translate-y-1 transition-all duration-300 inline-flex items-center gap-2">
+                <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0-3.897.266-4.356 2.62-4.385 8.816.029 6.185.484 8.549 4.385 8.816 3.6.245 11.626.246 15.23 0 3.897-.266 4.356-2.62 4.385-8.816-.029-6.185-.484-8.549-4.385-8.816zm-10.615 12.816v-8l8 3.993-8 4.007z"/></svg>
+                <span>সাংস্কৃতিক ভিডিওসমূহ দেখুন ↘</span>
+              </a>
+              <a href="#culturalDepts" class="px-5 py-3.5 rounded-2xl bg-white hover:bg-slate-50 text-slate-800 font-bold text-xs sm:text-sm border border-slate-200 shadow-md hover:-translate-y-1 transition-all inline-flex items-center gap-1.5">
+                <span>বিভাগসমূহ ও কোর্স ↗</span>
+              </a>
+              <a href="tel:+8801407063430" class="px-4 py-3.5 rounded-2xl bg-cyan-50/80 hover:bg-cyan-100 text-cyan-800 font-bold text-xs sm:text-sm border border-cyan-200/80 transition-all inline-flex items-center gap-1.5">
+                <svg class="w-3.5 h-3.5 text-cyan-700" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                <span class="cms-cultural-helpline">01407063430</span>
+              </a>
+            </div>
+
+            <!-- Glass Stat Highlights (From Prospectus Page 46) -->
+            <div class="pt-4 grid grid-cols-3 gap-2.5 sm:gap-3 max-w-lg">
+              <div class="p-3.5 rounded-2xl glass-clean hover-lift text-center">
+                <div class="text-xl sm:text-2xl font-extrabold text-cyan-700 font-sans">৩টি</div>
+                <div class="text-[11px] text-slate-600 font-semibold">সৃজনশীল বিভাগ</div>
+              </div>
+              <div class="p-3.5 rounded-2xl glass-clean hover-lift text-center">
+                <div class="text-xl sm:text-2xl font-extrabold text-amber-600 font-sans">মৌলিক</div>
+                <div class="text-[11px] text-slate-600 font-semibold">গান, কবিতা ও চিত্রকর্ম</div>
+              </div>
+              <div class="p-3.5 rounded-2xl glass-clean hover-lift text-center">
+                <div class="text-xl sm:text-2xl font-extrabold text-teal-700 font-sans">জাতীয়</div>
+                <div class="text-[11px] text-slate-600 font-semibold">টিভি ও মঞ্চে সুযোগ</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Hero Visual Card (Slide-In-Right) -->
+          <div class="lg:col-span-5 relative slide-in-right">
+            
+            <!-- Moving Decorative Backdrop Elements -->
+            <div class="absolute -top-4 -right-4 w-28 h-28 bg-gradient-to-tr from-cyan-400 to-amber-300 rounded-3xl blur-xl opacity-40 cult-orb-2"></div>
+            <div class="absolute -bottom-4 -left-4 w-24 h-24 bg-gradient-to-br from-teal-400 to-cyan-500 rounded-3xl blur-xl opacity-40 cult-orb-1"></div>
+
+            <div class="rounded-3xl overflow-hidden glass-card-light p-2.5 shadow-2xl relative hover-lift">
+              <div class="rounded-2xl overflow-hidden h-72 sm:h-96 relative img-zoom-box group">
+                <img src="https://pub-cbb58afd409249cea8fad5b066187d44.r2.dev/cultural/UKA_Cultural_Academy_Hero_Nasheed_Choir.jpg" alt="Cultural Academy Hero" class="cms-cultural-hero-img w-full h-full object-cover">
+                
+                <div class="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-900/30 to-transparent flex flex-col justify-end p-5 text-left">
+                  <span class="px-3 py-1 rounded-xl text-xs font-bold bg-cyan-600 text-white w-fit shadow-md cms-cultural-hero-slogan">
+                    এসো সংস্কৃতির ছোঁয়ায়
+                  </span>
+                  <p class="text-xs text-white/90 mt-2 font-medium leading-relaxed">
+                    “শিল্প, সাহিত্য ও সংস্কৃতির মাধ্যমে দেশীয় ঐতিহ্যের প্রতি ভালোবাসায় সমৃদ্ধ এক আদর্শ প্রজন্ম।”
+                  </p>
+                  <div class="flex items-center gap-2 mt-2 pt-2 border-t border-white/20 text-[11px] text-cyan-200">
+                    <span>সংগীত বিভাগ</span>
+                    <span>•</span>
+                    <span>আবৃত্তি ও উপস্থাপনা</span>
+                    <span>•</span>
+                    <span>চিত্রাঙ্কন ও ক্যালিগ্রাফি</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Floating Badge: Moving Object (Clean Professional Design) -->
+            <div class="absolute -bottom-5 -right-3 hidden sm:flex items-center gap-3 px-4 py-2.5 rounded-2xl glass-clean border border-cyan-200 shadow-xl text-xs font-bold text-slate-800 cult-float-badge">
+              <div class="w-8 h-8 rounded-xl bg-cyan-50 text-cyan-700 flex items-center justify-center font-bold shadow-2xs border border-cyan-200">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+              </div>
+              <div>
+                <div class="text-[10px] text-slate-500 font-normal">জাতীয় পর্যায়ের</div>
+                <div class="text-xs font-bold text-cyan-900">দক্ষ প্রশিক্ষকবৃন্দ</div>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ========================================================
+         SECTION 1 (RIGHT AFTER HERO): কালচারাল ইউটিউব ভিডিও শোকেস
+         (Prospectus Pages 46-47 — ৪টি ভিডিও পরিবেশনা)
+         ======================================================== -->
+    <section id="culturalVideos" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 relative">
+      
+      <div class="text-center max-w-3xl mx-auto mb-12 space-y-3 reveal-on-scroll">
+        <span class="px-3.5 py-1 rounded-full text-xs font-bold bg-cyan-100 text-cyan-900 border border-cyan-200 shadow-2xs">
+          ভিডিও চিত্রশালা ও মঞ্চ পরিবেশনা
+        </span>
+        <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-slate-900">
+          ইউকা কালচারাল একাডেমির মনোজ্ঞ ভিডিও পরিবেশনা
+        </h2>
+        <div class="w-20 h-1 bg-gradient-to-r from-cyan-500 to-amber-500 mx-auto rounded-full"></div>
+        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+          “একাডেমির উদ্যোগে নিয়মিত অডিও ও ভিডিও গান নির্মাণ করা হয় এবং যোগ্য শিক্ষার্থীরা দেশের বিভিন্ন সাংস্কৃতিক অনুষ্ঠান ও টেলিভিশন চ্যানেলে অংশগ্রহণের সুযোগ লাভ করে।” 
+        </p>
+      </div>
+
+      <!-- 4 Responsive 16:9 Video Cards in 2x2 Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-stretch">
+        
+        <!-- Video 1: Music (Slide-In-Left) -->
+        <div class="p-5 sm:p-6 rounded-3xl glass-clean hover-lift space-y-4 text-left slide-in-left group border border-cyan-200/70 shadow-lg flex flex-col justify-between">
+          <div class="space-y-4">
+            <div class="relative w-full aspect-video rounded-2xl overflow-hidden bg-slate-900 shadow-md border border-slate-200/60">
+              <iframe class="cms-cultural-video-1-iframe w-full h-full" src="https://www.youtube.com/embed/M7lc1UVf-VE?rel=0&modestbranding=1" title="ইউকা কালচারাল একাডেমি ভিডিও ০১" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+            </div>
+            <div class="space-y-1.5">
+              <div class="flex items-center justify-between gap-2">
+                <span class="px-2.5 py-0.5 rounded-md text-[11px] font-bold bg-cyan-50 text-cyan-800 border border-cyan-200 cms-cultural-video-1-badge">
+                  সংগীত বিভাগ
+                </span>
+                <span class="text-[11px] text-slate-400 font-sans font-medium">ইউটিউব পরিবেশনা</span>
+              </div>
+              <h3 class="text-base sm:text-lg font-bold text-slate-900 group-hover:text-cyan-700 transition-colors cms-cultural-video-1-title">
+                সংগীত প্রশিক্ষণ — দেশাত্মবোধক, ইসলামী ও মৌলিক গান
+              </h3>
+              <p class="text-xs text-slate-600 leading-relaxed cms-cultural-video-1-sub">
+                কণ্ঠের সঠিক পরিচর্যা, তাল-লয়, সুরের শুদ্ধতা ও মঞ্চ পরিবেশনা।
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Video 2: Recitation (Slide-In-Right) -->
+        <div class="p-5 sm:p-6 rounded-3xl glass-clean hover-lift space-y-4 text-left slide-in-right group border border-cyan-200/70 shadow-lg flex flex-col justify-between">
+          <div class="space-y-4">
+            <div class="relative w-full aspect-video rounded-2xl overflow-hidden bg-slate-900 shadow-md border border-slate-200/60">
+              <iframe class="cms-cultural-video-2-iframe w-full h-full" src="https://www.youtube.com/embed/dQw4w9WgXcQ?rel=0&modestbranding=1" title="ইউকা কালচারাল একাডেমি ভিডিও ০২" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+            </div>
+            <div class="space-y-1.5">
+              <div class="flex items-center justify-between gap-2">
+                <span class="px-2.5 py-0.5 rounded-md text-[11px] font-bold bg-teal-50 text-teal-800 border border-teal-200 cms-cultural-video-2-badge">
+                  আবৃত্তি ও উপস্থাপনা
+                </span>
+                <span class="text-[11px] text-slate-400 font-sans font-medium">ইউটিউব পরিবেশনা</span>
+              </div>
+              <h3 class="text-base sm:text-lg font-bold text-slate-900 group-hover:text-teal-700 transition-colors cms-cultural-video-2-title">
+                আবৃত্তি ও উপস্থাপনা কর্মশালা — শুদ্ধ বাচনভঙ্গি ও সঞ্চালনা
+              </h3>
+              <p class="text-xs text-slate-600 leading-relaxed cms-cultural-video-2-sub">
+                উচ্চারণের শুদ্ধতা, কণ্ঠস্বরের নিয়ন্ত্রণ ও যোগাযোগ দক্ষতা উন্নয়ন।
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Video 3: Art & Calligraphy (Slide-In-Left) -->
+        <div class="p-5 sm:p-6 rounded-3xl glass-clean hover-lift space-y-4 text-left slide-in-left group border border-cyan-200/70 shadow-lg flex flex-col justify-between">
+          <div class="space-y-4">
+            <div class="relative w-full aspect-video rounded-2xl overflow-hidden bg-slate-900 shadow-md border border-slate-200/60">
+              <iframe class="cms-cultural-video-3-iframe w-full h-full" src="https://www.youtube.com/embed/L_LUpnjgPso?rel=0&modestbranding=1" title="ইউকা কালচারাল একাডেমি ভিডিও ০৩" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+            </div>
+            <div class="space-y-1.5">
+              <div class="flex items-center justify-between gap-2">
+                <span class="px-2.5 py-0.5 rounded-md text-[11px] font-bold bg-amber-50 text-amber-800 border border-amber-200 cms-cultural-video-3-badge">
+                  চিত্রাঙ্কন ও ক্যালিগ্রাফি
+                </span>
+                <span class="text-[11px] text-slate-400 font-sans font-medium">ইউটিউব পরিবেশনা</span>
+              </div>
+              <h3 class="text-base sm:text-lg font-bold text-slate-900 group-hover:text-amber-700 transition-colors cms-cultural-video-3-title">
+                চিত্রাঙ্কন ও ক্যালিগ্রাফি প্রদর্শনী — সৃজনশীল শিল্পকর্ম
+              </h3>
+              <p class="text-xs text-slate-600 leading-relaxed cms-cultural-video-3-sub">
+                পেন্সিল স্কেচ, জলরং এবং বাংলা, আরবি ও ইংরেজি ক্যালিগ্রাফির নান্দনিক রীতি।
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Video 4: Stage & Media Platform (Slide-In-Right) -->
+        <div class="p-5 sm:p-6 rounded-3xl glass-clean hover-lift space-y-4 text-left slide-in-right group border border-cyan-200/70 shadow-lg flex flex-col justify-between">
+          <div class="space-y-4">
+            <div class="relative w-full aspect-video rounded-2xl overflow-hidden bg-slate-900 shadow-md border border-slate-200/60">
+              <iframe class="cms-cultural-video-4-iframe w-full h-full" src="https://www.youtube.com/embed/ZbZSe6N_BXs?rel=0&modestbranding=1" title="ইউকা কালচারাল একাডেমি ভিডিও ০৪" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+            </div>
+            <div class="space-y-1.5">
+              <div class="flex items-center justify-between gap-2">
+                <span class="px-2.5 py-0.5 rounded-md text-[11px] font-bold bg-indigo-50 text-indigo-800 border border-indigo-200 cms-cultural-video-4-badge">
+                  মঞ্চ ও মিডিয়া প্ল্যাটফর্ম
+                </span>
+                <span class="text-[11px] text-slate-400 font-sans font-medium">ইউটিউব পরিবেশনা</span>
+              </div>
+              <h3 class="text-base sm:text-lg font-bold text-slate-900 group-hover:text-cyan-700 transition-colors cms-cultural-video-4-title">
+                জাতীয় মঞ্চ ও টেলিভিশন চ্যানেলে শিক্ষার্থীদের পরিবেশনা
+              </h3>
+              <p class="text-xs text-slate-600 leading-relaxed cms-cultural-video-4-sub">
+                দেশের বিভিন্ন সাংস্কৃতিক অনুষ্ঠান, বিতর্ক ও বিশেষ মঞ্চে অংশগ্রহণ।
+              </p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- ========================================================
+         SECTION 2: ৩টি প্রধান সৃজনশীল বিভাগ (Prospectus Pages 46-47)
+         ======================================================== -->
+    <section id="culturalDepts" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 relative bg-slate-50/50 border-t border-slate-200/60">
+      
+      <!-- Section Header (Reveal-on-Scroll) -->
+      <div class="text-center max-w-3xl mx-auto mb-12 space-y-3 reveal-on-scroll">
+        <span class="px-3.5 py-1 rounded-full text-xs font-bold bg-cyan-100 text-cyan-900 border border-cyan-200 shadow-2xs">
+          সৃজনশীল পাঠ্যক্রম
+        </span>
+        <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-slate-900">
+          ইউকা কালচারাল একাডেমির ৩টি প্রধান বিভাগ
+        </h2>
+        <div class="w-20 h-1 bg-gradient-to-r from-cyan-500 to-amber-500 mx-auto rounded-full"></div>
+        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+          প্রতিটি বিভাগে রয়েছেন নিজ নিজ ক্ষেত্রে অভিজ্ঞ, স্বনামধন্য ও জাতীয় পর্যায়ের প্রশিক্ষকবৃন্দ।
+        </p>
+      </div>
+
+      <!-- 3 Department Cards Grid with Slower Smooth Scroll Sliding Animations -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8 items-stretch">
+        
+        <!-- Dept 1: Music (Slide-In-Left) -->
+        <div class="p-6 rounded-3xl glass-clean hover-lift space-y-4 text-left flex flex-col justify-between slide-in-left group">
+          <div class="space-y-4">
+            <div class="h-48 rounded-2xl overflow-hidden bg-slate-100 relative img-zoom-box border border-slate-200/70 shadow-sm">
+              <img src="https://pub-cbb58afd409249cea8fad5b066187d44.r2.dev/cultural/UKA_Cultural_Academy_Music_Nasheed_Choir.jpg" alt="Music Department" class="cms-cultural-dept1-img w-full h-full object-cover">
+              <span class="absolute top-3 left-3 px-3 py-1 rounded-full text-[11px] font-bold bg-cyan-900/80 text-white backdrop-blur-md shadow-sm">
+                বিভাগ ০১
+              </span>
+            </div>
+
+            <div class="space-y-2">
+              <h3 class="text-lg sm:text-xl font-bold text-slate-900 group-hover:text-cyan-700 transition-colors cms-cultural-dept1-name">
+                ১. সংগীত বিভাগ
+              </h3>
+              <!-- Exact Prospectus Page 46 Paragraph 2 -->
+              <p class="text-xs sm:text-sm text-slate-600 leading-relaxed cms-cultural-dept1-desc">
+                ইউকা কালচারাল একাডেমির সংগীত বিভাগে দেশাত্মবোধক, ইসলামী, লোকসংগীত, আধুনিক ও মৌলিক গানের ওপর তাত্ত্বিক ও ব্যবহারিক প্রশিক্ষণ প্রদান করা হয়। শিক্ষার্থীদের কণ্ঠের সঠিক পরিচর্যা, তাল-লয়, সুরের শুদ্ধতা, মঞ্চে পরিবেশনা এবং আত্মবিশ্বাস বৃদ্ধির ওপর বিশেষ গুরুত্ব দেওয়া হয়।
+              </p>
+            </div>
+
+            <ul class="text-xs text-slate-600 space-y-2 pt-3 border-t border-slate-200/70">
+              <li class="flex items-center gap-2">
+                <span class="w-1.5 h-1.5 rounded-full bg-cyan-600 shrink-0"></span>
+                <span>দেশাত্মবোধক, ইসলামী, লোকসংগীত ও মৌলিক গান</span>
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="w-1.5 h-1.5 rounded-full bg-cyan-600 shrink-0"></span>
+                <span>কণ্ঠের সঠিক পরিচর্যা, তাল-লয় ও সুরের শুদ্ধতা</span>
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="w-1.5 h-1.5 rounded-full bg-cyan-600 shrink-0"></span>
+                <span>নিয়মিত অডিও-ভিডিও গান ও টেলিভিশন চ্যানেলে সুযোগ</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="pt-4 border-t border-slate-100">
+            <span class="inline-block px-3.5 py-1.5 rounded-xl bg-cyan-50 border border-cyan-200 text-xs font-bold text-cyan-800 cms-cultural-dept1-course">
+              ১. সংগীত কোর্স
+            </span>
+          </div>
+        </div>
+
+        <!-- Dept 2: Recitation & Anchoring (Slide-In-Up) -->
+        <div class="p-6 rounded-3xl glass-clean hover-lift space-y-4 text-left flex flex-col justify-between slide-in-up group delay-100">
+          <div class="space-y-4">
+            <div class="h-48 rounded-2xl overflow-hidden bg-slate-100 relative img-zoom-box border border-slate-200/70 shadow-sm">
+              <img src="https://pub-cbb58afd409249cea8fad5b066187d44.r2.dev/cultural/UKA_Cultural_Academy_English_Extempore_Speech.jpg" alt="Recitation Department" class="cms-cultural-dept2-img w-full h-full object-cover">
+              <span class="absolute top-3 left-3 px-3 py-1 rounded-full text-[11px] font-bold bg-teal-900/80 text-white backdrop-blur-md shadow-sm">
+                বিভাগ ০২
+              </span>
+            </div>
+
+            <div class="space-y-2">
+              <h3 class="text-lg sm:text-xl font-bold text-slate-900 group-hover:text-teal-700 transition-colors cms-cultural-dept2-name">
+                ২. আবৃত্তি ও উপস্থাপনা বিভাগ
+              </h3>
+              <!-- Exact Prospectus Page 46 Paragraph 3 -->
+              <p class="text-xs sm:text-sm text-slate-600 leading-relaxed cms-cultural-dept2-desc">
+                আবৃত্তি ও উপস্থাপনা বিভাগে উচ্চারণের শুদ্ধতা, কণ্ঠস্বরের নিয়ন্ত্রণ, বাচনভঙ্গি, মঞ্চ উপস্থাপনা, সংবাদ পাঠ, সঞ্চালনা, বক্তৃতা এবং যোগাযোগ দক্ষতা উন্নয়নের প্রশিক্ষণ প্রদান করা হয়। নিয়মিত কর্মশালা, মঞ্চচর্চা এবং প্রতিযোগিতার মাধ্যমে শিক্ষার্থীদের দক্ষতা বিকাশ করা হয়।
+              </p>
+            </div>
+
+            <ul class="text-xs text-slate-600 space-y-2 pt-3 border-t border-slate-200/70">
+              <li class="flex items-center gap-2">
+                <span class="w-1.5 h-1.5 rounded-full bg-teal-600 shrink-0"></span>
+                <span>উচ্চারণের শুদ্ধতা, কণ্ঠস্বরের নিয়ন্ত্রণ ও বাচনভঙ্গি</span>
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="w-1.5 h-1.5 rounded-full bg-teal-600 shrink-0"></span>
+                <span>সংবাদ পাঠ, সঞ্চালনা, বক্তৃতা ও বিতর্ক প্রস্তুতি</span>
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="w-1.5 h-1.5 rounded-full bg-teal-600 shrink-0"></span>
+                <span>নিয়মিত কর্মশালা, মুক্ত মঞ্চচর্চা ও টিভি উপস্থাপনা</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="pt-4 border-t border-slate-100">
+            <span class="inline-block px-3.5 py-1.5 rounded-xl bg-teal-50 border border-teal-200 text-xs font-bold text-teal-800 cms-cultural-dept2-course">
+              ২. আবৃত্তি ও উপস্থাপনা কোর্স
+            </span>
+          </div>
+        </div>
+
+        <!-- Dept 3: Art & Calligraphy (Slide-In-Right) -->
+        <div class="p-6 rounded-3xl glass-clean hover-lift space-y-4 text-left flex flex-col justify-between slide-in-right group delay-200">
+          <div class="space-y-4">
+            <div class="h-48 rounded-2xl overflow-hidden bg-slate-100 relative img-zoom-box border border-slate-200/70 shadow-sm">
+              <img src="https://pub-cbb58afd409249cea8fad5b066187d44.r2.dev/cultural/UKA_Cultural_Academy_Arabic_Calligraphy_Art.jpg" alt="Art & Calligraphy" class="cms-cultural-dept3-img w-full h-full object-cover">
+              <span class="absolute top-3 left-3 px-3 py-1 rounded-full text-[11px] font-bold bg-amber-900/80 text-white backdrop-blur-md shadow-sm">
+                বিভাগ ০৩
+              </span>
+            </div>
+
+            <div class="space-y-2">
+              <h3 class="text-lg sm:text-xl font-bold text-slate-900 group-hover:text-amber-700 transition-colors cms-cultural-dept3-name">
+                ৩. চিত্রাঙ্কন ও ক্যালিগ্রাফি বিভাগ
+              </h3>
+              <!-- Exact Prospectus Page 46 Paragraph 4 & Page 47 Paragraph 1 -->
+              <p class="text-xs sm:text-sm text-slate-600 leading-relaxed cms-cultural-dept3-desc">
+                চিত্রাঙ্কন বিভাগে শিক্ষার্থীদের কল্পনাশক্তি, নান্দনিক বোধ এবং সৃজনশীল প্রকাশের বিকাশে গুরুত্ব দেওয়া হয়। পেন্সিল স্কেচ, জলরং, প্যাস্টেল, অ্যাক্রেলিক চিত্রাঙ্কন এবং ক্যালিগ্রাফি বিভাগে বাংলা, আরবি ও ইংরেজি ক্যালিগ্রাফির নান্দনিক রীতি, অক্ষরের সৌন্দর্য ও সৃজনশীল অলংকরণ বিষয়ে প্রশিক্ষণ প্রদান করা হয়।
+              </p>
+            </div>
+
+            <ul class="text-xs text-slate-600 space-y-2 pt-3 border-t border-slate-200/70">
+              <li class="flex items-center gap-2">
+                <span class="w-1.5 h-1.5 rounded-full bg-amber-600 shrink-0"></span>
+                <span>পেন্সিল স্কেচ, জলরং, প্যাস্টেল ও অ্যাক্রেলিক চিত্রাঙ্কন</span>
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="w-1.5 h-1.5 rounded-full bg-amber-600 shrink-0"></span>
+                <span>বাংলা, আরবি ও ইংরেজি ক্যালিগ্রাফির নান্দনিক রীতি</span>
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="w-1.5 h-1.5 rounded-full bg-amber-600 shrink-0"></span>
+                <span>জাতীয় ও আন্তর্জাতিক চিত্রাঙ্কন প্রতিযোগিতা ও প্রদর্শনী</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="pt-4 border-t border-slate-100">
+            <span class="inline-block px-3.5 py-1.5 rounded-xl bg-amber-50 border border-amber-200 text-xs font-bold text-amber-800 cms-cultural-dept3-course">
+              ৩. চিত্রাঙ্কন ও ক্যালিগ্রাফি কোর্স
+            </span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ========================================================
+         SECTION 3: জাতীয় মঞ্চ ও মিডিয়া পারফরম্যান্স (Prospectus Page 47)
+         ======================================================== -->
+    <section class="bg-gradient-to-b from-cyan-50/60 via-white to-slate-50 py-16 border-y border-cyan-100/70 relative overflow-hidden">
+      
+      <!-- Moving Ambient Orbs -->
+      <div class="absolute -top-16 -left-16 w-80 h-80 bg-cyan-200/30 rounded-full blur-3xl pointer-events-none cult-orb-1"></div>
+      <div class="absolute -bottom-16 -right-16 w-80 h-80 bg-amber-200/30 rounded-full blur-3xl pointer-events-none cult-orb-2"></div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        
+        <div class="p-8 sm:p-10 rounded-3xl glass-clean border border-cyan-200/70 shadow-xl grid grid-cols-1 lg:grid-cols-12 gap-8 items-center text-left">
+          
+          <!-- Left Content (Slide-In-Left) -->
+          <div class="lg:col-span-7 space-y-5 slide-in-left">
+            <span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full text-xs font-bold bg-cyan-100 text-cyan-900 border border-cyan-200 cms-cultural-stage-badge">
+              জাতীয় প্ল্যাটফর্ম ও মিডিয়া পারফরম্যান্স
+            </span>
+            <h3 class="text-2xl sm:text-3xl font-extrabold text-slate-900 leading-snug cms-cultural-stage-title">
+              টেলিভিশন চ্যানেল, প্রদর্শনী ও জাতীয় প্রতিযোগিতায় অংশগ্রহণ
+            </h3>
+            <!-- Exact Prospectus Page 47 Paragraph 3 & 4 -->
+            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed cms-cultural-stage-desc">
+              প্রতিটি বিভাগে রয়েছেন নিজ নিজ ক্ষেত্রে অভিজ্ঞ, স্বনামধন্য ও জাতীয় পর্যায়ের প্রশিক্ষকবৃন্দ, যারা আন্তরিকতা ও পেশাদারিত্বের সঙ্গে শিক্ষার্থীদের প্রতিভা বিকাশে দিকনির্দেশনা প্রদান করেন। প্রশিক্ষণের পাশাপাশি মেধাবী শিক্ষার্থীদের দেশের বিভিন্ন টেলিভিশন চ্যানেল, সাংস্কৃতিক অনুষ্ঠান, জাতীয় প্রতিযোগিতা এবং বিশেষ মঞ্চে অংশগ্রহণের সুযোগ করে দিতে ইউকা কালচারাল একাডেমি নিয়মিতভাবে কাজ করে যাচ্ছে।
+            </p>
+
+            <div class="p-4 rounded-2xl bg-cyan-50/70 border border-cyan-200/60">
+              <p class="text-xs sm:text-sm text-cyan-950 font-medium leading-relaxed italic">
+                “ইউকা কালচারাল একাডেমির লক্ষ্য শুধু একজন দক্ষ শিল্পী গড়ে তোলা নয়, বরং শিল্প, সাহিত্য ও সংস্কৃতির মাধ্যমে নৈতিকতা, সৃজনশীলতা, আত্মবিশ্বাস এবং দেশীয় সাংস্কৃতিক ঐতিহ্যের প্রতি ভালোবাসায় সমৃদ্ধ একটি আদর্শ প্রজন্ম গড়ে তোলা।” 
+              </p>
+            </div>
+
+            <div class="grid grid-cols-3 gap-3 pt-1">
+              <div class="text-center p-3.5 rounded-2xl bg-white/90 border border-cyan-100 shadow-xs hover-lift">
+                <div class="text-xl sm:text-2xl font-extrabold text-cyan-800 font-sans">১০+</div>
+                <div class="text-[11px] text-slate-600 font-semibold">মৌলিক গান প্রযোজনা</div>
+              </div>
+              <div class="text-center p-3.5 rounded-2xl bg-white/90 border border-teal-100 shadow-xs hover-lift">
+                <div class="text-xl sm:text-2xl font-extrabold text-teal-800 font-sans">৫০+</div>
+                <div class="text-[11px] text-slate-600 font-semibold">মঞ্চ ও টিভি পরিবেশনা</div>
+              </div>
+              <div class="text-center p-3.5 rounded-2xl bg-white/90 border border-amber-100 shadow-xs hover-lift">
+                <div class="text-xl sm:text-2xl font-extrabold text-amber-700 font-sans">জাতীয়</div>
+                <div class="text-[11px] text-slate-600 font-semibold">পুরস্কার ও স্বীকৃতি</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Stage Visual (Slide-In-Right) -->
+          <div class="lg:col-span-5 slide-in-right">
+            <div class="rounded-2xl overflow-hidden border-2 border-cyan-200/80 shadow-2xl h-64 sm:h-80 bg-slate-100 relative img-zoom-box group hover-lift">
+              <img src="https://pub-cbb58afd409249cea8fad5b066187d44.r2.dev/cultural/UKA_Cultural_Academy_Television_GTV_Broadcast.jpg" alt="Stage Performance" class="cms-cultural-stage-img w-full h-full object-cover">
+              <div class="absolute inset-0 bg-gradient-to-t from-slate-950/75 via-transparent to-transparent flex items-end p-4">
+                <span class="text-xs font-bold text-white bg-slate-900/80 backdrop-blur-md px-3.5 py-1.5 rounded-xl border border-white/20">
+                  ইউকা কালচারাল ফেস্টিভ্যাল ও মঞ্চ পরিবেশনা
+                </span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ========================================================
+         SECTION 4: কালচারাল ফটো গ্যালারি ও শিক্ষার্থী পরিবেশনা (Glass Clean 4-Card Showcase)
+         ======================================================== -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 bg-slate-50/60 border-t border-slate-200/60">
+      
+      <div class="text-center max-w-3xl mx-auto mb-12 space-y-3 reveal-on-scroll">
+        <span class="px-3.5 py-1 rounded-full text-xs font-bold bg-amber-100 text-amber-900 border border-amber-200 shadow-2xs">
+          শিক্ষার্থী অর্জন ও গ্যালারি
+        </span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">
+          শিল্প-সংস্কৃতি চর্চার প্রামাণ্য চিত্রশালা
+        </h2>
+        <div class="w-16 h-1 bg-cyan-500 mx-auto rounded-full"></div>
+        <p class="text-xs sm:text-sm text-slate-600">
+          ক্লাসরুম থেকে শুরু করে অডিটোরিয়াম ও জাতীয় টেলিভিশনে আমাদের শিক্ষার্থীদের মনোজ্ঞ পরিবেশনা।
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        
+        <!-- Gal Photo 1 (Slide-In-Left) -->
+        <div class="p-3.5 rounded-2xl glass-clean hover-lift space-y-3 text-left slide-in-left group">
+          <div class="h-44 rounded-xl overflow-hidden bg-slate-100 relative img-zoom-box border border-slate-200">
+            <img src="https://pub-cbb58afd409249cea8fad5b066187d44.r2.dev/cultural/UKA_Cultural_Academy_Hero_Nasheed_Choir.jpg" alt="Cultural Gallery 1" class="cms-cultural-gal-1-img w-full h-full object-cover">
+            <span class="absolute top-2 left-2 px-2.5 py-0.5 rounded-md text-[10px] font-bold bg-cyan-900/80 text-white backdrop-blur-sm cms-cultural-gal-1-badge">
+              সংগীত একাডেমি
+            </span>
+          </div>
+          <div>
+            <h4 class="text-xs font-bold text-slate-900 group-hover:text-cyan-700 transition-colors cms-cultural-gal-1-title">
+              মৌলিক সুর ও সংগীতে দীক্ষা
+            </h4>
+            <p class="text-[11px] text-slate-500 mt-0.5">স্বরসাধন ও আধুনিক সাউন্ড সিস্টেম</p>
+          </div>
+        </div>
+
+        <!-- Gal Photo 2 (Slide-In-Up Delay-100) -->
+        <div class="p-3.5 rounded-2xl glass-clean hover-lift space-y-3 text-left slide-in-up delay-100 group">
+          <div class="h-44 rounded-xl overflow-hidden bg-slate-100 relative img-zoom-box border border-slate-200">
+            <img src="https://pub-cbb58afd409249cea8fad5b066187d44.r2.dev/cultural/UKA_Cultural_Academy_Recitation_Cadet_Mic.jpg" alt="Cultural Gallery 2" class="cms-cultural-gal-2-img w-full h-full object-cover">
+            <span class="absolute top-2 left-2 px-2.5 py-0.5 rounded-md text-[10px] font-bold bg-teal-900/80 text-white backdrop-blur-sm cms-cultural-gal-2-badge">
+              আবৃত্তি ও বাচন
+            </span>
+          </div>
+          <div>
+            <h4 class="text-xs font-bold text-slate-900 group-hover:text-teal-700 transition-colors cms-cultural-gal-2-title">
+              মঞ্চে বাচনভঙ্গি ও আবৃত্তি চর্চা
+            </h4>
+            <p class="text-[11px] text-slate-500 mt-0.5">শব্দোচ্চারণ ও মঞ্চ আত্মবিশ্বাস</p>
+          </div>
+        </div>
+
+        <!-- Gal Photo 3 (Slide-In-Up Delay-200) -->
+        <div class="p-3.5 rounded-2xl glass-clean hover-lift space-y-3 text-left slide-in-up delay-200 group">
+          <div class="h-44 rounded-xl overflow-hidden bg-slate-100 relative img-zoom-box border border-slate-200">
+            <img src="https://pub-cbb58afd409249cea8fad5b066187d44.r2.dev/cultural/UKA_Cultural_Academy_Arabic_Calligraphy_Art.jpg" alt="Cultural Gallery 3" class="cms-cultural-gal-3-img w-full h-full object-cover">
+            <span class="absolute top-2 left-2 px-2.5 py-0.5 rounded-md text-[10px] font-bold bg-amber-900/80 text-white backdrop-blur-sm cms-cultural-gal-3-badge">
+              চারুকলা ও ক্যালিগ্রাফি
+            </span>
+          </div>
+          <div>
+            <h4 class="text-xs font-bold text-slate-900 group-hover:text-amber-700 transition-colors cms-cultural-gal-3-title">
+              চিত্রাঙ্কন ও আরবি ক্যালিগ্রাফি
+            </h4>
+            <p class="text-[11px] text-slate-500 mt-0.5">রংতুলির আঁচড়ে নান্দনিক সৃষ্টিশীলতা</p>
+          </div>
+        </div>
+
+        <!-- Gal Photo 4 (Slide-In-Right Delay-300) -->
+        <div class="p-3.5 rounded-2xl glass-clean hover-lift space-y-3 text-left slide-in-right delay-300 group">
+          <div class="h-44 rounded-xl overflow-hidden bg-slate-100 relative img-zoom-box border border-slate-200">
+            <img src="https://pub-cbb58afd409249cea8fad5b066187d44.r2.dev/cultural/UKA_Cultural_Academy_Qirat_Nasheed_Solo.jpg" alt="Cultural Gallery 4" class="cms-cultural-gal-4-img w-full h-full object-cover">
+            <span class="absolute top-2 left-2 px-2.5 py-0.5 rounded-md text-[10px] font-bold bg-indigo-900/80 text-white backdrop-blur-sm cms-cultural-gal-4-badge">
+              মঞ্চ পরিবেশনা
+            </span>
+          </div>
+          <div>
+            <h4 class="text-xs font-bold text-slate-900 group-hover:text-cyan-700 transition-colors cms-cultural-gal-4-title">
+              জাতীয় মঞ্চ ও পুরস্কার বিতরণী
+            </h4>
+            <p class="text-[11px] text-slate-500 mt-0.5">প্রতিভা অন্বেষণ ও মেধার স্বীকৃতি</p>
+          </div>
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- ========================================================
+         SECTION 5: যোগাযোগ ও একাডেমি রেজিস্ট্রেশন CTA (Slide-In-Up)
+         ======================================================== -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+      <div class="p-8 sm:p-10 rounded-3xl bg-gradient-to-r from-slate-900 via-cyan-950 to-slate-900 text-white shadow-2xl relative overflow-hidden flex flex-col md:flex-row md:items-center justify-between gap-6 slide-in-up">
+        
+        <!-- Decorative Ambient Orbs -->
+        <div class="absolute -top-12 -left-12 w-64 h-64 bg-cyan-500/20 rounded-full blur-2xl pointer-events-none cult-orb-1"></div>
+        <div class="absolute -bottom-12 -right-12 w-64 h-64 bg-amber-500/15 rounded-full blur-2xl pointer-events-none cult-orb-2"></div>
+
+        <div class="space-y-2 max-w-xl text-left relative z-10">
+          <span class="inline-block px-3 py-1 rounded-full text-xs font-bold bg-cyan-500/20 border border-cyan-400/30 text-cyan-300">
+            ভর্তি ও কর্মশালা রেজিস্ট্রেশন
+          </span>
+          <h3 class="text-xl sm:text-3xl font-extrabold text-white">
+            আপনার শিশুর সুপ্ত প্রতিভা বিকশিত হোক ইউকার সাথে
+          </h3>
+          <p class="text-xs sm:text-sm text-cyan-100/80 leading-relaxed">
+            ইউকা কালচারাল একাডেমির সংগীত, আবৃত্তি কিংবা ক্যালিগ্রাফি কোর্সে রেজিস্ট্রেশনের জন্য সরাসরি অফিসে যোগাযোগ করুন অথবা অনলাইনে আবেদন করুন।
+          </p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-3 relative z-10">
+          <a href="https://admissionform.ukacollegiate.school/" target="_blank" rel="noopener noreferrer" class="px-6 py-3.5 rounded-2xl bg-gradient-to-r from-cyan-500 to-teal-500 hover:from-cyan-600 hover:to-teal-600 text-white font-extrabold text-xs sm:text-sm shadow-xl shadow-cyan-900/40 hover:-translate-y-1 transition-all">
+            কোর্সে রেজিস্ট্রেশন করুন ↗
+          </a>
+          <a href="tel:+8801407063430" class="px-5 py-3.5 rounded-2xl bg-white/10 hover:bg-white/20 text-white font-bold text-xs sm:text-sm border border-white/20 transition-all flex items-center gap-1.5">
+            <svg class="w-4 h-4 text-cyan-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+            <span>হেল্পলাইন কল করুন</span>
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Mount point for dynamic Footer -->
+  <div id="footer-root"></div>
+
+  <!-- Core Scripts -->
+  <script src="js/site-data.js?v=2028s40"></script>
+  <script src="js/translations_dict.js"></script>
+  <script src="js/i18n.js?v=2028z1"></script>
+  <script src="js/components.js?v=2028z10"></script>
+  <script src="js/main.js?v=2028z10"></script>
+
+  <!-- Smooth & Graceful Scroll Reveal Controller -->
+  <script>
+    (function () {
+      function triggerScrollReveals() {
+        var vh = window.innerHeight || document.documentElement.clientHeight;
+        var animEls = document.querySelectorAll(
+          '.slide-in-left, .slide-in-right, .slide-in-up, .reveal-on-scroll, .reveal-scale, .reveal-from-left, .reveal-from-right'
+        );
+        animEls.forEach(function (el) {
+          var rect = el.getBoundingClientRect();
+          // Element is visible or enters viewport
+          if (rect.top < vh - 20 && rect.bottom > 20) {
+            el.classList.add('is-visible');
+          }
+        });
+      }
+
+      // Fast immediate checks on load
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', function () {
+          triggerScrollReveals();
+          setTimeout(triggerScrollReveals, 100);
+          setTimeout(triggerScrollReveals, 400);
+          setTimeout(triggerScrollReveals, 800);
+        });
+      } else {
+        triggerScrollReveals();
+        setTimeout(triggerScrollReveals, 100);
+        setTimeout(triggerScrollReveals, 400);
+        setTimeout(triggerScrollReveals, 800);
+      }
+
+      window.addEventListener('scroll', triggerScrollReveals, { passive: true });
+      window.addEventListener('resize', triggerScrollReveals, { passive: true });
+
+      // Fallback: Ensure nothing stays hidden
+      setTimeout(function () {
+        document.querySelectorAll(
+          '.slide-in-left, .slide-in-right, .slide-in-up, .reveal-on-scroll, .reveal-scale'
+        ).forEach(function (el) {
+          el.classList.add('is-visible');
+        });
+      }, 1200);
+    })();
+  </script>
+</body>
+</html>

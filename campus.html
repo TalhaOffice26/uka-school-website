@@ -1,0 +1,1020 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <link rel="icon" type="image/png" href="favicon.png">
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>স্থায়ী আধুনিক ক্যাম্পাস ও এসি ক্লাসরুম | বনশ্রী, রামপুরা, আফতাবনগর | UKA School Campus Banasree</title>
+  <meta name="description" content="ইউকা কলেজিয়েট স্কুলের বনশ্রী স্থায়ী ক্যাম্পাস। রামপুরা, আফতাবনগর ও খিলগাঁওয়ের সন্নিকটে ১০০% শীতাতপ নিয়ন্ত্রিত শ্রেণিকক্ষ, মাল্টিমিডিয়া ল্যাব, সমৃদ্ধ পাঠাগার ও ২৪ ঘণ্টা সিসিটিভি সুরক্ষাবেষ্টিত আধুনিক শিক্ষাঙ্গন।">
+  <meta name="keywords" content="best school in banasree, best school in rampura, best school in aftab nagar, best school in khilgaon, top english medium school in banasree, top school in banasree dhaka, best islamic school in banasree, best hifz school in banasree, school admission 2027 banasree, uka school banasree, uka collegiate school, ইউকা কলেজিয়েট স্কুল, বনশ্রী সেরা স্কুল, রামপুরা সেরা স্কুল, আফতাবনগর সেরা স্কুল, খিলগাঁও সেরা স্কুল, বনশ্রী ইংলিশ ভার্সন স্কুল">
+
+  <!-- Open Graph / Social Media Meta -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="স্থায়ী ক্যাম্পাস ও আধুনিক সুবিধাসমূহ | ইউকা কলেজিয়েট স্কুল">
+  <meta property="og:description" content="কোলাহলমুক্ত পরিবেশে ১০০% শীতাতপ নিয়ন্ত্রিত আধুনিক স্মার্ট ক্যাম্পাস, উন্নত ল্যাব এবং ৩-স্তরীয় নিরাপত্তা।">
+  <meta property="og:url" content="http://localhost:3000/campus.html">
+  <meta property="og:site_name" content="ইউকা কলেজিয়েট স্কুল (UKA Collegiate School)">
+  <meta property="og:locale" content="bn_BD">
+
+  <!-- Schema.org JSON-LD Structured Data for Local SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "School",
+        "@id": "http://localhost:3000/#school",
+        "name": "UKA Collegiate School (ইউকা কলেজিয়েট স্কুল)",
+        "alternateName": "আপডেটেড নলেজ একাডেমি কলেজিয়েট স্কুল",
+        "url": "http://localhost:3000/",
+        "logo": "http://localhost:3000/uka school logo.png",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "House: 12, Road: Avenue-8, Block: M, Banasree, Dhaka, Bangladesh, 1219",
+          "addressLocality": "Rampura, Dhaka",
+          "postalCode": "1219",
+          "addressCountry": "BD"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": "23.7644",
+          "longitude": "90.4342"
+        }
+      }
+    ]
+  }
+  </script>
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            uka: {
+              teal: '#0e7490',
+              darkteal: '#083344',
+              gold: '#f59e0b',
+              navy: '#0f172a'
+            }
+          },
+          fontFamily: {
+            bengali: ['"Hind Siliguri"', 'sans-serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Google Fonts: Hind Siliguri (Bengali) & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="css/style.css?v=2028s32">
+  <style>
+    /* 3D Side Slide-Forward Entrance & Float Animation for the Full Building */
+    .campus-hero-building-showcase {
+      opacity: 0;
+      transform: perspective(1200px) translate3d(80px, 20px, -60px) rotateY(-6deg) scale(0.92);
+      transition: transform 1.3s cubic-bezier(0.16, 1, 0.3, 1), 
+                  opacity 1.1s cubic-bezier(0.16, 1, 0.3, 1),
+                  filter 0.8s ease;
+      filter: blur(4px);
+      will-change: transform, opacity, filter;
+    }
+    .campus-hero-building-showcase.is-visible {
+      opacity: 1;
+      transform: perspective(1200px) translate3d(0, 0, 0) rotateY(0deg) scale(1);
+      filter: blur(0px);
+    }
+    /* Continuous gentle floating lift once revealed on desktop */
+    @media (min-width: 1024px) {
+      .campus-hero-building-showcase.is-visible .building-float-wrap {
+        animation: campusBuildingFloat 6s ease-in-out infinite alternate 1.3s;
+      }
+      .campus-hero-building-showcase:hover .building-float-wrap {
+        transform: translateY(-10px) scale(1.025);
+      }
+    }
+    @keyframes campusBuildingFloat {
+      0% {
+        transform: translateY(0px);
+      }
+      100% {
+        transform: translateY(-10px);
+      }
+    }
+    @media (max-width: 768px) {
+      .campus-hero-building-showcase {
+        transform: translate3d(35px, 0, 0) scale(0.95);
+        filter: none;
+      }
+      .campus-hero-building-showcase.is-visible {
+        transform: translate3d(0, 0, 0) scale(1);
+      }
+    }
+  </style>
+  <!-- Local SEO Geo Meta Tags (Targeting Banasree, Rampura, Aftab Nagar, Khilgaon) -->
+  <meta name="geo.region" content="BD-13">
+  <meta name="geo.placename" content="Banasree, Rampura, Aftab Nagar, Khilgaon, Dhaka">
+  <meta name="geo.position" content="23.7646;90.4357">
+  <meta name="ICBM" content="23.7646, 90.4357">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <link rel="canonical" href="https://ukacollegiate.school/campus.html ">
+
+  <!-- Local SEO FAQPage Structured Data -->
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "ইউকা স্কুলের বনশ্রী ক্যাম্পাসের নিরাপত্তা ব্যবস্থা কেমন?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "সম্পূর্ণ ক্যাম্পাস এলাকা সার্বক্ষণিক সিসিটিভি ক্যামেরা দ্বারা নিয়ন্ত্রিত এবং পেশাদার নিরাপত্তা প্রহরী দ্বারা সুরক্ষিত। অভিভাবকদের বায়োমেট্রিক ও গেটপাস ছাড়া বহিরাগত কারও প্রবেশাধিকার নেই।"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "শ্রেণিকক্ষ ও ল্যাবরেটরি কি শতভাগ এসি নিয়ন্ত্রিত?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "হ্যাঁ, প্রতিটি শ্রেণিকক্ষ, বিজ্ঞান ল্যাব, কম্পিউটার ল্যাব, অডিটোরিয়াম ও লাইব্রেরি সম্পূর্ণ শীতাতপ নিয়ন্ত্রিত (AC) এবং স্বাস্থ্যসম্মত এয়ার সার্কুলেশন সমৃদ্ধ।"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "রামপুরা ব্রিজ, আফতাবনগর বা খিলগাঁও থেকে ক্যাম্পাসে আসা কতটা সহজ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "বনশ্রী মেইন এভিনিউয়ের ঠিক কাছে হওয়ায় রামপুরা ব্রিজ থেকে রিকশায় ৫ মিনিট এবং আফতাবনগর ও খিলগাঁও থেকে ১০-১২ মিনিটের দূরত্বে ক্যাম্পাস অবস্থিত।"
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body class="font-bengali text-slate-800 bg-slate-50 antialiased selection:bg-cyan-100 selection:text-cyan-900 overflow-x-clip min-h-screen flex flex-col">
+
+  <!-- Global Header / Navbar Mount Point -->
+  <div id="navbar-root"></div>
+
+  <!-- Main Content Container -->
+  <main class="flex-grow">
+
+    <!-- Hero Section: বনশ্রী স্থায়ী ক্যাম্পাস পরিচিতি -->
+    <section class="relative pt-7 pb-14 sm:pt-9 sm:pb-18 bg-gradient-to-b from-white via-cyan-50/25 to-slate-50 border-b border-slate-200 overflow-hidden font-bengali">
+      
+      <!-- Subtle Moving Ambient Background Elements -->
+      <div class="absolute -top-32 -left-32 w-96 h-96 bg-cyan-400/10 rounded-full blur-3xl pointer-events-none moving-object-1"></div>
+      <div class="absolute -bottom-32 -right-32 w-96 h-96 bg-teal-400/10 rounded-full blur-3xl pointer-events-none moving-object-2"></div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        
+        <!-- Breadcrumb Navigation -->
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+          
+          <!-- Left Text Content -->
+          <div class="lg:col-span-7 space-y-5 reveal-from-left">
+            
+            <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-cyan-100/80 border border-cyan-200 text-cyan-800 text-xs font-bold shadow-2xs">
+              <span class="w-2 h-2 rounded-full bg-cyan-600 animate-ping"></span>
+              <span>বনশ্রী স্থায়ী ক্যাম্পাস · আধুনিক ও সুপরিসর শিক্ষাঙ্গন</span>
+            </div>
+
+            <h1 class="text-3xl sm:text-5xl font-black text-slate-900 tracking-tight leading-tight">
+              আপডেটেড নলেজ একাডেমি — <br class="hidden sm:inline">
+              <span class="text-transparent bg-clip-text bg-gradient-to-r from-cyan-700 via-teal-600 to-cyan-800">
+                আধুনিক ও নান্দনিক স্থায়ী ক্যাম্পাস
+              </span>
+            </h1>
+
+            <p class="text-sm sm:text-base text-slate-600 leading-relaxed text-justify" style="text-align: justify; text-justify: inter-word;">
+              রাজধানীর বনশ্রীর মনোরম ও নিরাপদ পরিবেশে শিক্ষার্থীদের মননশীল মেধা বিকাশ, আদর্শিক চরিত্র গঠন ও শারীরিক সুরক্ষার লক্ষ্যে গড়ে তোলা হয়েছে ইউকা কলেজিয়েট স্কুলের স্থায়ী ক্যাম্পাস। এখানে রয়েছে শতভাগ শীতাতপ নিয়ন্ত্রিত আধুনিক শ্রেণিকক্ষ, বালক ও বালিকা সম্পূর্ণ পৃথক শাখা, সুসজ্জিত বিজ্ঞান ও আইসিটি ল্যাব এবং সমৃদ্ধ লাইব্রেরি।
+            </p>
+
+            <!-- Campus Address Box -->
+            <div class="p-4 rounded-2xl bg-white border border-slate-200 shadow-sm flex items-start gap-3">
+              <div class="w-10 h-10 rounded-xl bg-cyan-50 border border-cyan-100 text-cyan-700 flex items-center justify-center shrink-0 mt-0.5">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                </svg>
+              </div>
+              <div class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+                <strong class="text-slate-900 block font-bold">ক্যাম্পাসের সঠিক অবস্থান:</strong>
+                <span class="cms-campus-address">বাড়ি: ১২, রোড: এভিনিউ-৮, ব্লক: এম, বনশ্রী, ঢাকা, বাংলাদেশ, ১২১৯</span>
+              </div>
+            </div>
+
+            <!-- Quick Action Buttons -->
+            <div class="pt-2 flex flex-wrap items-center gap-3">
+              <a href="https://admissionform.ukacollegiate.school/" target="_blank" rel="noopener noreferrer" class="px-7 py-3.5 rounded-2xl bg-cyan-700 hover:bg-cyan-800 text-white font-bold text-xs sm:text-sm shadow-md shadow-cyan-700/20 transition-all hover:-translate-y-0.5 inline-flex items-center gap-2">
+                <span>অনলাইনে ভর্তি আবেদন ↗</span>
+              </a>
+              <a href="#facilities" class="px-6 py-3.5 rounded-2xl bg-white hover:bg-slate-50 text-slate-800 font-bold text-xs sm:text-sm border border-slate-200 shadow-xs transition-all hover:-translate-y-0.5 inline-flex items-center gap-2">
+                <span>ক্যাম্পাস সুবিধাসমূহ দেখুন</span>
+                <span>↓</span>
+              </a>
+              <a href="transport.html" class="px-6 py-3.5 rounded-2xl bg-cyan-50 hover:bg-cyan-100/80 text-cyan-800 font-bold text-xs sm:text-sm border border-cyan-200 shadow-xs transition-all hover:-translate-y-0.5 inline-flex items-center gap-2">
+                <span>নিরাপদ পরিবহন ও ফি ↗</span>
+              </a>
+            </div>
+
+          </div>
+
+          <!-- Right Campus Building Showcase (Authentic 10-Story School Building Cutout) -->
+          <div class="lg:col-span-5 flex justify-center items-center lg:justify-end campus-hero-building-showcase reveal-from-right delay-200 cursor-pointer" id="campusBuildingClickWrap">
+            <div class="building-float-wrap relative w-full max-w-[380px] sm:max-w-[420px] lg:max-w-[460px] flex flex-col items-center group transition-transform duration-700">
+              
+              <!-- Ambient Glowing Orb behind the building -->
+              <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-64 h-64 sm:w-80 sm:h-80 lg:w-96 lg:h-96 bg-gradient-to-tr from-cyan-400/30 via-teal-300/25 to-amber-300/20 rounded-full blur-3xl pointer-events-none"></div>
+
+              <!-- Top Right Badge -->
+              <div class="absolute -top-3 right-1 sm:right-3 z-20 px-3.5 py-1.5 rounded-full bg-slate-900/90 backdrop-blur-md text-white text-xs font-bold shadow-xl border border-white/20 inline-flex items-center gap-2">
+                <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                <span>বনশ্রী স্থায়ী ভবন</span>
+              </div>
+
+              <!-- Top Left Badge -->
+              <div class="absolute top-6 -left-1 sm:-left-3 z-20 px-3 py-1.5 rounded-xl bg-white/95 backdrop-blur-md text-cyan-900 text-xs font-extrabold shadow-lg border border-cyan-100 flex items-center gap-1.5">
+                <span class="w-1.5 h-1.5 rounded-full bg-cyan-600"></span>
+                <span>১০ তলা পূর্ণাঙ্গ ক্যাম্পাস</span>
+              </div>
+
+              <!-- FULL REAL BUILDING CUTOUT (No Crop, 100% visible from top to bottom) -->
+              <img id="campusSchoolBuildingHero" src="school-building.webp" alt="ইউকা কলেজিয়েট স্কুল স্থায়ী ক্যাম্পাস ভবন" class="cms-campus-building-image cms-campus-building-img relative z-10 w-full h-auto max-h-[500px] sm:max-h-[580px] lg:max-h-[640px] xl:max-h-[700px] object-contain drop-shadow-[0_25px_45px_rgba(15,23,42,0.22)] select-none transition-transform duration-700 ease-out group-hover:scale-[1.03] group-hover:-translate-y-1" onerror="this.onerror=null; this.src='school-building.webp';">
+
+              <!-- Sleek Bottom Ground Info Pill -->
+              <div class="relative z-20 -mt-4 px-4 py-2 rounded-2xl bg-white/95 backdrop-blur-md border border-cyan-100 shadow-xl text-center flex items-center gap-2">
+                <span class="w-2 h-2 rounded-full bg-cyan-600 shrink-0"></span>
+                <span class="text-xs font-bold text-slate-800 cms-campus-address">বাড়ি: ১২, রোড: এভিনিউ-৮, ব্লক: এম, বনশ্রী, ঢাকা, বাংলাদেশ, ১২১৯</span>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    
+
+        <!-- Section: Academic & Campus Facilities (Interactive 8-Card Grid with Sliding Animations) -->
+    <section id="facilities" class="py-16 sm:py-24 bg-gradient-to-b from-slate-50 via-sky-50/20 to-slate-50 border-b border-slate-200 font-bengali overflow-hidden relative">
+      <!-- Ambient Moving Glow -->
+      <div class="absolute -top-32 right-10 w-96 h-96 bg-cyan-200/20 rounded-full blur-3xl pointer-events-none moving-object-1"></div>
+      <div class="absolute -bottom-32 left-10 w-96 h-96 bg-teal-200/20 rounded-full blur-3xl pointer-events-none moving-object-2"></div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        
+        <div class="text-center max-w-3xl mx-auto mb-16 reveal-on-scroll">
+          <span class="px-4 py-1.5 rounded-full text-xs font-bold bg-cyan-100/90 text-cyan-800 border border-cyan-200 inline-flex items-center gap-2 shadow-2xs">
+            <span class="w-2 h-2 rounded-full bg-cyan-600 animate-ping"></span>
+            <span>আধুনিক অবকাঠামো ও সুযোগ-সুবিধা</span>
+          </span>
+          <h2 class="text-3xl sm:text-4xl lg:text-5xl font-black text-slate-900 mt-4 leading-tight">
+            বিশ্বমানের ডিজিটাল ও <span class="text-cyan-700">পরিবেশবান্ধব শিক্ষাঙ্গন</span>
+          </h2>
+          <p class="text-xs sm:text-base text-slate-600 mt-3 max-w-2xl mx-auto leading-relaxed">
+            শিক্ষার্থীদের বুদ্ধিবৃত্তিক, শারীরিক ও আদর্শিক বিকাশের জন্য প্রতিটি সুযোগ-সুবিধা আন্তর্জাতিক মান বজায় রেখে পরিকল্পিত।
+          </p>
+        </div>
+
+        <!-- 8 Facility Cards Grid (Sliding Wave Animation) -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-7">
+          
+          <!-- Facility 1: Smart Classrooms -->
+          <div class="campus-fac-card rounded-3xl bg-white/95 border border-slate-200/90 shadow-[0_4px_20px_-4px_rgba(15,23,42,0.06)] hover:shadow-[0_20px_35px_-8px_rgba(8,145,178,0.2)] transition-all duration-500 overflow-hidden group flex flex-col justify-between relative delay-100">
+            <div class="fac-accent-line h-1.5 bg-gradient-to-r from-cyan-600 to-teal-500 absolute top-0 left-0 z-20"></div>
+            <div>
+              <div class="relative aspect-[16/10] overflow-hidden bg-slate-100">
+                <img src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=800&q=80" alt="Smart Classrooms" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out">
+                <span class="card-slide-badge absolute top-3.5 left-3.5 px-3 py-1 rounded-full bg-cyan-700/95 backdrop-blur-md text-white text-[11px] font-bold shadow-sm">০১. ক্লাসরুম</span>
+              </div>
+              <div class="p-5 sm:p-6 space-y-2">
+                <h3 class="card-slide-title font-bold text-base sm:text-lg text-slate-900 group-hover:text-cyan-700 transition-colors">স্মার্ট ডিজিটাল ক্লাসরুম</h3>
+                <p class="card-slide-desc text-xs sm:text-sm text-slate-600 leading-relaxed text-justify" style="text-align: justify; text-justify: inter-word;">
+                  ইন্টারেক্টিভ মাল্টিমিডিয়া প্রজেকশন, ডিজিটাল বোর্ড এবং শিশুর মেরুদণ্ডের সুস্থতার উপযোগী এরগনোমিক ফার্নিচার।
+                </p>
+              </div>
+            </div>
+            <div class="card-slide-pill px-5 pb-5 sm:px-6 sm:pb-6 mt-auto">
+              <div class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-cyan-50 border border-cyan-200/70 text-cyan-800 text-xs font-semibold shadow-2xs">
+                <span>✦ ১০০% এসি ও প্রশস্ত বাতাস চলাচল</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Facility 2: Science & STEM Lab -->
+          <div class="campus-fac-card rounded-3xl bg-white/95 border border-slate-200/90 shadow-[0_4px_20px_-4px_rgba(15,23,42,0.06)] hover:shadow-[0_20px_35px_-8px_rgba(13,148,136,0.2)] transition-all duration-500 overflow-hidden group flex flex-col justify-between relative delay-150">
+            <div class="fac-accent-line h-1.5 bg-gradient-to-r from-teal-600 to-emerald-500 absolute top-0 left-0 z-20"></div>
+            <div>
+              <div class="relative aspect-[16/10] overflow-hidden bg-slate-100">
+                <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=800&q=80" alt="Science Lab" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out">
+                <span class="card-slide-badge absolute top-3.5 left-3.5 px-3 py-1 rounded-full bg-teal-700/95 backdrop-blur-md text-white text-[11px] font-bold shadow-sm">০২. ল্যাবরেটরি</span>
+              </div>
+              <div class="p-5 sm:p-6 space-y-2">
+                <h3 class="card-slide-title font-bold text-base sm:text-lg text-slate-900 group-hover:text-teal-700 transition-colors">অত্যাধুনিক বিজ্ঞানাগার</h3>
+                <p class="card-slide-desc text-xs sm:text-sm text-slate-600 leading-relaxed text-justify" style="text-align: justify; text-justify: inter-word;">
+                  পদার্থ, রসায়ন ও জীববিজ্ঞানের ব্যবহারিক পরীক্ষা এবং বিজ্ঞান ও আইসিটি প্রজেক্ট তৈরির উন্নত যন্ত্রপাতি সম্বলিত আধুনিক ল্যাব।
+                </p>
+              </div>
+            </div>
+            <div class="card-slide-pill px-5 pb-5 sm:px-6 sm:pb-6 mt-auto">
+              <div class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-teal-50 border border-teal-200/70 text-teal-800 text-xs font-semibold shadow-2xs">
+                <span>✦ ব্যবহারিক শিখন ও এক্সপেরিমেন্ট</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Facility 3: ICT & Coding Lab -->
+          <div class="campus-fac-card rounded-3xl bg-white/95 border border-slate-200/90 shadow-[0_4px_20px_-4px_rgba(15,23,42,0.06)] hover:shadow-[0_20px_35px_-8px_rgba(2,132,199,0.2)] transition-all duration-500 overflow-hidden group flex flex-col justify-between relative delay-200">
+            <div class="fac-accent-line h-1.5 bg-gradient-to-r from-sky-600 to-cyan-500 absolute top-0 left-0 z-20"></div>
+            <div>
+              <div class="relative aspect-[16/10] overflow-hidden bg-slate-100">
+                <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=80" alt="ICT & Computer Lab" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out">
+                <span class="card-slide-badge absolute top-3.5 left-3.5 px-3 py-1 rounded-full bg-sky-700/95 backdrop-blur-md text-white text-[11px] font-bold shadow-sm">০৩. আইসিটি</span>
+              </div>
+              <div class="p-5 sm:p-6 space-y-2">
+                <h3 class="card-slide-title font-bold text-base sm:text-lg text-slate-900 group-hover:text-sky-700 transition-colors">আইসিটি ও কম্পিউটার ল্যাব</h3>
+                <p class="card-slide-desc text-xs sm:text-sm text-slate-600 leading-relaxed text-justify" style="text-align: justify; text-justify: inter-word;">
+                  উচ্চগতির ব্রডব্যান্ড ইন্টারনেট, একক কম্পিউটার ওয়ার্কস্টেশন, কোডিং ও প্রোগ্রামিং ফাউন্ডেশন প্রশিক্ষণ সুবিধা।
+                </p>
+              </div>
+            </div>
+            <div class="card-slide-pill px-5 pb-5 sm:px-6 sm:pb-6 mt-auto">
+              <div class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-sky-50 border border-sky-200/70 text-sky-800 text-xs font-semibold shadow-2xs">
+                <span>✦ কোডিং, টাইপিং ও ডিজিটাল স্কিল</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Facility 4: Library & Reading Lounge -->
+          <div class="campus-fac-card rounded-3xl bg-white/95 border border-slate-200/90 shadow-[0_4px_20px_-4px_rgba(15,23,42,0.06)] hover:shadow-[0_20px_35px_-8px_rgba(99,102,241,0.2)] transition-all duration-500 overflow-hidden group flex flex-col justify-between relative delay-250">
+            <div class="fac-accent-line h-1.5 bg-gradient-to-r from-indigo-600 to-sky-500 absolute top-0 left-0 z-20"></div>
+            <div>
+              <div class="relative aspect-[16/10] overflow-hidden bg-slate-100">
+                <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=800&q=80" alt="Central Library" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out">
+                <span class="card-slide-badge absolute top-3.5 left-3.5 px-3 py-1 rounded-full bg-indigo-700/95 backdrop-blur-md text-white text-[11px] font-bold shadow-sm">০৪. লাইব্রেরি</span>
+              </div>
+              <div class="p-5 sm:p-6 space-y-2">
+                <h3 class="card-slide-title font-bold text-base sm:text-lg text-slate-900 group-hover:text-indigo-700 transition-colors">সমৃদ্ধ লাইব্রেরি ও রিডিং কর্নার</h3>
+                <p class="card-slide-desc text-xs sm:text-sm text-slate-600 leading-relaxed text-justify" style="text-align: justify; text-justify: inter-word;">
+                  কুরআনিক রেফারেন্স, ইসলামিক জীবনী, দেশি-বিদেশি শিশুতোষ সাহিত্য, অলিম্পিয়াড সহায়িকা ও রেফারেন্স গ্রন্থ।
+                </p>
+              </div>
+            </div>
+            <div class="card-slide-pill px-5 pb-5 sm:px-6 sm:pb-6 mt-auto">
+              <div class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-indigo-50 border border-indigo-200/70 text-indigo-800 text-xs font-semibold shadow-2xs">
+                <span>✦ বই পড়ার নিয়মিত অভ্যাস গঠন</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Facility 5: Prayer Hall & Hifz Centre -->
+          <div class="campus-fac-card rounded-3xl bg-white/95 border border-slate-200/90 shadow-[0_4px_20px_-4px_rgba(15,23,42,0.06)] hover:shadow-[0_20px_35px_-8px_rgba(5,150,105,0.2)] transition-all duration-500 overflow-hidden group flex flex-col justify-between relative delay-300">
+            <div class="fac-accent-line h-1.5 bg-gradient-to-r from-emerald-600 to-teal-500 absolute top-0 left-0 z-20"></div>
+            <div>
+              <div class="relative aspect-[16/10] overflow-hidden bg-slate-100">
+                <img src="https://pub-cbb58afd409249cea8fad5b066187d44.r2.dev/campus/UKA_Campus_Central_Prayer_Hall.jpg" alt="Central Prayer Hall Interior" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out">
+                <span class="card-slide-badge absolute top-3.5 left-3.5 px-3 py-1 rounded-full bg-emerald-700/95 backdrop-blur-md text-white text-[11px] font-bold shadow-sm">০৫. ইবাদত হল</span>
+              </div>
+              <div class="p-5 sm:p-6 space-y-2">
+                <h3 class="card-slide-title font-bold text-base sm:text-lg text-slate-900 group-hover:text-emerald-700 transition-colors">কেন্দ্রীয় নামায হল ও ওজুখানা</h3>
+                <p class="card-slide-desc text-xs sm:text-sm text-slate-600 leading-relaxed text-justify" style="text-align: justify; text-justify: inter-word;">
+                  জোহরের সালাত জামাতে আদায় ও নিয়মিত মাসনূন দোয়া প্রশিক্ষণের জন্য সুপ্রশস্ত কার্পেটেড নামায হল ও আধুনিক ওজুখানা।
+                </p>
+              </div>
+            </div>
+            <div class="card-slide-pill px-5 pb-5 sm:px-6 sm:pb-6 mt-auto">
+              <div class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-emerald-50 border border-emerald-200/70 text-emerald-800 text-xs font-semibold shadow-2xs">
+                <span>✦ জামাতে সালাত ও চরিত্র গঠন</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Facility 6: Sports & Karate Zone -->
+          <div class="campus-fac-card rounded-3xl bg-white/95 border border-slate-200/90 shadow-[0_4px_20px_-4px_rgba(15,23,42,0.06)] hover:shadow-[0_20px_35px_-8px_rgba(217,119,6,0.2)] transition-all duration-500 overflow-hidden group flex flex-col justify-between relative delay-350">
+            <div class="fac-accent-line h-1.5 bg-gradient-to-r from-amber-500 to-orange-500 absolute top-0 left-0 z-20"></div>
+            <div>
+              <div class="relative aspect-[16/10] overflow-hidden bg-slate-100">
+                <img src="https://pub-cbb58afd409249cea8fad5b066187d44.r2.dev/campus/UKA_Campus_Indoor_Sports_Carrom.png" alt="Sports & Karate" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out">
+                <span class="card-slide-badge absolute top-3.5 left-3.5 px-3 py-1 rounded-full bg-amber-600/95 backdrop-blur-md text-white text-[11px] font-bold shadow-sm">০৬. স্পোর্টস</span>
+              </div>
+              <div class="p-5 sm:p-6 space-y-2">
+                <h3 class="card-slide-title font-bold text-base sm:text-lg text-slate-900 group-hover:text-amber-700 transition-colors">ইনডোর স্পোর্টস ও কারাতে জোন</h3>
+                <p class="card-slide-desc text-xs sm:text-sm text-slate-600 leading-relaxed text-justify" style="text-align: justify; text-justify: inter-word;">
+                  ইউকা কারাতে ক্লাবের নিয়মিত শারীরিক আত্মরক্ষা প্রশিক্ষণ, টেবিল টেনিস, দাবা ও ইনডোর ফিটনেস কর্নার।
+                </p>
+              </div>
+            </div>
+            <div class="card-slide-pill px-5 pb-5 sm:px-6 sm:pb-6 mt-auto">
+              <div class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-amber-50 border border-amber-200/70 text-amber-900 text-xs font-semibold shadow-2xs">
+                <span>✦ শারীরিক সুস্থতা ও আত্মরক্ষা</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Facility 7: Auditorium & Cultural Stage -->
+          <div class="campus-fac-card rounded-3xl bg-white/95 border border-slate-200/90 shadow-[0_4px_20px_-4px_rgba(15,23,42,0.06)] hover:shadow-[0_20px_35px_-8px_rgba(124,58,237,0.2)] transition-all duration-500 overflow-hidden group flex flex-col justify-between relative delay-400">
+            <div class="fac-accent-line h-1.5 bg-gradient-to-r from-purple-600 to-indigo-500 absolute top-0 left-0 z-20"></div>
+            <div>
+              <div class="relative aspect-[16/10] overflow-hidden bg-slate-100">
+                <img src="https://pub-cbb58afd409249cea8fad5b066187d44.r2.dev/campus/UKA_Campus_Auditorium_Hall.jpg" alt="Auditorium" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out">
+                <span class="card-slide-badge absolute top-3.5 left-3.5 px-3 py-1 rounded-full bg-purple-700/95 backdrop-blur-md text-white text-[11px] font-bold shadow-sm">০৭. অডিটোরিয়াম</span>
+              </div>
+              <div class="p-5 sm:p-6 space-y-2">
+                <h3 class="card-slide-title font-bold text-base sm:text-lg text-slate-900 group-hover:text-purple-700 transition-colors">অডিটোরিয়াম ও কালচারাল স্টেজ</h3>
+                <p class="card-slide-desc text-xs sm:text-sm text-slate-600 leading-relaxed text-justify" style="text-align: justify; text-justify: inter-word;">
+                  বিতর্ক প্রতিযোগিতা, ক্বিরাত মাহফিল, বিজ্ঞান মেলা ও অভিভাবক সমাবেশের জন্য সাউন্ড-প্রুফ মাল্টিমিডিয়া হল।
+                </p>
+              </div>
+            </div>
+            <div class="card-slide-pill px-5 pb-5 sm:px-6 sm:pb-6 mt-auto">
+              <div class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-purple-50 border border-purple-200/70 text-purple-800 text-xs font-semibold shadow-2xs">
+                <span>✦ সাংস্কৃতিক ও সহশিক্ষা মঞ্চ</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Facility 8: Cafeteria & Pure Water -->
+          <div class="campus-fac-card rounded-3xl bg-white/95 border border-slate-200/90 shadow-[0_4px_20px_-4px_rgba(15,23,42,0.06)] hover:shadow-[0_20px_35px_-8px_rgba(14,116,144,0.2)] transition-all duration-500 overflow-hidden group flex flex-col justify-between relative delay-450">
+            <div class="fac-accent-line h-1.5 bg-gradient-to-r from-cyan-700 to-sky-500 absolute top-0 left-0 z-20"></div>
+            <div>
+              <div class="relative aspect-[16/10] overflow-hidden bg-slate-100">
+                <img src="https://pub-cbb58afd409249cea8fad5b066187d44.r2.dev/campus/UKA_Campus_Food_Zone_Cafeteria.png" alt="Cafeteria & Clean Water" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out">
+                <span class="card-slide-badge absolute top-3.5 left-3.5 px-3 py-1 rounded-full bg-cyan-800/95 backdrop-blur-md text-white text-[11px] font-bold shadow-sm">০৮. ক্যাফেটেরিয়া</span>
+              </div>
+              <div class="p-5 sm:p-6 space-y-2">
+                <h3 class="card-slide-title font-bold text-base sm:text-lg text-slate-900 group-hover:text-cyan-800 transition-colors">স্বাস্থ্যকর ফুড ও পিওর ওয়াটার</h3>
+                <p class="card-slide-desc text-xs sm:text-sm text-slate-600 leading-relaxed text-justify" style="text-align: justify; text-justify: inter-word;">
+                  স্বাস্থ্যসম্মত পুষ্টিকর টিফিন কর্নার এবং প্রতিটি ফ্লোরে উন্নত আরও (RO) ফিল্টারের শতভাগ বিশুদ্ধ খাবার পানির স্টেশন।
+                </p>
+              </div>
+            </div>
+            <div class="card-slide-pill px-5 pb-5 sm:px-6 sm:pb-6 mt-auto">
+              <div class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-cyan-50 border border-cyan-200/70 text-cyan-800 text-xs font-semibold shadow-2xs">
+                <span>✦ ১০০% স্বাস্থ্যসম্মত ও নিরাপদ</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Section: Safety, Security & Student Health -->
+    <section class="py-16 sm:py-24 bg-white border-b border-slate-200 font-bengali">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          
+          <!-- Left Info & Checkmarks -->
+          <div class="lg:col-span-7 space-y-6 reveal-from-left">
+            <span class="px-3.5 py-1.5 rounded-full text-xs font-bold bg-emerald-100 text-emerald-800 border border-emerald-200">
+              নিরাপত্তা ও সুরক্ষা ব্যবস্থা
+            </span>
+            <h2 class="text-2xl sm:text-4xl font-extrabold text-slate-900 leading-snug">
+              আপনার সন্তানের সর্বোচ্চ সুরক্ষা <br>
+              <span class="text-cyan-700">আমাদের অবিচল অগ্রাধিকার</span>
+            </h2>
+            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed text-justify">
+              অভিভাবক হিসেবে আপনার সবচেয়ে বড় নিশ্চিন্ততা হলো ক্যাম্পাসে সন্তানের নিরাপত্তা। ইউকা কলেজিয়েট স্কুলে সার্বক্ষণিক আধুনিক প্রযুক্তি ও প্রশিক্ষিত মানবশক্তির মাধ্যমে একটি নিরাপদ ও সুরক্ষিত পরিবেশ বজায় রাখা হয়।
+            </p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+              <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 flex items-start gap-3">
+                <span class="w-7 h-7 rounded-lg bg-emerald-100 text-emerald-700 font-bold text-sm flex items-center justify-center shrink-0">✓</span>
+                <div>
+                  <h4 class="font-bold text-xs text-slate-900">২৪/৭ সিসিটিভি ক্যামেরা</h4>
+                  <p class="text-[11px] text-slate-500 mt-0.5">ক্যাম্পাসের প্রতিটি ক্লাসরুম, করিডোর ও গেট সার্বক্ষণিক কেন্দ্রীয়ভাবে মনিটরড।</p>
+                </div>
+              </div>
+
+              <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 flex items-start gap-3">
+                <span class="w-7 h-7 rounded-lg bg-emerald-100 text-emerald-700 font-bold text-sm flex items-center justify-center shrink-0">✓</span>
+                <div>
+                  <h4 class="font-bold text-xs text-slate-900">ডিজিটাল এন্ট্রি ও আইডি গেট</h4>
+                  <p class="text-[11px] text-slate-500 mt-0.5">নিবন্ধিত অভিভাবক বা অনুমতি ছাড়া বহিরাগত কারও ক্যাম্পাসে প্রবেশ নিষেধ।</p>
+                </div>
+              </div>
+
+              <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 flex items-start gap-3">
+                <span class="w-7 h-7 rounded-lg bg-emerald-100 text-emerald-700 font-bold text-sm flex items-center justify-center shrink-0">✓</span>
+                <div>
+                  <h4 class="font-bold text-xs text-slate-900">জরুরি প্রাথমিক চিকিৎসা (First Aid)</h4>
+                  <p class="text-[11px] text-slate-500 mt-0.5">ফার্স্ট এইড কর্নার ও যেকোনো জরুরি প্রয়োজনে নিকটস্থ হাসপাতালের সার্বক্ষণিক যোগাযোগ।</p>
+                </div>
+              </div>
+
+              <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 flex items-start gap-3">
+                <span class="w-7 h-7 rounded-lg bg-emerald-100 text-emerald-700 font-bold text-sm flex items-center justify-center shrink-0">✓</span>
+                <div>
+                  <h4 class="font-bold text-xs text-slate-900">সার্বক্ষণিক বিদ্যুৎ ও জেনারেটর</h4>
+                  <p class="text-[11px] text-slate-500 mt-0.5">লোডশেডিংমুক্ত পাঠদানের জন্য স্বয়ংক্রিয় ভারী পাওয়ার ব্যাকআপ জেনারেটর।</p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Right Security Illustration Frame -->
+          <div class="lg:col-span-5 reveal-from-right delay-200">
+            <div class="relative rounded-3xl overflow-hidden shadow-xl border-4 border-white aspect-[4/3] group">
+              <img src="https://pub-cbb58afd409249cea8fad5b066187d44.r2.dev/campus/UKA_Campus_CCTV_Surveillance_Security.jpeg" alt="Campus Security & Discipline" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+              <div class="absolute inset-0 bg-gradient-to-t from-slate-900/80 via-transparent to-transparent flex items-end p-5">
+                <div class="text-white space-y-1">
+                  <span class="px-2.5 py-0.5 rounded-lg bg-emerald-600 text-white font-bold text-xs">জিরো-টলারেন্স সিকিউরিটি</span>
+                  <div class="text-sm font-bold">শৃঙ্খলাপরায়ণ, মার্জিত ও ধূমপানমুক্ত সুরক্ষিত ক্যাম্পাস</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Section: UKA Food Zone & Healthy Nutrition (#food-zone) -->
+    <section id="food-zone" class="py-16 sm:py-24 bg-gradient-to-b from-white via-emerald-50/20 to-white border-b border-slate-200 font-bengali relative overflow-hidden">
+      <!-- Ambient Moving Glow Orbs -->
+      <div class="absolute -top-24 -left-24 w-80 h-80 bg-emerald-300/15 rounded-full blur-3xl pointer-events-none moving-object-1"></div>
+      <div class="absolute -bottom-24 -right-24 w-80 h-80 bg-cyan-300/15 rounded-full blur-3xl pointer-events-none moving-object-2"></div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        
+        <!-- Section Header -->
+        <div class="text-center max-w-3xl mx-auto mb-14 reveal-on-scroll">
+          <span class="px-4 py-1.5 rounded-full text-xs font-bold bg-emerald-100/90 text-emerald-800 border border-emerald-200 inline-flex items-center gap-2 shadow-2xs">
+            <span class="w-2 h-2 rounded-full bg-emerald-600 animate-ping"></span>
+            <span>ইউকা ফুড জোন ও পুষ্টিকর ক্যাফেটেরিয়া</span>
+          </span>
+          <h2 class="text-3xl sm:text-4xl lg:text-5xl font-black text-slate-900 mt-4 leading-tight">
+            স্বাস্থ্যসম্মত পুষ্টিকর খাবার ও <br class="hidden sm:inline">
+            <span class="text-emerald-700">শতভাগ বিশুদ্ধ খাবার পানির জোন</span>
+          </h2>
+          <p class="text-xs sm:text-base text-slate-600 mt-3 max-w-2xl mx-auto leading-relaxed">
+            শিশুদের বুদ্ধিবৃত্তিক বিকাশ ও শারীরিক সুস্থতায় বাইরের খোলা বা অস্বাস্থ্যকর খাবারের কোনো সুযোগ নেই। ইউকায় রয়েছে নিজস্ব সার্বক্ষণিক পরিচ্ছন্ন ফুড জোন ও উন্নত আরও (RO) ফিল্টারের নিরাপদ পানি।
+          </p>
+        </div>
+
+        <!-- Two Column Main Showcase -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center mb-12">
+          
+          <!-- Left: Big Feature Image with Glass Badges -->
+          <div class="lg:col-span-6 reveal-from-left">
+            <div class="relative rounded-3xl overflow-hidden shadow-xl border-4 border-white aspect-[16/11] group hover-lift">
+              <img src="https://pub-cbb58afd409249cea8fad5b066187d44.r2.dev/campus/UKA_Campus_Food_Zone_Cafeteria.png" alt="UKA Healthy Cafeteria Dining" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out">
+              <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-slate-900/20 to-transparent flex items-end p-6 sm:p-8">
+                <div class="text-white space-y-2">
+                  <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-600/90 backdrop-blur-md text-white text-xs font-bold shadow-sm">
+                    <span>✓ ১০০% স্বাস্থ্যসম্মত ও ফ্রেশ</span>
+                  </div>
+                  <h3 class="text-lg sm:text-xl font-black text-white">মনোরম, পরিচ্ছন্ন ও সুশৃঙ্খল ডাইনিং জোন</h3>
+                  <p class="text-xs sm:text-sm text-slate-200 leading-relaxed">
+                    শিক্ষার্থীদের একসাথে বসে মার্জিত আদব ও সুন্নাহসম্মত দোয়া পাঠের মাধ্যমে খাবার গ্রহণের সুশৃঙ্খল পরিবেশ।
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Key Highlights List -->
+          <div class="lg:col-span-6 space-y-4 reveal-from-right delay-100">
+            
+            <!-- Item 1 -->
+            <div class="p-4 sm:p-5 rounded-2xl bg-white border border-slate-200/90 shadow-xs hover:border-emerald-300 hover:shadow-md transition-all flex items-start gap-4 group">
+              <div class="w-12 h-12 rounded-2xl bg-emerald-100 text-emerald-700 flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform shadow-xs">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+              </div>
+              <div class="space-y-1">
+                <h4 class="font-bold text-sm sm:text-base text-slate-900 group-hover:text-emerald-700 transition-colors">জাঙ্কফুড ও ক্ষতিকর প্রিজারভেটিভমুক্ত টিফিন</h4>
+                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed text-justify" style="text-align: justify; text-justify: inter-word;">
+                  বাইরের খোলা খাবার, মাত্রাতিরিক্ত ভাজাপোড়া ও বিষাক্ত রাসায়নিক রঙ সম্পূর্ণ নিষিদ্ধ। শিশুদের জন্য স্বাস্থ্যসম্মত পুষ্টিকর টিফিন ও ফ্রুটস সার্ভ করা হয়।
+                </p>
+              </div>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="p-4 sm:p-5 rounded-2xl bg-white border border-slate-200/90 shadow-xs hover:border-cyan-300 hover:shadow-md transition-all flex items-start gap-4 group">
+              <div class="w-12 h-12 rounded-2xl bg-cyan-100 text-cyan-700 flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform shadow-xs">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/></svg>
+              </div>
+              <div class="space-y-1">
+                <h4 class="font-bold text-sm sm:text-base text-slate-900 group-hover:text-cyan-700 transition-colors">মাল্টি-স্টেজ রিভার্স অসমোসিস (RO) পিওর ওয়াটার</h4>
+                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed text-justify" style="text-align: justify; text-justify: inter-word;">
+                  ক্যাম্পাসের প্রতিটি ফ্লোরে অত্যাধুনিক আল্ট্রা-ভায়োলেট ও আরও ওয়াটার পিউরিফায়ার স্টেশন রয়েছে, যা ৯৯.৯% ব্যাকটেরিয়া ও ক্ষতিকর ধাতুমুক্ত বিশুদ্ধ পানীয় জল নিশ্চিত করে।
+                </p>
+              </div>
+            </div>
+
+            <!-- Item 3 -->
+            <div class="p-4 sm:p-5 rounded-2xl bg-white border border-slate-200/90 shadow-xs hover:border-amber-300 hover:shadow-md transition-all flex items-start gap-4 group">
+              <div class="w-12 h-12 rounded-2xl bg-amber-100 text-amber-700 flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform shadow-xs">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+              </div>
+              <div class="space-y-1">
+                <h4 class="font-bold text-sm sm:text-base text-slate-900 group-hover:text-amber-700 transition-colors">দৈনিক হাইজিন ও কিচেন সেনিটেশন পর্যবেক্ষণ</h4>
+                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed text-justify" style="text-align: justify; text-justify: inter-word;">
+                  খাবার প্রস্তুত ও পরিবেশনের ক্ষেত্রে ফুড-গ্রেড তৈজসপত্র ব্যবহার, নিয়মিত হাত ধোয়া এবং সার্বক্ষণিক পরিষ্কার-পরিচ্ছন্নতা কঠোরভাবে তদারকি করা হয়।
+                </p>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+        <!-- 3 Feature Focus Cards with Sliding Animations -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          
+          <!-- Card 1 -->
+          <div class="campus-fac-card rounded-3xl bg-white border border-slate-200/90 shadow-sm p-6 hover-lift group delay-100">
+            <div class="relative aspect-[16/10] rounded-2xl overflow-hidden bg-slate-100 mb-4">
+              <img src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=700&q=80" alt="Fresh Healthy Meal" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+              <span class="card-slide-badge absolute top-3 left-3 px-3 py-1 rounded-full bg-emerald-700/90 backdrop-blur-md text-white text-[11px] font-bold">পুষ্টিকর ডায়েট</span>
+            </div>
+            <h4 class="card-slide-title font-bold text-base text-slate-900 group-hover:text-emerald-700 transition-colors">সুষম পুষ্টি ও মেধা বিকাশ</h4>
+            <p class="card-slide-desc text-xs sm:text-sm text-slate-600 mt-2 leading-relaxed text-justify" style="text-align: justify; text-justify: inter-word;">
+              ক্রমবর্ধমান শিশুদের শরীর ও মস্তিস্কের বিকাশে প্রয়োজনীয় প্রোটিন, ফাইবার ও মাইক্রো-নিউট্রিয়েন্ট সমৃদ্ধ খাদ্যতালিকা।
+            </p>
+            <div class="card-slide-pill pt-4 mt-auto">
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-50 text-emerald-800 text-xs font-semibold">✦ ফ্রেশ ও পুষ্টিকর উপাদান</span>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="campus-fac-card rounded-3xl bg-white border border-slate-200/90 shadow-sm p-6 hover-lift group delay-200">
+            <div class="relative aspect-[16/10] rounded-2xl overflow-hidden bg-slate-100 mb-4">
+              <img src="https://pub-cbb58afd409249cea8fad5b066187d44.r2.dev/campus/UKA_Campus_RO_Water_Purifier_Washroom.png" alt="RO Pure Drinking Water" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+              <span class="card-slide-badge absolute top-3 left-3 px-3 py-1 rounded-full bg-cyan-700/90 backdrop-blur-md text-white text-[11px] font-bold">খাবার পানির স্টেশন</span>
+            </div>
+            <h4 class="card-slide-title font-bold text-base text-slate-900 group-hover:text-cyan-700 transition-colors">প্রতি ফ্লোরে বিশুদ্ধ পানির পয়েন্ট</h4>
+            <p class="card-slide-desc text-xs sm:text-sm text-slate-600 mt-2 leading-relaxed text-justify" style="text-align: justify; text-justify: inter-word;">
+              শিক্ষার্থীদের পানি পানের জন্য ক্লাসরুমের কাছেই স্বয়ংক্রিয় ও জীবাণুমুক্ত নিরাপদ পানির ডিসপেনসার স্থাপন করা হয়েছে।
+            </p>
+            <div class="card-slide-pill pt-4 mt-auto">
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-cyan-50 text-cyan-800 text-xs font-semibold">✦ ৯৯.৯% বিশুদ্ধ RO ফিল্টার</span>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="campus-fac-card rounded-3xl bg-white border border-slate-200/90 shadow-sm p-6 hover-lift group delay-300">
+            <div class="relative aspect-[16/10] rounded-2xl overflow-hidden bg-slate-100 mb-4">
+              <img src="https://pub-cbb58afd409249cea8fad5b066187d44.r2.dev/campus/UKA_Campus_Khabar_Adob_O_Dua_Dining.jpg" alt="Hygienic Clean Kitchen" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+              <span class="card-slide-badge absolute top-3 left-3 px-3 py-1 rounded-full bg-amber-700/90 backdrop-blur-md text-white text-[11px] font-bold">হাইজিন ও শিষ্টাচার</span>
+            </div>
+            <h4 class="card-slide-title font-bold text-base text-slate-900 group-hover:text-amber-700 transition-colors">খাবারের আদব ও দোয়া শিক্ষা</h4>
+            <p class="card-slide-desc text-xs sm:text-sm text-slate-600 mt-2 leading-relaxed text-justify" style="text-align: justify; text-justify: inter-word;">
+              ডানহাতে খাওয়া, অপচয় না করা, খাবার পূর্বের ও পরের মাসনূন দোয়া পাঠ এবং হাত ধোয়ার নিয়মিত অভ্যাস গড়ে তোলা হয়।
+            </p>
+            <div class="card-slide-pill pt-4 mt-auto">
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-50 text-amber-900 text-xs font-semibold">✦ শিষ্টাচার ও নৈতিক অভ্যাস</span>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Section: Safe AC Transport System (#transport) -->
+    <section id="transport" class="py-16 sm:py-24 bg-gradient-to-b from-slate-50 via-cyan-50/20 to-slate-50 border-b border-slate-200 font-bengali">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="text-center max-w-3xl mx-auto mb-14 reveal-on-scroll">
+          <span class="px-3.5 py-1.5 rounded-full text-xs font-bold bg-amber-100 text-amber-800 border border-amber-200 inline-flex items-center gap-2 shadow-2xs">
+            <span class="w-2 h-2 rounded-full bg-amber-600 animate-ping"></span>
+            <span>নিরাপদ ও নির্ভরযোগ্য যাতায়াত</span>
+          </span>
+          <h2 class="text-2xl sm:text-4xl font-black text-slate-900 mt-4 leading-snug">
+            শীতাতপ নিয়ন্ত্রিত আধুনিক স্কুল পরিবহন
+          </h2>
+          <p class="text-xs sm:text-sm text-slate-600 mt-2 max-w-2xl mx-auto leading-relaxed">
+            অভিভাবকদের নিশ্চিন্ত রাখতে দক্ষ চালক ও কেয়ারটেকারের মাধ্যমে সুশৃঙ্খল পিক-আপ এবং ড্রপ সেবা প্রদান করা হয়।
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          
+          <!-- Transport Image Card -->
+          <div class="lg:col-span-5 reveal-from-left">
+            <div class="relative rounded-3xl overflow-hidden shadow-xl border-4 border-white aspect-[4/3] group hover-lift">
+              <img src="https://pub-cbb58afd409249cea8fad5b066187d44.r2.dev/campus/UKA_Campus_School_Microbus_Van.jpg" alt="School Transport Bus" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+              <div class="absolute bottom-3 inset-x-3 p-3 rounded-2xl bg-white/95 backdrop-blur-md border border-slate-200 shadow-md">
+                <div class="flex items-center justify-between text-xs font-bold text-slate-900">
+                  <span>ইউকা স্পেশাল ট্রান্সপোর্ট উইং</span>
+                  <span class="text-emerald-700">জিপিএস ও নজরদারি</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Transport Routes and Highlights -->
+          <div class="lg:col-span-7 space-y-5 reveal-from-right delay-100">
+            
+            <h3 class="text-xl font-bold text-slate-900">প্রধান কভার্ড রুটসমূহ:</h3>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div class="p-3.5 rounded-2xl bg-white border border-slate-200 shadow-2xs flex items-center gap-3">
+                <span class="w-8 h-8 rounded-xl bg-cyan-100 text-cyan-800 font-bold text-xs flex items-center justify-center shrink-0">১</span>
+                <div class="text-xs">
+                  <strong class="text-slate-900 block font-bold">বনশ্রী সমগ্র ব্লক</strong>
+                  <span class="text-slate-500">ব্লক এ থেকে এম ও মেইন এভিনিউ</span>
+                </div>
+              </div>
+
+              <div class="p-3.5 rounded-2xl bg-white border border-slate-200 shadow-2xs flex items-center gap-3">
+                <span class="w-8 h-8 rounded-xl bg-cyan-100 text-cyan-800 font-bold text-xs flex items-center justify-center shrink-0">২</span>
+                <div class="text-xs">
+                  <strong class="text-slate-900 block font-bold">আফতাবনগর রুট</strong>
+                  <span class="text-slate-500">সেক্টর ১-৩ ও ইস্ট ওয়েস্ট ইউনিভার্সিটি রোড</span>
+                </div>
+              </div>
+
+              <div class="p-3.5 rounded-2xl bg-white border border-slate-200 shadow-2xs flex items-center gap-3">
+                <span class="w-8 h-8 rounded-xl bg-cyan-100 text-cyan-800 font-bold text-xs flex items-center justify-center shrink-0">৩</span>
+                <div class="text-xs">
+                  <strong class="text-slate-900 block font-bold">রামপুরা ও হাতিরঝিল</strong>
+                  <span class="text-slate-500">রামপুরা ব্রিজ, উলন ও ওয়াপদা রোড</span>
+                </div>
+              </div>
+
+              <div class="p-3.5 rounded-2xl bg-white border border-slate-200 shadow-2xs flex items-center gap-3">
+                <span class="w-8 h-8 rounded-xl bg-cyan-100 text-cyan-800 font-bold text-xs flex items-center justify-center shrink-0">৪</span>
+                <div class="text-xs">
+                  <strong class="text-slate-900 block font-bold">খিলগাঁও ও গোড়ান</strong>
+                  <span class="text-slate-500">খিলগাঁও ফ্লাইওভার সংলগ্ন এলাকা ও তিলপাপাড়া</span>
+                </div>
+              </div>
+
+              <div class="p-3.5 rounded-2xl bg-white border border-slate-200 shadow-2xs flex items-center gap-3">
+                <span class="w-8 h-8 rounded-xl bg-cyan-100 text-cyan-800 font-bold text-xs flex items-center justify-center shrink-0">৫</span>
+                <div class="text-xs">
+                  <strong class="text-slate-900 block font-bold">মালিবাগ ও শান্তিনগর</strong>
+                  <span class="text-slate-500">মালিবাগ রেলগেট ও চৌধুরীপাড়া রোড</span>
+                </div>
+              </div>
+
+              <div class="p-3.5 rounded-2xl bg-white border border-slate-200 shadow-2xs flex items-center gap-3">
+                <span class="w-8 h-8 rounded-xl bg-cyan-100 text-cyan-800 font-bold text-xs flex items-center justify-center shrink-0">৬</span>
+                <div class="text-xs">
+                  <strong class="text-slate-900 block font-bold">বাড্ডা ও নতুনবাজার</strong>
+                  <span class="text-slate-500">মধ্য বাড্ডা, প্রগতি সরণি ও সংলগ্ন এলাকা</span>
+                </div>
+              </div>
+            </div>
+
+                        <!-- Full Transport Page Link -->
+            <div class="pt-2">
+              <a href="transport.html" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-cyan-700 hover:bg-cyan-800 text-white font-bold text-xs shadow-md transition-all hover:-translate-y-0.5">
+                <span>রুটভিত্তিক বিস্তারিত মাসিক ফি ও আবেদন প্রক্রিয়া দেখুন ↗</span>
+              </a>
+            </div>
+
+            <!-- Transport Highlights Box -->
+            <div class="p-4 rounded-2xl bg-cyan-50/80 border border-cyan-200 text-xs text-slate-700 leading-relaxed font-medium">
+              💡 <em>প্রতিটি গাড়িতে চালকের পাশাপাশি সার্বক্ষণিক সাহায্যকারী আয়া/সহকারী উপস্থিত থাকেন, যিনি শিশুদের নিরাপদে ওঠা-নামা ও অভিভাবকের হাতে হস্তান্তর নিশ্চিত করেন।</em>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    
+
+    <!-- Section: Location & Campus Visit Guide -->
+    <section class="py-16 sm:py-24 bg-slate-50 border-b border-slate-200 font-bengali">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="rounded-3xl bg-white border border-slate-200 shadow-md p-6 sm:p-10 reveal-scale">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            
+            <div class="lg:col-span-7 space-y-4">
+              <span class="px-3 py-1 rounded-full text-xs font-bold bg-cyan-100 text-cyan-800">
+                সরাসরি ক্যাম্পাস পরিদর্শনের আমন্ত্রণ
+              </span>
+              <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">
+                স্বচক্ষে দেখে যান আপনার সন্তানের ভবিষ্যৎ বিদ্যাপীঠ
+              </h2>
+              <p class="text-xs sm:text-sm text-slate-600 leading-relaxed text-justify">
+                আমরা আন্তরিকভাবে বিশ্বাস করি, সন্তানের স্কুলের সিদ্ধান্ত নেওয়ার সবচেয়ে শ্রেষ্ঠ উপায় হলো সশরীরে ক্যাম্পাস পরিদর্শন করা। আমাদের ক্লাসরুমের পরিবেশ, ল্যাবরেটরি ও শিক্ষকদের আন্তরিকতা সরাসরি এসে দেখার জন্য আপনাকে সাদর আমন্ত্রণ।
+              </p>
+
+              <div class="pt-2 grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs text-slate-700">
+                <div class="flex items-center gap-2">
+                  <span class="w-2 h-2 rounded-full bg-cyan-600"></span>
+                  <span><strong>ক্যাম্পাস খোলা:</strong> শনি থেকে বৃহস্পতি (সকাল ৮টা – বিকাল ৫টা)</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <span class="w-2 h-2 rounded-full bg-cyan-600"></span>
+                  <span><strong>অ্যাডমিশন হেল্পলাইন:</strong> +৮৮০১৭১১-XXXXXX</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="lg:col-span-5 flex flex-col sm:flex-row lg:flex-col gap-3 justify-center">
+              <a href="https://maps.google.com/?q=House+12+Road+Avenue+8+Block+M+Banasree+Dhaka" target="_blank" rel="noopener noreferrer" class="px-6 py-3.5 rounded-2xl bg-slate-900 hover:bg-slate-800 text-white font-bold text-xs sm:text-sm shadow-sm transition-all text-center inline-flex items-center justify-center gap-2">
+                <svg class="w-4 h-4 text-cyan-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                </svg>
+                <span>গুগল ম্যাপে লোকেশন দেখুন ↗</span>
+              </a>
+              <a href="contact.html" class="px-6 py-3.5 rounded-2xl bg-cyan-50 hover:bg-cyan-100 text-cyan-800 font-bold text-xs sm:text-sm border border-cyan-200 transition-all text-center inline-flex items-center justify-center gap-2">
+                <span>যোগাযোগ ও অ্যাপয়েন্টমেন্ট পেজ →</span>
+              </a>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Admission CTA Banner (Clean Light Theme) -->
+    <section class="py-16 bg-gradient-to-r from-cyan-50 via-teal-50/60 to-white font-bengali border-t border-slate-200 relative overflow-hidden">
+      <!-- Ambient Moving Glow Orbs -->
+      <div class="absolute -top-12 -left-12 w-64 h-64 bg-cyan-400/15 rounded-full blur-2xl pointer-events-none moving-object-1"></div>
+      <div class="absolute -bottom-12 -right-12 w-64 h-64 bg-teal-400/15 rounded-full blur-2xl pointer-events-none moving-object-2"></div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="flex flex-col lg:flex-row items-center justify-between gap-8 text-center lg:text-left">
+          <div class="space-y-3 max-w-2xl">
+            <span class="px-3 py-1 rounded-full text-xs font-bold bg-cyan-100 text-cyan-800 border border-cyan-200 inline-flex items-center gap-2 shadow-2xs">
+              <span class="w-2 h-2 rounded-full bg-cyan-600 animate-ping"></span>
+              <span>শিক্ষাবর্ষ ২০২৭: প্লে থেকে ৯ম শ্রেণিতে ভর্তি চলছে</span>
+            </span>
+            <h2 class="text-2xl sm:text-4xl font-black text-slate-900 leading-snug">আপনার সন্তানের আদর্শিক ও আধুনিক শিক্ষার সূচনা হোক ইউকায়</h2>
+            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+              বনশ্রী স্থায়ী ক্যাম্পাস: বাড়ি: ১২, রোড: এভিনিউ-৮, ব্লক: এম, বনশ্রী, ঢাকা, বাংলাদেশ, ১২১৯। আসন সংখ্যা সীমিত।
+            </p>
+          </div>
+
+          <div class="flex flex-wrap items-center justify-center gap-4 shrink-0">
+            <a href="https://admissionform.ukacollegiate.school/" target="_blank" rel="noopener noreferrer" class="px-8 py-4 rounded-2xl bg-cyan-700 hover:bg-cyan-800 text-white font-bold text-sm shadow-md transition-all hover:-translate-y-0.5 inline-flex items-center gap-2">
+              <span>অনলাইনে ভর্তি ফরম পূরণ ↗</span>
+            </a>
+            <a href="contact.html" class="px-7 py-4 rounded-2xl bg-white hover:bg-slate-50 text-slate-800 font-bold text-sm border border-slate-200 shadow-2xs transition-all hover:-translate-y-0.5">
+              <span>ক্যাম্পাস ভিজিট ও যোগাযোগ</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  
+    <!-- ========================================================
+         LOCAL SEO FAQ SECTION (Banasree, Rampura, Aftab Nagar, Khilgaon)
+         ======================================================== -->
+    <section class="py-12 sm:py-16 bg-slate-50 border-t border-slate-200/80 reveal-on-scroll">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="text-center max-w-2xl mx-auto mb-8 sm:mb-10 space-y-2">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-cyan-100 text-cyan-800 text-xs font-bold">
+            <span class="w-2 h-2 rounded-full bg-cyan-600 animate-pulse"></span>
+            <span>অভিভাবক জিজ্ঞাসা ও উত্তর</span>
+          </div>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
+            ক্যাম্পাস ও পরিবেশ সংক্রান্ত প্রশ্নোত্তর (Campus FAQ)
+          </h2>
+          <p class="text-xs sm:text-sm text-slate-500">
+            বনশ্রী স্থায়ী ক্যাম্পাসের সুযোগ-সুবিধা, নিরাপত্তা ও যাতায়াত তথ্য
+          </p>
+        </div>
+
+        <div class="faq-container space-y-3">
+        <!-- FAQ Item 1 -->
+        <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-xs hover:border-cyan-400 transition-all">
+          <button type="button" class="faq-toggle-btn w-full p-4 sm:p-5 text-left flex items-center justify-between gap-4 font-bold text-slate-900 text-xs sm:text-sm focus:outline-none" aria-expanded="false">
+            <span class="flex items-center gap-2.5">
+              <span class="w-6 h-6 rounded-full bg-cyan-100 text-cyan-800 flex items-center justify-center text-xs font-bold shrink-0">1</span>
+              <span>ইউকা স্কুলের বনশ্রী ক্যাম্পাসের নিরাপত্তা ব্যবস্থা কেমন?</span>
+            </span>
+            <svg class="faq-icon w-4 h-4 text-cyan-700 shrink-0 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+          </button>
+          <div class="faq-answer hidden px-5 pb-5 text-xs sm:text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-3">
+            সম্পূর্ণ ক্যাম্পাস এলাকা সার্বক্ষণিক সিসিটিভি ক্যামেরা দ্বারা নিয়ন্ত্রিত এবং পেশাদার নিরাপত্তা প্রহরী দ্বারা সুরক্ষিত। অভিভাবকদের বায়োমেট্রিক ও গেটপাস ছাড়া বহিরাগত কারও প্রবেশাধিকার নেই।
+          </div>
+        </div>
+
+        <!-- FAQ Item 2 -->
+        <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-xs hover:border-cyan-400 transition-all">
+          <button type="button" class="faq-toggle-btn w-full p-4 sm:p-5 text-left flex items-center justify-between gap-4 font-bold text-slate-900 text-xs sm:text-sm focus:outline-none" aria-expanded="false">
+            <span class="flex items-center gap-2.5">
+              <span class="w-6 h-6 rounded-full bg-cyan-100 text-cyan-800 flex items-center justify-center text-xs font-bold shrink-0">2</span>
+              <span>শ্রেণিকক্ষ ও ল্যাবরেটরি কি শতভাগ এসি নিয়ন্ত্রিত?</span>
+            </span>
+            <svg class="faq-icon w-4 h-4 text-cyan-700 shrink-0 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+          </button>
+          <div class="faq-answer hidden px-5 pb-5 text-xs sm:text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-3">
+            হ্যাঁ, প্রতিটি শ্রেণিকক্ষ, বিজ্ঞান ল্যাব, কম্পিউটার ল্যাব, অডিটোরিয়াম ও লাইব্রেরি সম্পূর্ণ শীতাতপ নিয়ন্ত্রিত (AC) এবং স্বাস্থ্যসম্মত এয়ার সার্কুলেশন সমৃদ্ধ।
+          </div>
+        </div>
+
+        <!-- FAQ Item 3 -->
+        <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-xs hover:border-cyan-400 transition-all">
+          <button type="button" class="faq-toggle-btn w-full p-4 sm:p-5 text-left flex items-center justify-between gap-4 font-bold text-slate-900 text-xs sm:text-sm focus:outline-none" aria-expanded="false">
+            <span class="flex items-center gap-2.5">
+              <span class="w-6 h-6 rounded-full bg-cyan-100 text-cyan-800 flex items-center justify-center text-xs font-bold shrink-0">3</span>
+              <span>রামপুরা ব্রিজ, আফতাবনগর বা খিলগাঁও থেকে ক্যাম্পাসে আসা কতটা সহজ?</span>
+            </span>
+            <svg class="faq-icon w-4 h-4 text-cyan-700 shrink-0 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+          </button>
+          <div class="faq-answer hidden px-5 pb-5 text-xs sm:text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-3">
+            বনশ্রী মেইন এভিনিউয়ের ঠিক কাছে হওয়ায় রামপুরা ব্রিজ থেকে রিকশায় ৫ মিনিট এবং আফতাবনগর ও খিলগাঁও থেকে ১০-১২ মিনিটের দূরত্বে ক্যাম্পাস অবস্থিত।
+          </div>
+        </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- Global Footer Mount Point -->
+  <div id="footer-root"></div>
+
+  <!-- Global Scripts -->
+  <script src="js/site-data.js?v=2028s40"></script>
+  <script src="js/translations_dict.js"></script>
+  <script src="js/i18n.js?v=2028z1"></script>
+  <script src="js/components.js?v=2028s11"></script>
+  <script src="js/main.js?v=2028s10"></script>
+
+  <!-- Campus Full Photo Lightbox Modal -->
+  <div id="campusPhotoModal" class="fixed inset-0 z-50 bg-slate-950/85 backdrop-blur-md hidden items-center justify-center p-4 transition-all duration-300 font-bengali">
+    <div class="relative max-w-5xl w-full bg-white rounded-3xl overflow-hidden shadow-2xl border border-white/20">
+      <!-- Modal Header -->
+      <div class="p-4 sm:p-5 bg-slate-900 text-white flex items-center justify-between border-b border-slate-800">
+        <div>
+          <h3 class="font-bold text-sm sm:text-base flex items-center gap-2">
+            <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse"></span>
+            <span>ইউকা কলেজিয়েট স্কুল — মূল স্থায়ী ক্যাম্পাস ভবন</span>
+          </h3>
+          <p class="text-[11px] text-slate-400 mt-0.5">বাড়ি: ১২, রোড: এভিনিউ-৮, ব্লক: এম, বনশ্রী, ঢাকা, বাংলাদেশ, ১২১৯</p>
+        </div>
+        <button type="button" id="btnCloseCampusModal" class="p-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white transition-all">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <!-- Modal Body Full Image -->
+      <div class="p-4 sm:p-6 bg-slate-950 flex items-center justify-center max-h-[85vh] overflow-hidden">
+        <img id="campusModalImg" src="school-building.webp" alt="UKA Campus Building Full Resolution" class="max-w-full max-h-[80vh] object-contain drop-shadow-2xl">
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function() {
+      const clickWrap = document.getElementById('campusBuildingClickWrap');
+      const modal = document.getElementById('campusPhotoModal');
+      const closeBtn = document.getElementById('btnCloseCampusModal');
+      const modalImg = document.getElementById('campusModalImg');
+      const heroImg = document.getElementById('campusSchoolBuildingHero');
+
+      function openModal() {
+        if (!modal) return;
+        if (heroImg && modalImg) modalImg.src = heroImg.src;
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+        document.body.style.overflow = 'hidden';
+      }
+
+      function closeModal() {
+        if (!modal) return;
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+        document.body.style.overflow = '';
+      }
+
+      if (clickWrap) clickWrap.addEventListener('click', openModal);
+      if (closeBtn) closeBtn.addEventListener('click', closeModal);
+      if (modal) {
+        modal.addEventListener('click', function(e) {
+          if (e.target === modal) closeModal();
+        });
+      }
+      document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape' && modal && !modal.classList.contains('hidden')) {
+          closeModal();
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

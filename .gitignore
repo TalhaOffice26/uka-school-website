@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Raw Media Folders (Already hosted on Cloudflare R2 CDN)
+Books/
+campus page picture/
+Cultural accademi/
+Hostel picture/
+Karate/
+Uka hibz/
+
+# Temporary / Scratch scripts & logs
+scratch/
+scripts/
+*.py
+*.log
+untranslated.json
+unique_untranslated.txt
+prospectus_wings_extracted.txt
+
+# System Files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+.vercel
+.env*

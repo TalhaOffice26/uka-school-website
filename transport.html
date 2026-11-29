@@ -1,0 +1,1047 @@
+<!DOCTYPE html>
+<html lang="bn" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>স্কুল এসি পরিবহন ও বাস সার্ভিস | বনশ্রী, রামপুরা, আফতাবনগর, খিলগাঁও ও বাড্ডা রুট | UKA School Transport</title>
+  <meta name="description" content="ইউকা কলেজিয়েট স্কুলের নিজস্ব এসি পরিবহন নেটওয়ার্ক। বনশ্রী, দক্ষিণ বনশ্রী, রামপুরা, আফতাবনগর, খিলগাঁও, মালিবাগ ও বাড্ডা এলাকায় সার্বক্ষণিক জিপিএস ট্র্যাকিং ও অভিজ্ঞ সহকারীদের সাথে নির্ভরযোগ্য যাতায়াত।">
+  <meta name="keywords" content="best school in banasree, best school in rampura, best school in aftab nagar, best school in khilgaon, top english medium school in banasree, top school in banasree dhaka, best islamic school in banasree, best hifz school in banasree, school admission 2027 banasree, uka school banasree, uka collegiate school, ইউকা কলেজিয়েট স্কুল, বনশ্রী সেরা স্কুল, রামপুরা সেরা স্কুল, আফতাবনগর সেরা স্কুল, খিলগাঁও সেরা স্কুল, বনশ্রী ইংলিশ ভার্সন স্কুল">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ukacollegiate.school/transport.html">
+  <meta property="og:title" content="স্কুল পরিবহন ও ই-বাস সুবিধা | ইউকা কলেজিয়েট স্কুল">
+  <meta property="og:description" content="ইউকা কলেজিয়েট স্কুলের পরিবেশবান্ধব ই-বাস (E-Bus) ও প্রাতিষ্ঠানিক মাইক্রোবাস সার্ভিস। প্রসপেক্টাস অনুযায়ী স্বচ্ছ ভাড়া ও নিরাপদ যাতায়াত।">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1557223562-6c77ef16210f?auto=format&fit=crop&w=1200&q=80">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png?v=2028z1">
+  <link rel="apple-touch-icon" href="favicon.png?v=2028z1">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            uka: {
+              teal: '#0e7490',
+              darkteal: '#083344',
+              gold: '#f59e0b',
+              navy: '#0f172a'
+            }
+          },
+          fontFamily: {
+            bengali: ['"Hind Siliguri"', 'sans-serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Google Fonts: Hind Siliguri & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="css/style.css?v=2028s32">
+
+  <!-- Distinct Section Animations -->
+  <style>
+    /* Ambient Glow Animations */
+    @keyframes floatOrb1 {
+      0%, 100% { transform: translate(0px, 0px) scale(1); }
+      50% { transform: translate(12px, -15px) scale(1.05); }
+    }
+    @keyframes floatOrb2 {
+      0%, 100% { transform: translate(0px, 0px) scale(1); }
+      50% { transform: translate(-15px, 12px) scale(1.04); }
+    }
+    .moving-ambient-1 { animation: floatOrb1 8s ease-in-out infinite; }
+    .moving-ambient-2 { animation: floatOrb2 10s ease-in-out infinite; }
+
+    /* Section 1: Hero Zoom/Scale in - Fast & Snappy (Homepage speed) */
+    .hero-scale-in {
+      animation: heroScale 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+    @keyframes heroScale {
+      from { opacity: 0; transform: scale(0.98) translateY(12px); }
+      to { opacity: 1; transform: scale(1) translateY(0); }
+    }
+
+    /* Section 2: Staggered Slide Up - Fast & Snappy */
+    .stagger-up {
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity 0.35s cubic-bezier(0.16, 1, 0.3, 1), transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .stagger-up.reveal-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Section 3: Shimmer Glow on Calculator */
+    .calc-glow-border {
+      background: linear-gradient(135deg, rgba(14, 116, 144, 0.15) 0%, rgba(245, 158, 11, 0.15) 50%, rgba(13, 148, 136, 0.15) 100%);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .calc-glow-border:hover {
+      box-shadow: 0 15px 35px -5px rgba(14, 116, 144, 0.12);
+      transform: translateY(-2px);
+    }
+
+    /* Section 4: Horizontal reveals - Fast & Snappy */
+    .slide-from-left {
+      opacity: 0;
+      transform: translateX(-18px);
+      transition: opacity 0.35s cubic-bezier(0.16, 1, 0.3, 1), transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .slide-from-right {
+      opacity: 0;
+      transform: translateX(18px);
+      transition: opacity 0.35s cubic-bezier(0.16, 1, 0.3, 1), transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .slide-from-left.reveal-visible,
+    .slide-from-right.reveal-visible {
+      opacity: 1;
+      transform: translateX(0);
+    }
+
+    /* Section 5: Step pulse connector */
+    @keyframes stepPulse {
+      0%, 100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(14, 116, 144, 0.3); }
+      50% { transform: scale(1.04); box-shadow: 0 0 0 6px rgba(14, 116, 144, 0); }
+    }
+    .step-number-pulse {
+      animation: stepPulse 2s infinite ease-in-out;
+    }
+
+    /* Section 6: Accent hover cards */
+    .rule-card {
+      transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .rule-card:hover {
+      transform: translateY(-4px);
+      border-color: #0e7490;
+      box-shadow: 0 12px 24px -6px rgba(14, 116, 144, 0.08);
+    }
+  </style>
+  <!-- Local SEO Geo Meta Tags (Targeting Banasree, Rampura, Aftab Nagar, Khilgaon) -->
+  <meta name="geo.region" content="BD-13">
+  <meta name="geo.placename" content="Banasree, Rampura, Aftab Nagar, Khilgaon, Dhaka">
+  <meta name="geo.position" content="23.7646;90.4357">
+  <meta name="ICBM" content="23.7646, 90.4357">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <link rel="canonical" href="https://ukacollegiate.school/transport.html ">
+
+  <!-- Comprehensive Local SEO & Educational Organization Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "School",
+    "@id": "https://ukacollegiate.school/#school",
+    "name": "ইউকা কলেজিয়েট স্কুল (UKA Collegiate School)",
+    "alternateName": [
+      "UKA Collegiate School Banasree",
+      "Best School in Banasree",
+      "Best School in Rampura",
+      "Best School in Aftab Nagar",
+      "Best School in Khilgaon",
+      "ইউকা স্কুল বনশ্রী"
+    ],
+    "url": "https://ukacollegiate.school",
+    "logo": "https://ukacollegiate.school/uka%20school%20logo.png",
+    "image": "https://ukacollegiate.school/uka%20school%20logo.png",
+    "description": "ইউকা কলেজিয়েট স্কুল (UKA Collegiate School) - বনশ্রী, রামপুরা, আফতাবনগর ও খিলগাঁও এলাকার সেরা আধুনিক ইসলামিক ও ইংলিশ ভার্সন স্কুল। প্লে থেকে ১০ম শ্রেণি ও হিফযুল কুরআন।",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "House: 12, Road: Avenue-8, Block: M, Banasree, Dhaka, Bangladesh, 1219",
+      "addressLocality": "Rampura, Dhaka",
+      "addressRegion": "Dhaka",
+      "postalCode": "1219",
+      "addressCountry": "BD"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 23.7646,
+      "longitude": 90.4357
+    },
+    "areaServed": [
+      {"@type": "Place", "name": "Banasree"},
+      {"@type": "Place", "name": "Rampura"},
+      {"@type": "Place", "name": "Aftab Nagar"},
+      {"@type": "Place", "name": "Khilgaon"},
+      {"@type": "Place", "name": "South Banasree"},
+      {"@type": "Place", "name": "Mahanagar Project"},
+      {"@type": "Place", "name": "Malibagh"},
+      {"@type": "Place", "name": "Badda"},
+      {"@type": "Place", "name": "Dhaka"}
+    ],
+    "telephone": "+8801844040404",
+    "email": "info@ukacollegiate.school",
+    "priceRange": "৳৳",
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Educational Programs",
+      "itemListElement": [
+        {"@type": "Offer", "itemOffered": {"@type": "Course", "name": "Play to Grade 10 English & Bangla Version"}},
+        {"@type": "Offer", "itemOffered": {"@type": "Course", "name": "Hifzul Quran with Modern Academic Schooling"}},
+        {"@type": "Offer", "itemOffered": {"@type": "Course", "name": "Daycare and Residential Hostel Facility"}}
+      ]
+    }
+  }
+  </script>
+
+
+  <!-- Local SEO FAQPage Structured Data -->
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "স্কুলের পরিবহন কোন কোন এলাকায় শিক্ষার্থীদের হোম-পিকআপ দেয়?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "বনশ্রী (ব্লক এ থেকে এম), দক্ষিণ বনশ্রী, রামপুরা ব্রিজ ও মহানগর প্রজেক্ট, আফতাবনগর, খিলগাঁও (তিলপাপাড়া, গোড়ান), মালিবাগ এবং মধ্য ও দক্ষিণ বাড্ডা এলাকায় সার্ভিস রয়েছে।"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "পরিবহনে শিক্ষার্থীদের সুরক্ষায় কী কী ব্যবস্থা রয়েছে?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "প্রতিটি গাড়িতে লাইভ জিপিএস ট্র্যাকিং, অভিজ্ঞ চালক এবং শিক্ষার্থীদের ওঠা-নামা করানো ও যত্ন নেওয়ার জন্য দায়িত্বপ্রাপ্ত নারী সহকারী উপস্থিত থাকেন।"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "পরিবহন ফি কীভাবে পরিশোধ করতে হয়?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "শিক্ষার্থীর মাসিক বেতন ফি'র সাথে সহজেই ডিজিটাল ব্যাংকিং (বিকাশ/নগদ) অথবা স্কুল বুথে পরিবহন ফি পরিশোধ করা যায়।"
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body class="bg-white text-slate-800 font-bengali antialiased selection:bg-cyan-500 selection:text-white overflow-x-clip">
+
+  <!-- Top Announcement Bar Mount Point -->
+  <div id="top-announcement-root"></div>
+
+  <!-- Global Header Mount Point -->
+  <div id="navbar-root"></div>
+
+  <!-- Main Content -->
+  <main class="overflow-hidden">
+
+    <!-- ============================================================== -->
+    <!-- SECTION 1: HERO (CLEAN, NO OVERLAY BADGES ON IMAGE, FADE-IN)   -->
+    <!-- ============================================================== -->
+    <section class="relative pt-7 pb-16 sm:pt-9 sm:pb-20 bg-gradient-to-b from-white via-cyan-50/20 to-slate-50 border-b border-slate-200 overflow-hidden font-bengali">
+      <!-- Soft ambient backdrop light (far in background) -->
+      <div class="absolute top-10 left-1/4 w-80 h-80 bg-cyan-200/25 rounded-full blur-3xl pointer-events-none moving-ambient-1"></div>
+      <div class="absolute bottom-5 right-10 w-80 h-80 bg-teal-100/30 rounded-full blur-3xl pointer-events-none moving-ambient-2"></div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+          
+          <!-- Hero Left Column: Authentic Prospectus Content -->
+          <div class="lg:col-span-7 space-y-6 hero-scale-in">
+            
+            <!-- Prospectus Reference Badge -->
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-cyan-100/90 text-cyan-800 font-sans font-bold text-xs sm:text-sm border border-cyan-200 shadow-2xs">
+              <span class="w-2 h-2 rounded-full bg-cyan-600 animate-ping"></span>
+              <span class="cms-transport-hero-badge font-bengali font-bold">পরিবেশবান্ধব ই-বাস ও মাইক্রোবাস ব্যবস্থা</span>
+            </div>
+
+            <!-- Title -->
+            <h1 class="text-3xl sm:text-5xl lg:text-5xl font-black text-slate-900 leading-tight tracking-tight">
+              <span class="cms-transport-hero-title">ইউকা কলেজিয়েট স্কুল — আধুনিক ও নিরাপদ পরিবহন ব্যবস্থা</span>
+            </h1>
+
+            <!-- Subtitle -->
+            <p class="text-sm sm:text-base text-slate-700 leading-relaxed text-justify cms-transport-hero-sub">
+              শিক্ষার্থীদের নিরাপদ ও আরামদায়ক যাতায়াতে পরিচালিত হচ্ছে পরিবেশবান্ধব আধুনিক ই-বাস (E-Bus) ও বিশেষ প্রাতিষ্ঠানিক মাইক্রোবাস সার্ভিস। নির্দিষ্ট সময় ও পয়েন্টে চালক, আয়া ও বয়দের সহায়তায় নিবিড় তত্ত্বাবধানে শিক্ষার্থীদের আনা-নেওয়া সম্পন্ন হয়।
+            </p>
+
+            <!-- Action Buttons -->
+            <div class="pt-2 flex flex-wrap items-center gap-3">
+              <a href="#calculator" class="px-7 py-3.5 rounded-2xl bg-cyan-700 hover:bg-cyan-800 text-white font-bold text-xs sm:text-sm shadow-md transition-all flex items-center justify-center gap-2 hover:shadow-cyan-700/20 hover:-translate-y-0.5">
+                <span>মাসিক ভাড়া ক্যালকুলেটর</span>
+                <svg class="w-4 h-4 text-cyan-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+              </a>
+              <a href="#rules" class="px-6 py-3.5 rounded-2xl bg-white hover:bg-slate-50 text-slate-800 font-bold text-xs sm:text-sm border border-slate-200 transition-all flex items-center justify-center gap-2 hover:border-cyan-300 shadow-2xs hover:shadow-xs">
+                <span>পরিবহন নীতিমালা ও নিয়ম</span>
+              </a>
+              <a href="tel:+8801407063430" class="cms-helpline-phone-link px-6 py-3.5 rounded-2xl bg-amber-50 hover:bg-amber-100/80 text-amber-900 font-bold text-xs sm:text-sm border border-amber-200 transition-all flex items-center justify-center gap-2 shadow-2xs">
+                <svg class="w-4 h-4 text-amber-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                <span>হেল্পলাইন: <span class="cms-transport-helpline">01407063430</span></span>
+              </a>
+            </div>
+
+            <!-- Floating Highlights Strip -->
+            <div class="pt-4 grid grid-cols-3 gap-3 border-t border-slate-200/80">
+              <div class="p-3 rounded-2xl bg-cyan-50/70 border border-cyan-100 text-center hover:bg-cyan-100/70 transition-colors">
+                <div class="text-base sm:text-lg font-black text-cyan-800">২ কি.মি. জোন</div>
+                <div class="text-[11px] font-semibold text-slate-600 mt-0.5">ই-বাস প্রাইমারি এলাকা</div>
+              </div>
+              <div class="p-3 rounded-2xl bg-amber-50/70 border border-amber-100 text-center hover:bg-amber-100/70 transition-colors">
+                <div class="text-base sm:text-lg font-black text-amber-800">১-১০ তারিখ</div>
+                <div class="text-[11px] font-semibold text-slate-600 mt-0.5">অগ্রিম মাসিক ফি</div>
+              </div>
+              <div class="p-3 rounded-2xl bg-teal-50/70 border border-teal-100 text-center hover:bg-teal-100/70 transition-colors">
+                <div class="text-base sm:text-lg font-black text-teal-800">১০০% কেয়ার</div>
+                <div class="text-[11px] font-semibold text-slate-600 mt-0.5">আয়া ও বয় সহায়তা</div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Hero Right Column: 100% CLEAN IMAGE CARD (NO CLUTTERED OVERLAYS) -->
+          <div class="lg:col-span-5 hero-scale-in">
+            <div class="rounded-3xl p-2.5 bg-gradient-to-br from-white via-slate-50 to-slate-100 shadow-xl border border-slate-200">
+              <div class="relative h-72 sm:h-84 md:h-96 rounded-2xl overflow-hidden shadow-inner bg-slate-100 group">
+                <img src="https://images.unsplash.com/photo-1557223562-6c77ef16210f?auto=format&fit=crop&w=800&q=80" alt="ইউকা কলেজিয়েট স্কুল পরিবহন ব্যবস্থা" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105 cms-transport-hero-img" loading="eager">
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================== -->
+    <!-- SECTION 2: বাহন ও সেবা বিভাগ (PROSPECTUS PAGE 30 2 VEHICLES)     -->
+    <!-- ============================================================== -->
+    <section class="py-14 sm:py-20 bg-white border-b border-slate-200 font-bengali">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="text-center max-w-3xl mx-auto mb-12 stagger-up">
+          <span class="px-3.5 py-1.5 rounded-full text-xs font-bold bg-cyan-100 text-cyan-800 border border-cyan-200 inline-flex items-center gap-2 shadow-2xs font-sans">
+            <span class="w-2 h-2 rounded-full bg-cyan-600 animate-ping"></span>
+            <span class="font-bengali">ইউকা পরিবহন ফ্লিট</span>
+          </span>
+          <h2 class="text-2xl sm:text-4xl font-black text-slate-900 mt-3 leading-snug">
+            ই-বাস (E-Bus) ও প্রাতিষ্ঠানিক মাইক্রোবাস
+          </h2>
+          <p class="text-xs sm:text-sm text-slate-600 mt-2 max-w-2xl mx-auto leading-relaxed">
+             ইউকা কলেজিয়েট স্কুলে শিক্ষার্থীদের দৈনন্দিন যাতায়াত ও প্রাতিষ্ঠানিক বিভিন্ন কার্যক্রমে ব্যবহৃত দুটি প্রধান বাহন:
+          </p>
+        </div>
+
+        <!-- Dynamic Vehicle Container (Managed via Admin Panel) -->
+        <div id="transportVehiclesList" class="grid grid-cols-1 md:grid-cols-2 gap-8">
+          
+          <!-- Vehicle 1: E-Bus (Rich Card with Image & Badges) -->
+          <div class="rounded-3xl p-6 sm:p-8 bg-gradient-to-br from-cyan-50/60 via-white to-slate-50 border border-cyan-200/90 shadow-sm hover:shadow-2xl hover:shadow-cyan-500/10 transition-all duration-300 stagger-up reveal-visible space-y-6 group relative overflow-hidden flex flex-col justify-between hover-lift" data-vehicle-id="v_ebus">
+            <div class="absolute -top-16 -right-16 w-36 h-36 bg-cyan-300/20 rounded-full blur-2xl group-hover:scale-150 transition-transform duration-300 pointer-events-none"></div>
+
+            <div class="space-y-5">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span class="px-3.5 py-1 rounded-full bg-cyan-600 text-white font-bold text-xs font-sans tracking-wide shadow-xs flex items-center gap-1.5">
+                  <span class="w-1.5 h-1.5 rounded-full bg-white animate-pulse"></span>
+                  E-Bus Service
+                </span>
+                <span class="text-xs font-bold bg-cyan-100 text-cyan-800 px-3 py-1 rounded-xl border border-cyan-200">
+                  ২ কি.মি. জোন
+                </span>
+              </div>
+
+              <!-- Vehicle Image Frame -->
+              <div class="relative h-60 sm:h-72 rounded-2xl overflow-hidden bg-slate-100 border border-slate-200/80 shadow-md group/img">
+                <img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=800&q=80" alt="পরিবেশবান্ধব ই-বাস (E-Bus)" class="w-full h-full object-cover group-hover/img:scale-105 transition-transform duration-300 ease-out" loading="lazy">
+                <div class="absolute inset-0 bg-gradient-to-t from-slate-900/60 via-transparent to-transparent opacity-60 group-hover/img:opacity-30 transition-opacity"></div>
+                <div class="absolute bottom-3 left-3 right-3 flex items-center justify-between text-white text-xs font-bold drop-shadow">
+                  <span class="bg-black/50 backdrop-blur-md px-3 py-1 rounded-xl border border-white/20 text-xs">
+                    পরিবেশবান্ধব ই-বাস (E-Bus)
+                  </span>
+                  <span class="text-[11px] bg-white/20 backdrop-blur-md px-2.5 py-0.5 rounded-lg border border-white/20 font-sans">
+                    ইউকা ফ্লিট
+                  </span>
+                </div>
+              </div>
+
+              <div class="space-y-3">
+                <h3 class="text-xl sm:text-2xl font-black text-slate-900 group-hover:text-cyan-800 transition-colors">
+                  পরিবেশবান্ধব ই-বাস (E-Bus)
+                </h3>
+                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed text-justify" style="text-align: justify; text-justify: inter-word;">
+                  <strong>পরিবেশবান্ধব ই-বাস:</strong> প্রতিষ্ঠানের শিক্ষার্থীদের নিরাপদ ও নিয়মিত যাতায়াত সেবা প্রদানের জন্য ইউকা স্কুলে পরিবেশবান্ধব ই-বাস (E-Bus)-এর সুব্যবস্থা রয়েছে। দুই কিলোমিটারের মধ্যে অবস্থানরত শিক্ষার্থীরা প্রধানত এই ই-বাসে নিরাপদে আসা-যাওয়া করবে।
+                </p>
+              </div>
+            </div>
+
+            <div class="pt-4 border-t border-cyan-100 flex items-center gap-2.5 text-xs font-bold text-cyan-800">
+              <div class="w-6 h-6 rounded-lg bg-cyan-100 flex items-center justify-center shrink-0">
+                <svg class="w-4 h-4 text-cyan-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
+              </div>
+              <span>পরিচ্ছন্ন, শব্দহীন ও পরিবেশবান্ধব নিরাপদ যাতায়াত</span>
+            </div>
+          </div>
+
+          <!-- Vehicle 2: Microbus (Rich Card with Image & Badges) -->
+          <div class="rounded-3xl p-6 sm:p-8 bg-gradient-to-br from-amber-50/60 via-white to-slate-50 border border-amber-200/90 shadow-sm hover:shadow-2xl hover:shadow-amber-500/10 transition-all duration-300 stagger-up reveal-visible space-y-6 group relative overflow-hidden flex flex-col justify-between hover-lift" data-vehicle-id="v_microbus">
+            <div class="absolute -top-16 -right-16 w-36 h-36 bg-amber-300/20 rounded-full blur-2xl group-hover:scale-150 transition-transform duration-300 pointer-events-none"></div>
+
+            <div class="space-y-5">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span class="px-3.5 py-1 rounded-full bg-amber-600 text-white font-bold text-xs font-sans tracking-wide shadow-xs flex items-center gap-1.5">
+                  <span class="w-1.5 h-1.5 rounded-full bg-white animate-pulse"></span>
+                  School Microbus
+                </span>
+                <span class="text-xs font-bold bg-amber-100 text-amber-800 px-3 py-1 rounded-xl border border-amber-200">
+                  বিশেষ কার্যক্রম
+                </span>
+              </div>
+
+              <!-- Vehicle Image Frame -->
+              <div class="relative h-60 sm:h-72 rounded-2xl overflow-hidden bg-slate-100 border border-slate-200/80 shadow-md group/img">
+                <img src="https://pub-cbb58afd409249cea8fad5b066187d44.r2.dev/transport/UKA_Campus_School_Microbus_Van.jpg" alt="প্রাতিষ্ঠানিক মাইক্রোবাস (Microbus)" class="w-full h-full object-cover group-hover/img:scale-105 transition-transform duration-300 ease-out" loading="lazy">
+                <div class="absolute inset-0 bg-gradient-to-t from-slate-900/60 via-transparent to-transparent opacity-60 group-hover/img:opacity-30 transition-opacity"></div>
+                <div class="absolute bottom-3 left-3 right-3 flex items-center justify-between text-white text-xs font-bold drop-shadow">
+                  <span class="bg-black/50 backdrop-blur-md px-3 py-1 rounded-xl border border-white/20 text-xs">
+                    প্রাতিষ্ঠানিক মাইক্রোবাস (Microbus)
+                  </span>
+                  <span class="text-[11px] bg-white/20 backdrop-blur-md px-2.5 py-0.5 rounded-lg border border-white/20 font-sans">
+                    ইউকা ফ্লিট
+                  </span>
+                </div>
+              </div>
+
+              <div class="space-y-3">
+                <h3 class="text-xl sm:text-2xl font-black text-slate-900 group-hover:text-amber-800 transition-colors">
+                  প্রাতিষ্ঠানিক মাইক্রোবাস (Microbus)
+                </h3>
+                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed text-justify" style="text-align: justify; text-justify: inter-word;">
+                  <strong>প্রাতিষ্ঠানিক মাইক্রোবাস:</strong> ইউকা কলেজিয়েট স্কুলে একটি সুপরিসর মাইক্রোবাসও রয়েছে। যার মাধ্যমে স্কুলের বিভিন্ন কার্যক্রম পরিচালিত হয়। যেমন— জাতীয় বিভিন্ন ইভেন্ট ও প্রতিযোগিতায় শিক্ষার্থীদের নিয়ে যাওয়া, অফিশিয়াল কাজ এবং শিক্ষকদের বিভিন্ন প্রাতিষ্ঠানিক কাজে এ মাইক্রোবাস সার্বক্ষণিক ব্যবহৃত হয়।
+                </p>
+              </div>
+            </div>
+
+            <div class="pt-4 border-t border-amber-100 flex items-center gap-2.5 text-xs font-bold text-amber-800">
+              <div class="w-6 h-6 rounded-lg bg-amber-100 flex items-center justify-center shrink-0">
+                <svg class="w-4 h-4 text-amber-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
+              </div>
+              <span>জাতীয় ইভেন্ট, প্রতিযোগিতা ও শিক্ষক-কর্মকর্তা পরিবহন</span>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================================== -->
+    <!-- SECTION 2.5: নিরাপদ যাতায়াতের ৪টি সুশৃঙ্খল ধাপ (JOURNEY FLOW)   -->
+    <!-- ============================================================== -->
+    <section class="py-14 sm:py-20 bg-slate-50 border-b border-slate-200 font-bengali overflow-hidden relative">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="text-center max-w-3xl mx-auto mb-14 stagger-up">
+          <span class="px-3.5 py-1.5 rounded-full text-xs font-bold bg-teal-100 text-teal-800 border border-teal-200 inline-flex items-center gap-2 shadow-2xs font-sans">
+            <span class="w-2 h-2 rounded-full bg-teal-600 animate-ping"></span>
+            <span class="font-bengali">দৈনিক যাতায়াত অভিজ্ঞতা</span>
+          </span>
+          <h2 class="text-2xl sm:text-4xl font-black text-slate-900 mt-3 leading-snug">
+            ইউকা নিরাপদ যাতায়াতের ৪টি সুশৃঙ্খল ধাপ
+          </h2>
+          <p class="text-xs sm:text-sm text-slate-600 mt-2 max-w-2xl mx-auto leading-relaxed">
+            বাসা থেকে ক্যাম্পাস এবং ক্যাম্পাস থেকে বাসায় ফেরা—প্রতিটি মুহূর্তে শিক্ষার্থীর সর্বোচ্চ নিরাপত্তা ও অভিভাবকের প্রশান্তি নিশ্চিত করা হয়:
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <!-- Step 1 -->
+          <div class="p-6 rounded-3xl bg-white border border-slate-200/90 shadow-sm hover:shadow-xl transition-all duration-300 hover-lift group relative">
+            <div class="w-12 h-12 rounded-2xl bg-cyan-100 text-cyan-800 flex items-center justify-center font-black text-base mb-4 group-hover:scale-110 group-hover:bg-cyan-600 group-hover:text-white transition-all shadow-xs">
+              ০১
+            </div>
+            <h3 class="text-base font-black text-slate-900 mb-2">পয়েন্টে নিরাপদ পিকআপ</h3>
+            <p class="text-xs text-slate-600 leading-relaxed text-justify">
+              নির্ধারিত সময়ে নির্দিষ্ট পিকআপ পয়েন্টে আয়া ও বয়ের হাসিমুখ অভ্যর্থনা এবং নিরাপদে শিক্ষার্থীদের সিটে বসানো।
+            </p>
+          </div>
+
+          <!-- Step 2 -->
+          <div class="p-6 rounded-3xl bg-white border border-slate-200/90 shadow-sm hover:shadow-xl transition-all duration-300 hover-lift group relative">
+            <div class="w-12 h-12 rounded-2xl bg-teal-100 text-teal-800 flex items-center justify-center font-black text-base mb-4 group-hover:scale-110 group-hover:bg-teal-600 group-hover:text-white transition-all shadow-xs">
+              ০২
+            </div>
+            <h3 class="text-base font-black text-slate-900 mb-2">পরিবেশবান্ধব ইকো-ভ্রমণ</h3>
+            <p class="text-xs text-slate-600 leading-relaxed text-justify">
+              শব্দহীন ও ঝাঁকুনিমুক্ত পরিবেশবান্ধব ই-বাসে পরিচ্ছন্ন ও নিরাপদ আবহে শান্ত স্নিগ্ধ সকালের যাত্রা।
+            </p>
+          </div>
+
+          <!-- Step 3 -->
+          <div class="p-6 rounded-3xl bg-white border border-slate-200/90 shadow-sm hover:shadow-xl transition-all duration-300 hover-lift group relative">
+            <div class="w-12 h-12 rounded-2xl bg-amber-100 text-amber-800 flex items-center justify-center font-black text-base mb-4 group-hover:scale-110 group-hover:bg-amber-600 group-hover:text-white transition-all shadow-xs">
+              ০৩
+            </div>
+            <h3 class="text-base font-black text-slate-900 mb-2">ক্যাম্পাস ড্রপ ও ক্লাসে এন্ট্রি</h3>
+            <p class="text-xs text-slate-600 leading-relaxed text-justify">
+              স্কুল ক্যাম্পাসে পৌঁছে আয়া ও বয় কর্তৃক শিক্ষার্থীদের হাত ধরে শ্রেণিকক্ষে দায়িত্বপ্রাপ্ত শিক্ষকের নিকট সোপর্দকরণ।
+            </p>
+          </div>
+
+          <!-- Step 4 -->
+          <div class="p-6 rounded-3xl bg-white border border-slate-200/90 shadow-sm hover:shadow-xl transition-all duration-300 hover-lift group relative">
+            <div class="w-12 h-12 rounded-2xl bg-emerald-100 text-emerald-800 flex items-center justify-center font-black text-base mb-4 group-hover:scale-110 group-hover:bg-emerald-600 group-hover:text-white transition-all shadow-xs">
+              ০৪
+            </div>
+            <h3 class="text-base font-black text-slate-900 mb-2">অভিভাবকের কাছে ড্রপ-অফ</h3>
+            <p class="text-xs text-slate-600 leading-relaxed text-justify">
+              ছুটির পর একই সুশৃঙ্খল নিয়মে নির্দিষ্ট ড্রপ পয়েন্টে অভিভাবকের কাছে নিরাপদে শিক্ষার্থীকে হস্তান্তর সম্পন্ন।
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+      </div>
+    </section>
+
+    <!-- ============================================================== -->
+    <!-- SECTION 3: ভাড়ার সূত্র ও ক্যালকুলেটর (PROSPECTUS PAGE 30 FARES) -->
+    <!-- ============================================================== -->
+    <section id="calculator" class="py-16 sm:py-24 bg-slate-50 border-b border-slate-200 font-bengali">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <!-- Section Header -->
+        <div class="text-center max-w-3xl mx-auto mb-14 slide-from-left">
+          <span class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-cyan-100 text-cyan-800 text-xs font-bold font-sans">
+            <span class="w-2 h-2 rounded-full bg-cyan-600 animate-ping"></span>
+            <span class="font-bengali font-bold">দূরত্ব ও ভাড়া নির্ধারণ নীতিমালা</span>
+          </span>
+          <h2 class="text-2xl sm:text-4xl font-black text-slate-900 mt-3 leading-snug">
+            পরিবহনের মাসিক ভাড়া ও ক্যালকুলেটর
+          </h2>
+          <p class="text-xs sm:text-sm text-slate-600 mt-2 max-w-2xl mx-auto leading-relaxed">
+            ইউকা কলেজিয়েট স্কুল প্রসপেক্টাসে উল্লেখিত সুনির্দিষ্ট দূরত্বভিত্তিক মাসিক ভাড়ার কাঠামো:
+          </p>
+        </div>
+
+        <!-- Prospectus Official Fare Formula Callout Box -->
+        <div class="max-w-4xl mx-auto mb-12 p-6 sm:p-8 rounded-3xl bg-white border-2 border-cyan-300 shadow-md text-center slide-from-right">
+          <span class="text-xs font-bold uppercase tracking-wider text-cyan-700 block mb-2 font-sans">অফিসিয়াল ভাড়া সূত্র</span>
+          <h3 class="text-xl sm:text-3xl font-black text-slate-900 leading-snug">
+            ই-বাস : প্রথম ১ কি.মি. <span class="text-cyan-700">১,৫০০/- টাকা</span>
+          </h3>
+          <p class="text-sm sm:text-base text-slate-700 font-bold mt-2">
+            পরবর্তী প্রতি কি.মি এর জন্য <span class="text-amber-600">৫০০/- টাকা</span> হারে অতিরিক্ত ভাড়া প্রদান করতে হবে।
+          </p>
+          <div class="mt-4 inline-block px-4 py-1.5 rounded-xl bg-slate-100 text-slate-600 text-xs font-medium">
+            💡 <em>পরিবহন ভাড়া মাসিক টিউশন ফি-র সাথে প্রতি মাসের ১ থেকে ১০ তারিখের মধ্যে অগ্রিম পরিশোধ করতে হবে।</em>
+          </div>
+        </div>
+
+        <!-- Interactive Live Fare Calculator (Client-side JS) -->
+        <div class="max-w-2xl mx-auto p-6 sm:p-8 rounded-3xl bg-white border border-slate-200 shadow-xl calc-glow-border mb-14">
+          <div class="text-center mb-6">
+            <h4 class="text-lg font-black text-slate-900">দূরত্ব অনুযায়ী আপনার মাসিক ভাড়া হিসেব করুন</h4>
+            <p class="text-xs text-slate-500 mt-1">ক্যাম্পাস থেকে বাসার আনুমানিক দূরত্ব (কি.মি.) নির্বাচন করুন</p>
+          </div>
+
+          <div class="space-y-6">
+            <div>
+              <div class="flex justify-between items-center mb-2">
+                <label class="text-xs font-bold text-slate-700">দূরত্ব (কিলোমিটার):</label>
+                <span id="calcKmDisplay" class="text-sm font-black text-cyan-700 px-3 py-1 rounded-lg bg-cyan-50 border border-cyan-200">১ কি.মি.</span>
+              </div>
+              <input type="range" id="calcKmRange" min="1" max="10" value="1" step="1" class="w-full h-2.5 bg-slate-200 rounded-lg appearance-none cursor-pointer accent-cyan-600">
+              <div class="flex justify-between text-[10px] text-slate-400 font-sans mt-1">
+                <span>১ কি.মি.</span>
+                <span>৩ কি.মি.</span>
+                <span>৫ কি.মি.</span>
+                <span>৮ কি.মি.</span>
+                <span>১০ কি.মি.</span>
+              </div>
+
+              <!-- Quick Distance Pills -->
+              <div class="pt-3 flex flex-wrap items-center gap-1.5 justify-center">
+                <span class="text-[11px] font-bold text-slate-500 mr-1">দ্রুত নির্বাচন:</span>
+                <button type="button" class="quick-km-btn px-2.5 py-1 rounded-lg text-xs font-bold bg-slate-100 hover:bg-cyan-100 text-slate-700 hover:text-cyan-800 transition-colors" data-km="1">১ কি.মি.</button>
+                <button type="button" class="quick-km-btn px-2.5 py-1 rounded-lg text-xs font-bold bg-slate-100 hover:bg-cyan-100 text-slate-700 hover:text-cyan-800 transition-colors" data-km="2">২ কি.মি.</button>
+                <button type="button" class="quick-km-btn px-2.5 py-1 rounded-lg text-xs font-bold bg-slate-100 hover:bg-cyan-100 text-slate-700 hover:text-cyan-800 transition-colors" data-km="3">৩ কি.মি.</button>
+                <button type="button" class="quick-km-btn px-2.5 py-1 rounded-lg text-xs font-bold bg-slate-100 hover:bg-cyan-100 text-slate-700 hover:text-cyan-800 transition-colors" data-km="4">৪ কি.মি.</button>
+                <button type="button" class="quick-km-btn px-2.5 py-1 rounded-lg text-xs font-bold bg-slate-100 hover:bg-cyan-100 text-slate-700 hover:text-cyan-800 transition-colors" data-km="5">৫ কি.মি.</button>
+                <button type="button" class="quick-km-btn px-2.5 py-1 rounded-lg text-xs font-bold bg-slate-100 hover:bg-cyan-100 text-slate-700 hover:text-cyan-800 transition-colors" data-km="6">৬ কি.মি.</button>
+              </div>
+            </div>
+
+            <!-- Calculation Output Box -->
+            <div class="p-5 rounded-2xl bg-gradient-to-r from-cyan-50/80 via-white to-amber-50/80 border border-cyan-200 text-center">
+              <span class="text-xs font-semibold text-slate-600 block">আনুমানিক প্রদেয় মাসিক পরিবহন ফি</span>
+              <div id="calcFareResult" class="text-3xl sm:text-4xl font-black text-slate-900 mt-1 text-cyan-800">
+                ৳ ১,৫০০ <span class="text-xs font-bold text-slate-500">/মাস</span>
+              </div>
+              <p id="calcBreakdown" class="text-xs text-slate-500 mt-1.5 font-medium">
+                ভাড়া হিসাব: প্রথম ১ কি.মি. (৳ ১,৫০০)
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Distance Slab Table (1 to 6 km) -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 max-w-5xl mx-auto">
+          
+          <div class="p-5 rounded-2xl bg-white border border-slate-200 shadow-2xs hover:border-cyan-300 transition-all hover:-translate-y-1">
+            <span class="px-2.5 py-0.5 rounded-full bg-cyan-100 text-cyan-800 font-bold text-xs font-sans">১ কি.মি. দূরত্ব</span>
+            <div class="text-lg font-black text-slate-900 mt-2">৳ ১,৫০০ /মাস</div>
+            <p class="text-xs text-slate-500 mt-1">বনশ্রী ব্লক এম, এল, কে এবং ক্যাম্পাস সংলগ্ন এলাকা।</p>
+          </div>
+
+          <div class="p-5 rounded-2xl bg-white border border-slate-200 shadow-2xs hover:border-cyan-300 transition-all hover:-translate-y-1">
+            <span class="px-2.5 py-0.5 rounded-full bg-cyan-100 text-cyan-800 font-bold text-xs font-sans">২ কি.মি. দূরত্ব</span>
+            <div class="text-lg font-black text-slate-900 mt-2">৳ ২,০০০ /মাস</div>
+            <p class="text-xs text-slate-500 mt-1">সমগ্র বনশ্রী ব্লক (এ-জে), মেইন এভিনিউ ও আফতাবনগর প্রবেশমুখ।</p>
+          </div>
+
+          <div class="p-5 rounded-2xl bg-white border border-slate-200 shadow-2xs hover:border-cyan-300 transition-all hover:-translate-y-1">
+            <span class="px-2.5 py-0.5 rounded-full bg-cyan-100 text-cyan-800 font-bold text-xs font-sans">৩ কি.মি. দূরত্ব</span>
+            <div class="text-lg font-black text-slate-900 mt-2">৳ ২,৫০০ /মাস</div>
+            <p class="text-xs text-slate-500 mt-1">আফতাবনগর সেক্টর ১-৩ ও রামপুরা ব্রিজ / উলন বাজার এলাকা।</p>
+          </div>
+
+          <div class="p-5 rounded-2xl bg-white border border-slate-200 shadow-2xs hover:border-cyan-300 transition-all hover:-translate-y-1">
+            <span class="px-2.5 py-0.5 rounded-full bg-cyan-100 text-cyan-800 font-bold text-xs font-sans">৪ কি.মি. দূরত্ব</span>
+            <div class="text-lg font-black text-slate-900 mt-2">৳ ৩,০০০ /মাস</div>
+            <p class="text-xs text-slate-500 mt-1">খিলগাঁও, তিলপাপাড়া, গোড়ান ও ওয়াপদা রোড সংযোগ।</p>
+          </div>
+
+          <div class="p-5 rounded-2xl bg-white border border-slate-200 shadow-2xs hover:border-cyan-300 transition-all hover:-translate-y-1">
+            <span class="px-2.5 py-0.5 rounded-full bg-cyan-100 text-cyan-800 font-bold text-xs font-sans">৫ কি.মি. দূরত্ব</span>
+            <div class="text-lg font-black text-slate-900 mt-2">৳ ৩,৫০০ /মাস</div>
+            <p class="text-xs text-slate-500 mt-1">মধ্য বাড্ডা, দক্ষিণ বাড্ডা, মেরুল বাড্ডা ও ব্র্যাক ইউনিভার্সিটি রোড।</p>
+          </div>
+
+          <div class="p-5 rounded-2xl bg-white border border-slate-200 shadow-2xs hover:border-cyan-300 transition-all hover:-translate-y-1">
+            <span class="px-2.5 py-0.5 rounded-full bg-cyan-100 text-cyan-800 font-bold text-xs font-sans">৬ কি.মি. দূরত্ব</span>
+            <div class="text-lg font-black text-slate-900 mt-2">৳ ৪,০০০ /মাস</div>
+            <p class="text-xs text-slate-500 mt-1">মালিবাগ রেলগেট, শান্তিনগর ও ডেমরা স্টাফ কোয়ার্টার এক্সপ্রেস।</p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================================== -->
+    <!-- SECTION 4: পরিবহন নীতিমালা ও শৃঙ্খলা (PROSPECTUS PAGE 30 RULES)  -->
+    <!-- ============================================================== -->
+    <section id="rules" class="py-16 sm:py-24 bg-white border-b border-slate-200 font-bengali">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="text-center max-w-3xl mx-auto mb-16 slide-from-left">
+          <span class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-amber-100 text-amber-800 text-xs font-bold font-sans">
+            <span class="w-2 h-2 rounded-full bg-amber-600 animate-ping"></span>
+            <span class="font-bengali font-bold">পরিবহন সংক্রান্ত ৫টি গুরুত্বপূর্ণ নির্দেশনা</span>
+          </span>
+          <h2 class="text-2xl sm:text-4xl font-black text-slate-900 mt-3 leading-snug">
+            অভিভাবক ও শিক্ষার্থীর জন্য আবশ্যকীয় নিয়মাবলী
+          </h2>
+          <p class="text-xs sm:text-sm text-slate-600 mt-2 max-w-2xl mx-auto leading-relaxed">
+            সুশৃঙ্খল, নিরাপদ ও সময়নিষ্ঠ যাতায়াত নিশ্চিতকল্পে ইউকার প্রাতিষ্ঠানিক নীতিমালা:
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          
+          <!-- Rule 1 -->
+          <div class="p-6 rounded-3xl bg-slate-50 border border-slate-200 rule-card space-y-3">
+            <div class="flex items-center gap-3">
+              <span class="w-10 h-10 rounded-2xl bg-cyan-100 text-cyan-800 flex items-center justify-center font-bold text-sm shrink-0">০১</span>
+              <h3 class="font-black text-base text-slate-900">নির্দিষ্ট সময়ে গাড়িতে তুলে দেওয়া</h3>
+            </div>
+            <p class="text-xs text-slate-600 leading-relaxed text-justify">
+              <strong>অনুচ্ছেদ ৪:</strong> শিক্ষার্থীদের স্কুলে যাতায়াতের জন্য নির্দিষ্ট সময় নির্দিষ্ট স্থানে অভিভাবক শিক্ষার্থীকে গাড়িতে তুলে দেওয়ার ব্যবস্থা করবেন।
+            </p>
+          </div>
+
+          <!-- Rule 2 -->
+          <div class="p-6 rounded-3xl bg-slate-50 border border-slate-200 rule-card space-y-3">
+            <div class="flex items-center gap-3">
+              <span class="w-10 h-10 rounded-2xl bg-amber-100 text-amber-800 flex items-center justify-center font-bold text-sm shrink-0">০২</span>
+              <h3 class="font-black text-base text-slate-900">অপারগতায় চালককে অবহিতকরণ</h3>
+            </div>
+            <p class="text-xs text-slate-600 leading-relaxed text-justify">
+              <strong>অনুচ্ছেদ ৪:</strong> নির্দিষ্ট সময়ের মধ্যে গাড়িতে পৌঁছাতে সক্ষম না হলে চালককে তা পূর্বেই অবহিত করবেন। অন্যথায় শিক্ষার্থী গাড়িতে আসতে না পারলে কর্তৃপক্ষ দায়ী থাকবে না।
+            </p>
+          </div>
+
+          <!-- Rule 3 -->
+          <div class="p-6 rounded-3xl bg-slate-50 border border-slate-200 rule-card space-y-3">
+            <div class="flex items-center gap-3">
+              <span class="w-10 h-10 rounded-2xl bg-teal-100 text-teal-800 flex items-center justify-center font-bold text-sm shrink-0">০৩</span>
+              <h3 class="font-black text-base text-slate-900">চালক, আয়া ও বয়ের সক্রিয় সহায়তা</h3>
+            </div>
+            <p class="text-xs text-slate-600 leading-relaxed text-justify">
+              <strong>অনুচ্ছেদ ৫:</strong> শিক্ষার্থী বাসায় পৌঁছানোর ক্ষেত্রে গাড়ির চালক/আয়া/বয় হাত ধরে নামানো ও অভিভাবকের হাতে নিরাপদে হস্তান্তরে সহায়তা করবেন।
+            </p>
+          </div>
+
+          <!-- Rule 4 -->
+          <div class="p-6 rounded-3xl bg-slate-50 border border-slate-200 rule-card space-y-3">
+            <div class="flex items-center gap-3">
+              <span class="w-10 h-10 rounded-2xl bg-rose-100 text-rose-800 flex items-center justify-center font-bold text-sm shrink-0">০৪</span>
+              <h3 class="font-black text-base text-slate-900">যান্ত্রিক ত্রুটি বা উদ্ভূত পরিস্থিতি</h3>
+            </div>
+            <p class="text-xs text-slate-600 leading-relaxed text-justify">
+              <strong>অনুচ্ছেদ ৬:</strong> যান্ত্রিক ত্রুটি কিংবা উদ্ভূত পরিস্থিতির কারণে কোনো দিন পরিবহন সম্ভব না হলে কর্তৃপক্ষ আগেই অভিভাবককে অবহিত করবেন এবং অভিভাবক নিজ দায়িত্বে ঐ দিন শিক্ষার্থীকে আনা-নেওয়া করবেন।
+            </p>
+          </div>
+
+          <!-- Rule 5 -->
+          <div class="p-6 rounded-3xl bg-slate-50 border border-slate-200 rule-card space-y-3">
+            <div class="flex items-center gap-3">
+              <span class="w-10 h-10 rounded-2xl bg-emerald-100 text-emerald-800 flex items-center justify-center font-bold text-sm shrink-0">০৫</span>
+              <h3 class="font-black text-base text-slate-900">১-১০ তারিখের মধ্যে অগ্রিম ফি</h3>
+            </div>
+            <p class="text-xs text-slate-600 leading-relaxed text-justify">
+              <strong>অনুচ্ছেদ ৭:</strong> পরিবহন ভাড়া মাসিক টিউশন ফি-র সাথে প্রতি মাসের ১ থেকে ১০ তারিখের মধ্যে অগ্রিম পরিশোধ করতে হবে।
+            </p>
+          </div>
+
+          <!-- Rule 6 (Assurance) -->
+          <div class="p-6 rounded-3xl bg-cyan-50/70 border border-cyan-200 rule-card space-y-3">
+            <div class="flex items-center gap-3">
+              <span class="w-10 h-10 rounded-2xl bg-cyan-600 text-white flex items-center justify-center font-bold text-sm shrink-0">০৬</span>
+              <h3 class="font-black text-base text-slate-900">কঠোর তদারকি ও নিরাপত্তা</h3>
+            </div>
+            <p class="text-xs text-slate-700 leading-relaxed text-justify font-medium">
+              গাড়ির ভেতরে শৃঙ্খলা রক্ষা, সিটবেল্ট নিশ্চিতকরণ এবং অভিভাবক ছাড়া অন্য কারও হাতে শিক্ষার্থী হস্তান্তর না করার ক্ষেত্রে স্কুল প্রশাসন আপসহীন।
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================================== -->
+    <!-- SECTION 5: আবেদন প্রক্রিয়া (4 CONNECTED STEPS WITH PULSE)         -->
+    <!-- ============================================================== -->
+    <section class="py-16 sm:py-24 bg-slate-50 border-b border-slate-200 font-bengali">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="text-center max-w-3xl mx-auto mb-16 slide-from-right">
+          <span class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-cyan-100 text-cyan-800 text-xs font-bold font-sans">
+            <span class="w-2 h-2 rounded-full bg-cyan-600 animate-ping"></span>
+            <span class="font-bengali font-bold">সহজ ৪টি ধাপ</span>
+          </span>
+          <h2 class="text-2xl sm:text-4xl font-black text-slate-900 mt-3 leading-snug">
+            পরিবহন সেবা গ্রহণের আবেদন প্রক্রিয়া
+          </h2>
+          <p class="text-xs sm:text-sm text-slate-600 mt-2 max-w-2xl mx-auto leading-relaxed">
+            আপনার সন্তানের জন্য নির্ধারিত রুটের গাড়িতে আসন বরাদ্দ নিতে নিচের পদক্ষেপগুলো সম্পন্ন করুন:
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          
+          <div class="p-6 rounded-3xl bg-white border border-slate-200 shadow-2xs hover:border-cyan-400 transition-all hover-lift">
+            <div class="w-12 h-12 rounded-2xl bg-cyan-100 text-cyan-800 flex items-center justify-center font-black text-lg mb-4 step-number-pulse">
+              ০১
+            </div>
+            <h3 class="font-bold text-base text-slate-900 mb-2">আবেদন ফর্ম সংগ্রহ</h3>
+            <p class="text-xs text-slate-600 leading-relaxed text-justify">
+              ক্যাম্পাস অফিস থেকে 'পরিবহন আবেদন ফর্ম' সংগ্রহ করুন অথবা অনলাইনে অ্যাডমিশন পোর্টাল থেকে পরিবহন অপশন নির্বাচন করুন।
+            </p>
+          </div>
+
+          <div class="p-6 rounded-3xl bg-white border border-slate-200 shadow-2xs hover:border-cyan-400 transition-all hover-lift">
+            <div class="w-12 h-12 rounded-2xl bg-teal-100 text-teal-800 flex items-center justify-center font-black text-lg mb-4 step-number-pulse">
+              ০২
+            </div>
+            <h3 class="font-bold text-base text-slate-900 mb-2">পিক-আপ পয়েন্ট নির্ধারণ</h3>
+            <p class="text-xs text-slate-600 leading-relaxed text-justify">
+              শিক্ষার্থীর বাসার নির্দিষ্ট ঠিকানা, সড়ক নম্বর ও নিকটবর্তী সহজে গাড়ি ঘোরানোর উপযোগী পিক-আপ পয়েন্ট নিশ্চিত করুন।
+            </p>
+          </div>
+
+          <div class="p-6 rounded-3xl bg-white border border-slate-200 shadow-2xs hover:border-cyan-400 transition-all hover-lift">
+            <div class="w-12 h-12 rounded-2xl bg-amber-100 text-amber-800 flex items-center justify-center font-black text-lg mb-4 step-number-pulse">
+              ০৩
+            </div>
+            <h3 class="font-bold text-base text-slate-900 mb-2">আসন ও শিডিউল নিশ্চিতকরণ</h3>
+            <p class="text-xs text-slate-600 leading-relaxed text-justify">
+              পরিবহন ইন-চার্জ সংশ্লিষ্ট রুটের গাড়িতে আসন বরাদ্দ করবেন এবং সকালে পিক-আপ ও ছুটির পর ড্রপ করার সময়সূচি চূড়ান্ত করবেন।
+            </p>
+          </div>
+
+          <div class="p-6 rounded-3xl bg-white border border-slate-200 shadow-2xs hover:border-cyan-400 transition-all hover-lift">
+            <div class="w-12 h-12 rounded-2xl bg-emerald-100 text-emerald-800 flex items-center justify-center font-black text-lg mb-4 step-number-pulse">
+              ০৪
+            </div>
+            <h3 class="font-bold text-base text-slate-900 mb-2">আইডি কার্ড ও সার্ভিস শুরু</h3>
+            <p class="text-xs text-slate-600 leading-relaxed text-justify">
+              শিক্ষার্থীকে পরিবহন ব্যাজ ও বাস আইডি কার্ড প্রদান করা হবে এবং চালক ও আয়ার ফোন নম্বর অভিভাবককে সরবরাহ করা হবে।
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================================== -->
+    <!-- SECTION 6: প্রায়শই জিজ্ঞাসিত প্রশ্নোত্তর (ACCORDION)          -->
+    <!-- ============================================================== -->
+    <section class="py-16 sm:py-24 bg-white border-b border-slate-200 font-bengali">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="text-center mb-14 slide-from-left">
+          <span class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-cyan-100 text-cyan-800 text-xs font-bold font-sans">
+            <span class="font-bengali">সাধারণ জিজ্ঞাসা</span>
+          </span>
+          <h2 class="text-2xl sm:text-4xl font-black text-slate-900 mt-3 leading-snug">
+            পরিবহন সংক্রান্ত বহুল জিজ্ঞাসিত প্রশ্ন
+          </h2>
+        </div>
+
+        <div class="space-y-4">
+          
+          <details class="group p-5 rounded-2xl bg-slate-50 border border-slate-200 shadow-2xs transition-all">
+            <summary class="flex items-center justify-between font-bold text-slate-900 cursor-pointer list-none text-sm sm:text-base">
+              <span>১. ইউকা স্কুলে কী কী ধরনের পরিবহন রয়েছে?</span>
+              <span class="transition group-open:rotate-180 text-cyan-700">▼</span>
+            </summary>
+            <p class="text-xs sm:text-sm text-slate-600 mt-3 leading-relaxed border-t border-slate-200 pt-3">
+               ইউকা স্কুলে পরিবেশবান্ধব ই-বাস (E-Bus) রয়েছে যা শিক্ষার্থীদের নিয়মিত যাতায়াতে ব্যবহৃত হয়। এছাড়াও একটি সুপরিসর প্রাতিষ্ঠানিক মাইক্রোবাস রয়েছে যা জাতীয় ইভেন্ট, প্রতিযোগিতা ও অফিসিয়াল কার্যক্রমে পরিচালিত হয়।
+            </p>
+          </details>
+
+          <details class="group p-5 rounded-2xl bg-slate-50 border border-slate-200 shadow-2xs transition-all">
+            <summary class="flex items-center justify-between font-bold text-slate-900 cursor-pointer list-none text-sm sm:text-base">
+              <span>২. মাসিক ভাড়া কীভাবে নির্ধারিত হয়?</span>
+              <span class="transition group-open:rotate-180 text-cyan-700">▼</span>
+            </summary>
+            <p class="text-xs sm:text-sm text-slate-600 mt-3 leading-relaxed border-t border-slate-200 pt-3">
+              নির্ধারিত নিয়ম অনুযায়ী: প্রথম ১ কি.মি. দূরত্বে মাসিক ভাড়া ১,৫০০/- টাকা। পরবর্তী প্রতি কি.মি এর জন্য ৫০০/- টাকা হারে অতিরিক্ত ভাড়া যুক্ত হয়। (যেমন: ২ কি.মি. = ২,০০০ টাকা, ৩ কি.মি. = ২,৫০০ টাকা ইত্যাদি)।
+            </p>
+          </details>
+
+          <details class="group p-5 rounded-2xl bg-slate-50 border border-slate-200 shadow-2xs transition-all">
+            <summary class="flex items-center justify-between font-bold text-slate-900 cursor-pointer list-none text-sm sm:text-base">
+              <span>৩. গাড়িতে ছোট বাচ্চাদের নিরাপত্তার দায়িত্ব কার?</span>
+              <span class="transition group-open:rotate-180 text-cyan-700">▼</span>
+            </summary>
+            <p class="text-xs sm:text-sm text-slate-600 mt-3 leading-relaxed border-t border-slate-200 pt-3">
+              প্রতিটি ট্রিপে চালকের পাশাপাশি আয়া এবং বয় উপস্থিত থাকেন, যিনি শিশুদের হাত ধরে গাড়িতে ওঠানো, নিরাপদে বসিয়ে দেওয়া এবং ড্রপ পয়েন্টে অভিভাবকের হাতে পৌঁছে দেওয়ার প্রত্যক্ষ দায়িত্ব পালন করেন।
+            </p>
+          </details>
+
+          <details class="group p-5 rounded-2xl bg-slate-50 border border-slate-200 shadow-2xs transition-all">
+            <summary class="flex items-center justify-between font-bold text-slate-900 cursor-pointer list-none text-sm sm:text-base">
+              <span>৪. পরিবহন ফি কখন পরিশোধ করতে হয়?</span>
+              <span class="transition group-open:rotate-180 text-cyan-700">▼</span>
+            </summary>
+            <p class="text-xs sm:text-sm text-slate-600 mt-3 leading-relaxed border-t border-slate-200 pt-3">
+              প্রতি মাসের ১ থেকে ১০ তারিখের মধ্যে মাসিক টিউশন ফি-র সাথে পরিবহন ভাড়া অগ্রিম পরিশোধ করতে হয়।
+            </p>
+          </details>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================================== -->
+    <!-- SECTION 7: যোগাযোগ ও আবেদন ব্যানার (CTA - CLEAN LIGHT)          -->
+    <!-- ============================================================== -->
+    <section class="py-16 bg-gradient-to-r from-cyan-50 via-teal-50/50 to-white font-bengali border-t border-slate-200 relative overflow-hidden">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="bg-white rounded-3xl p-8 sm:p-12 border border-cyan-200/90 shadow-xl flex flex-col lg:flex-row items-center justify-between gap-8">
+          <div class="space-y-3 max-w-2xl text-center lg:text-left">
+            <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-100 text-cyan-800 text-xs font-bold font-sans">
+              <span class="w-2 h-2 rounded-full bg-cyan-600 animate-ping"></span>
+              <span class="font-bengali font-bold">আবাসন ও পরিবহন সমন্বয়</span>
+            </span>
+            <h2 class="text-2xl sm:text-3xl font-black text-slate-900 leading-snug">
+              আপনার সন্তানের নিরাপদ যাতায়াতে আজই আসন নিশ্চিত করুন
+            </h2>
+            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+              ই-বাস ও নির্দিষ্ট রুটের গাড়িতে আসন সংখ্যা সীমিত। ঝামেলামুক্ত সেবা নিশ্চিতে শিক্ষাবর্ষের শুরুতেই পরিবহন অফিসে যোগাযোগ করুন।
+            </p>
+          </div>
+
+          <div class="flex flex-wrap items-center justify-center gap-4 shrink-0">
+            <a href="https://admissionform.ukacollegiate.school/" target="_blank" rel="noopener noreferrer" class="px-8 py-4 rounded-2xl bg-cyan-700 hover:bg-cyan-800 text-white font-bold text-sm shadow-md transition-all hover:-translate-y-0.5 inline-flex items-center gap-2">
+              <span>অনলাইনে পরিবহন ফর্ম পূরণ ↗</span>
+            </a>
+            <a href="tel:+8801407063430" class="cms-helpline-phone-link px-7 py-4 rounded-2xl bg-white hover:bg-slate-50 text-slate-800 font-bold text-sm border border-slate-200 shadow-2xs transition-all hover:-translate-y-0.5 inline-flex items-center gap-2">
+              <span>ইন-চার্জকে সরাসরি কল করুন</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  
+    <!-- ========================================================
+         LOCAL SEO FAQ SECTION (Banasree, Rampura, Aftab Nagar, Khilgaon)
+         ======================================================== -->
+    <section class="py-12 sm:py-16 bg-slate-50 border-t border-slate-200/80 reveal-on-scroll">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="text-center max-w-2xl mx-auto mb-8 sm:mb-10 space-y-2">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-cyan-100 text-cyan-800 text-xs font-bold">
+            <span class="w-2 h-2 rounded-full bg-cyan-600 animate-pulse"></span>
+            <span>অভিভাবক জিজ্ঞাসা ও উত্তর</span>
+          </div>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
+            স্কুল পরিবহন ও রুট সংক্রান্ত প্রশ্নোত্তর (Transport FAQ)
+          </h2>
+          <p class="text-xs sm:text-sm text-slate-500">
+            বনশ্রী, রামপুরা, আফতাবনগর, খিলগাঁও ও বাড্ডা রুটের পরিবহন তথ্য
+          </p>
+        </div>
+
+        <div class="faq-container space-y-3">
+        <!-- FAQ Item 1 -->
+        <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-xs hover:border-cyan-400 transition-all">
+          <button type="button" class="faq-toggle-btn w-full p-4 sm:p-5 text-left flex items-center justify-between gap-4 font-bold text-slate-900 text-xs sm:text-sm focus:outline-none" aria-expanded="false">
+            <span class="flex items-center gap-2.5">
+              <span class="w-6 h-6 rounded-full bg-cyan-100 text-cyan-800 flex items-center justify-center text-xs font-bold shrink-0">1</span>
+              <span>স্কুলের পরিবহন কোন কোন এলাকায় শিক্ষার্থীদের হোম-পিকআপ দেয়?</span>
+            </span>
+            <svg class="faq-icon w-4 h-4 text-cyan-700 shrink-0 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+          </button>
+          <div class="faq-answer hidden px-5 pb-5 text-xs sm:text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-3">
+            বনশ্রী (ব্লক এ থেকে এম), দক্ষিণ বনশ্রী, রামপুরা ব্রিজ ও মহানগর প্রজেক্ট, আফতাবনগর, খিলগাঁও (তিলপাপাড়া, গোড়ান), মালিবাগ এবং মধ্য ও দক্ষিণ বাড্ডা এলাকায় সার্ভিস রয়েছে।
+          </div>
+        </div>
+
+        <!-- FAQ Item 2 -->
+        <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-xs hover:border-cyan-400 transition-all">
+          <button type="button" class="faq-toggle-btn w-full p-4 sm:p-5 text-left flex items-center justify-between gap-4 font-bold text-slate-900 text-xs sm:text-sm focus:outline-none" aria-expanded="false">
+            <span class="flex items-center gap-2.5">
+              <span class="w-6 h-6 rounded-full bg-cyan-100 text-cyan-800 flex items-center justify-center text-xs font-bold shrink-0">2</span>
+              <span>পরিবহনে শিক্ষার্থীদের সুরক্ষায় কী কী ব্যবস্থা রয়েছে?</span>
+            </span>
+            <svg class="faq-icon w-4 h-4 text-cyan-700 shrink-0 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+          </button>
+          <div class="faq-answer hidden px-5 pb-5 text-xs sm:text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-3">
+            প্রতিটি গাড়িতে লাইভ জিপিএস ট্র্যাকিং, অভিজ্ঞ চালক এবং শিক্ষার্থীদের ওঠা-নামা করানো ও যত্ন নেওয়ার জন্য দায়িত্বপ্রাপ্ত নারী সহকারী উপস্থিত থাকেন।
+          </div>
+        </div>
+
+        <!-- FAQ Item 3 -->
+        <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-xs hover:border-cyan-400 transition-all">
+          <button type="button" class="faq-toggle-btn w-full p-4 sm:p-5 text-left flex items-center justify-between gap-4 font-bold text-slate-900 text-xs sm:text-sm focus:outline-none" aria-expanded="false">
+            <span class="flex items-center gap-2.5">
+              <span class="w-6 h-6 rounded-full bg-cyan-100 text-cyan-800 flex items-center justify-center text-xs font-bold shrink-0">3</span>
+              <span>পরিবহন ফি কীভাবে পরিশোধ করতে হয়?</span>
+            </span>
+            <svg class="faq-icon w-4 h-4 text-cyan-700 shrink-0 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+          </button>
+          <div class="faq-answer hidden px-5 pb-5 text-xs sm:text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-3">
+            শিক্ষার্থীর মাসিক বেতন ফি'র সাথে সহজেই ডিজিটাল ব্যাংকিং (বিকাশ/নগদ) অথবা স্কুল বুথে পরিবহন ফি পরিশোধ করা যায়।
+          </div>
+        </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- Global Footer Mount Point -->
+  <div id="footer-root"></div>
+
+  <!-- Global Scripts -->
+  <script src="js/site-data.js?v=2028s40"></script>
+  <script src="js/translations_dict.js"></script>
+  <script src="js/i18n.js?v=2028z1"></script>
+  <script src="js/components.js?v=2028z4"></script>
+  <script src="js/main.js?v=2028z4"></script>
+
+  <!-- Interactive Fare Calculator Script -->
+  <script>
+    (function initCalculator() {
+      const range = document.getElementById('calcKmRange');
+      const kmDisplay = document.getElementById('calcKmDisplay');
+      const fareResult = document.getElementById('calcFareResult');
+      const breakdown = document.getElementById('calcBreakdown');
+
+      if (!range || !kmDisplay || !fareResult || !breakdown) return;
+
+      const bnDigits = ['০', '১', '২', '৩', '৪', '৫', '৬', '৭', '৮', '৯'];
+      function toBengaliNum(num) {
+        return String(num).replace(/\d/g, d => bnDigits[d]);
+      }
+
+      function updateCalculator() {
+        const km = parseInt(range.value, 10) || 1;
+        kmDisplay.textContent = toBengaliNum(km) + ' কি.মি.';
+
+        // Formula from Prospectus Page 30: 1st km = 1500, every next km = 500
+        const total = 1500 + Math.max(0, km - 1) * 500;
+        const totalFormatted = total.toLocaleString('en-IN');
+        fareResult.innerHTML = '৳ ' + toBengaliNum(totalFormatted) + ' <span class="text-xs font-bold text-slate-500">/মাস</span>';
+
+        if (km === 1) {
+          breakdown.textContent = 'ভাড়া হিসাব: প্রথম ১ কি.মি. (৳ ১,৫০০)';
+        } else {
+          const extraKm = km - 1;
+          const extraCost = extraKm * 500;
+          breakdown.textContent = 'ভাড়া হিসাব: প্রথম ১ কি.মি. (৳ ১,৫০০) + অতিরিক্ত ' + toBengaliNum(extraKm) + ' কি.মি. x ৫০০ = ৳ ' + toBengaliNum(totalFormatted);
+        }
+
+        // Highlight active quick button
+        document.querySelectorAll('.quick-km-btn').forEach(btn => {
+          const val = parseInt(btn.getAttribute('data-km'), 10);
+          if (val === km) {
+            btn.classList.add('bg-cyan-600', 'text-white');
+            btn.classList.remove('bg-slate-100', 'text-slate-700');
+          } else {
+            btn.classList.remove('bg-cyan-600', 'text-white');
+            btn.classList.add('bg-slate-100', 'text-slate-700');
+          }
+        });
+      }
+
+      // Quick jump buttons
+      document.querySelectorAll('.quick-km-btn').forEach(btn => {
+        btn.addEventListener('click', function() {
+          const val = this.getAttribute('data-km');
+          if (val) {
+            range.value = val;
+            updateCalculator();
+          }
+        });
+      });
+
+      range.addEventListener('input', updateCalculator);
+      updateCalculator();
+    })();
+
+    // Scroll reveal observer for diverse animations
+    document.addEventListener('DOMContentLoaded', () => {
+      // Ensure any vehicles in fleet are immediately visible
+      document.querySelectorAll('#transportVehiclesList > div').forEach(el => el.classList.add('reveal-visible'));
+
+      const revealItems = document.querySelectorAll('.stagger-up:not(.reveal-visible), .slide-from-left:not(.reveal-visible), .slide-from-right:not(.reveal-visible)');
+      if ('IntersectionObserver' in window) {
+        const obs = new IntersectionObserver((entries) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('reveal-visible');
+              obs.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.02, rootMargin: '0px 0px 50px 0px' });
+        revealItems.forEach(el => obs.observe(el));
+      } else {
+        revealItems.forEach(el => el.classList.add('reveal-visible'));
+      }
+    });
+  </script>
+</body>
+</html>

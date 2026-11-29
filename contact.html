@@ -1,0 +1,814 @@
+<!DOCTYPE html>
+<html lang="bn" class="scroll-smooth">
+<head>
+  <link rel="icon" type="image/png" href="favicon.png">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>যোগাযোগ ও সরাসরি হোয়াটসঅ্যাপ সহায়তা | ইউকা কলেজিয়েট স্কুল বনশ্রী | UKA School Contact</title>
+  <meta name="description" content="ইউকা কলেজিয়েট স্কুলের সাথে সরাসরি যোগাযোগ করুন। হোয়াটসঅ্যাপে তাৎক্ষণিক বার্তা বা কল, ভর্তি তথ্য, হেল্পলাইন নম্বর এবং বনশ্রী ক্যাম্পাস সরাসরি পরিদর্শনের বিস্তারিত।">
+  <meta name="keywords" content="best school in banasree, best school in rampura, best school in aftab nagar, best school in khilgaon, uka school contact, uka school banasree phone, ইউকা স্কুল যোগাযোগ, বনশ্রী সেরা স্কুল, রামপুরা সেরা স্কুল, আফতাবনগর সেরা স্কুল">
+
+  <!-- Open Graph / Social Media Meta -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="যোগাযোগ ও সরাসরি হোয়াটসঅ্যাপ সহায়তা | ইউকা কলেজিয়েট স্কুল">
+  <meta property="og:description" content="বনশ্রী, আফতাবনগর ও রামপুরা সংলগ্ন ইউকা কলেজিয়েট স্কুলের সাথে সরাসরি হোয়াটসঅ্যাপ ও ফোনে যোগাযোগ করুন।">
+  <meta property="og:url" content="https://ukacollegiate.school/contact.html">
+  <meta property="og:site_name" content="ইউকা কলেজিয়েট স্কুল (UKA Collegiate School)">
+  <meta property="og:locale" content="bn_BD">
+
+  <!-- Schema.org JSON-LD Structured Data for Local SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "School",
+        "@id": "https://ukacollegiate.school/#school",
+        "name": "UKA Collegiate School (ইউকা কলেজিয়েট স্কুল)",
+        "alternateName": "আপডেটেড নলেজ একাডেমি কলেজিয়েট স্কুল",
+        "url": "https://ukacollegiate.school/",
+        "logo": "https://ukacollegiate.school/assets/logo.png",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "House: 12, Road: Avenue-8, Block: M, Banasree, Dhaka, Bangladesh, 1219",
+          "addressLocality": "Rampura, Dhaka",
+          "postalCode": "1219",
+          "addressCountry": "BD"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": "23.7644",
+          "longitude": "90.4342"
+        },
+        "areaServed": [
+          "Banasree (বনশ্রী)",
+          "Aftabnagar (আফতাবনগর)",
+          "Rampura (রামপুরা)",
+          "Badda (বাড্ডা)",
+          "Khilgaon (খিলগাঁও)",
+          "Dhaka (ঢাকা)"
+        ],
+        "telephone": "+8801407063430"
+      }
+    ]
+  }
+  </script>
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            bengali: ['"Hind Siliguri"', 'sans-serif'],
+            sans: ['"Plus Jakarta Sans"', '"Hind Siliguri"', 'sans-serif'],
+          },
+          colors: {
+            uka: {
+              teal: '#0e7490',
+              darkteal: '#083344',
+              emerald: '#059669',
+              gold: '#f59e0b',
+              navy: '#0f172a'
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Google Fonts: Hind Siliguri & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="css/style.css?v=2028s38">
+
+  <!-- Custom Creative Contact Page Animations -->
+  <style>
+    /* Concentric Radar Pulse Waves */
+    @keyframes contactRadarPulse {
+      0% { transform: scale(0.85); opacity: 0.9; }
+      50% { opacity: 0.45; }
+      100% { transform: scale(1.65); opacity: 0; }
+    }
+    .radar-wave-1 { animation: contactRadarPulse 3.6s cubic-bezier(0.1, 0.4, 0.2, 1) infinite; }
+    .radar-wave-2 { animation: contactRadarPulse 3.6s cubic-bezier(0.1, 0.4, 0.2, 1) infinite 1.2s; }
+    .radar-wave-3 { animation: contactRadarPulse 3.6s cubic-bezier(0.1, 0.4, 0.2, 1) infinite 2.4s; }
+
+    /* Harmonic Bobbing for Floating Message Chips */
+    @keyframes chipFloat1 {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-8px) rotate(1deg); }
+    }
+    @keyframes chipFloat2 {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-10px) rotate(-1.5deg); }
+    }
+    @keyframes chipFloat3 {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-7px) rotate(1.2deg); }
+    }
+    @keyframes chipFloat4 {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-9px) rotate(-1deg); }
+    }
+    .float-chip-1 { animation: chipFloat1 5s ease-in-out infinite; }
+    .float-chip-2 { animation: chipFloat2 5.8s ease-in-out infinite 0.7s; }
+    .float-chip-3 { animation: chipFloat3 5.4s ease-in-out infinite 1.4s; }
+    .float-chip-4 { animation: chipFloat4 6.2s ease-in-out infinite 2.1s; }
+
+    /* Ambient Glow Backgrounds */
+    @keyframes ambientDrift1 {
+      0%, 100% { transform: translate(0px, 0px) scale(1); }
+      50% { transform: translate(25px, -20px) scale(1.1); }
+    }
+    @keyframes ambientDrift2 {
+      0%, 100% { transform: translate(0px, 0px) scale(1); }
+      50% { transform: translate(-20px, 25px) scale(1.08); }
+    }
+    .contact-ambient-1 { animation: ambientDrift1 14s ease-in-out infinite; }
+    .contact-ambient-2 { animation: ambientDrift2 16s ease-in-out infinite; }
+
+    /* 3D Hub Perspective Container */
+    .hub-perspective-wrap {
+      perspective: 1200px;
+    }
+    .hub-interactive-card {
+      transition: transform 0.25s cubic-bezier(0.2, 0.8, 0.4, 1), box-shadow 0.25s ease;
+      will-change: transform;
+      transform-style: preserve-3d;
+    }
+
+    /* Active Topic Chip Style */
+    .topic-chip.active {
+      background: linear-gradient(135deg, #0e7490 0%, #0891b2 100%);
+      color: #ffffff;
+      border-color: #0e7490;
+      box-shadow: 0 4px 14px rgba(8, 145, 178, 0.35);
+    }
+
+    /* Glowing Pulse Beacon */
+    @keyframes beaconGlow {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.6); }
+      70% { box-shadow: 0 0 0 16px rgba(37, 211, 102, 0); }
+    }
+    .whatsapp-beacon-glow {
+      animation: beaconGlow 2.4s infinite;
+    }
+
+    /* Toast Feedback */
+    .copy-feedback-toast {
+      opacity: 0;
+      transform: translateY(6px);
+      transition: opacity 0.3s ease, transform 0.3s ease;
+      pointer-events: none;
+    }
+    .copy-feedback-toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+
+  <meta name="geo.region" content="BD-13">
+  <meta name="geo.placename" content="Banasree, Rampura, Aftab Nagar, Khilgaon, Dhaka">
+  <meta name="geo.position" content="23.7646;90.4357">
+  <meta name="ICBM" content="23.7646, 90.4357">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://ukacollegiate.school/contact.html">
+</head>
+
+<body class="bg-slate-50 text-slate-800 font-bengali min-h-screen flex flex-col antialiased selection:bg-cyan-600 selection:text-white overflow-x-clip">
+
+  <!-- Modular Top Bar & Main Navbar -->
+  <div id="navbar-root"></div>
+
+  <!-- ========================================================
+       HERO & ANIMATED COMMUNICATION HUB SECTION
+       ======================================================== -->
+  <section class="relative bg-gradient-to-b from-cyan-50/90 via-teal-50/30 to-slate-50 text-slate-800 pt-8 sm:pt-12 pb-16 sm:pb-24 overflow-hidden border-b border-cyan-100/70">
+    
+    <!-- Moving Ambient Floating Glow Orbs -->
+    <div class="contact-ambient-1 absolute -top-20 -left-20 w-96 h-96 bg-cyan-400/25 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="contact-ambient-2 absolute top-1/3 -right-24 w-96 h-96 bg-teal-400/20 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="absolute inset-0 bg-[radial-gradient(#0e7490_1px,transparent_1px)] [background-size:24px_24px] opacity-10 pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+        
+        <!-- Hero Left Column: Clean Title & Direct Highlights -->
+        <div class="lg:col-span-6 space-y-5 text-left">
+          
+          <!-- Live Campus Operating Status Pill -->
+          <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/95 backdrop-blur-md text-cyan-900 border border-cyan-200/90 shadow-xs">
+            <span class="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse"></span>
+            <span class="font-bold text-xs tracking-wide">ক্যাম্পাস ও হেল্পডেস্ক খোলা: শনি — বৃহস্পতি (সকাল ৮:০০ - বিকাল ৪:০০)</span>
+          </div>
+
+          <!-- Main Heading -->
+          <h1 class="text-3xl sm:text-4xl lg:text-5xl font-black text-slate-900 tracking-tight leading-tight">
+            তাৎক্ষণিক যোগাযোগ ও <br>
+            <span class="text-transparent bg-clip-text bg-gradient-to-r from-teal-800 via-cyan-700 to-emerald-600">
+              হোয়াটসঅ্যাপ সরাসরি সহায়তা
+            </span>
+          </h1>
+
+          <p class="text-sm sm:text-base text-slate-600 leading-relaxed max-w-xl text-justify" style="text-align: justify; text-justify: inter-word;">
+            ভর্তি তথ্য, ফি কাঠামো, ক্যাম্পাস পরিদর্শন কিংবা যেকোনো প্রশ্নের জন্য আমাদের ডেডিকেটেড হেল্পডেস্কে সরাসরি হোয়াটসঅ্যাপে মেসেজ দিন বা কল করুন। আমাদের টিম দ্রুত আপনার সাথে যোগাযোগ করবে।
+          </p>
+
+          <!-- 3 Quick Live Connectivity Badges -->
+          <div class="grid grid-cols-3 gap-3 pt-1 max-w-md">
+            <div class="p-3 rounded-2xl bg-white/90 border border-slate-200/80 shadow-2xs text-center space-y-1">
+              <span class="block text-base sm:text-lg font-black text-cyan-800 font-sans">২ মি.</span>
+              <span class="block text-[11px] font-bold text-slate-500">গড় রেসপন্স টাইম</span>
+            </div>
+            <div class="p-3 rounded-2xl bg-white/90 border border-slate-200/80 shadow-2xs text-center space-y-1">
+              <span class="block text-base sm:text-lg font-black text-emerald-700 font-sans">২৪/৭</span>
+              <span class="block text-[11px] font-bold text-slate-500">হোয়াটসঅ্যাপ মেসেজ</span>
+            </div>
+            <div class="p-3 rounded-2xl bg-white/90 border border-slate-200/80 shadow-2xs text-center space-y-1">
+              <span class="block text-base sm:text-lg font-black text-amber-600 font-sans">১০০%</span>
+              <span class="block text-[11px] font-bold text-slate-500">সরাসরি সহায়তা</span>
+            </div>
+          </div>
+
+          <!-- Direct Phone & Campus Route Quick Actions -->
+          <div class="pt-2 flex flex-wrap items-center gap-3">
+            <a href="tel:+8801407063430" class="cms-helpline-phone-link px-5 py-3 rounded-2xl bg-gradient-to-r from-teal-700 via-cyan-700 to-teal-800 hover:from-teal-800 hover:to-cyan-800 text-white font-bold text-xs sm:text-sm shadow-md transition-all flex items-center gap-2 hover:shadow-cyan-700/25 hover:-translate-y-0.5">
+              <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+              <span>হটলাইনে কল: <span class="cms-helpline-phone font-mono">01407063430</span></span>
+            </a>
+            <a href="#quickMessageComposer" class="px-5 py-3 rounded-2xl bg-white hover:bg-slate-50 text-slate-800 font-bold text-xs sm:text-sm border border-slate-200 shadow-2xs transition-all flex items-center gap-2 hover:border-cyan-300">
+              <svg class="w-4 h-4 text-cyan-600 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"/></svg>
+              <span>বার্তা পাঠাতে স্ক্রোল করুন</span>
+            </a>
+          </div>
+
+        </div>
+
+        <!-- Hero Right Column: Physics-based Animated Communication Beacon -->
+        <div class="lg:col-span-6 relative hub-perspective-wrap flex justify-center py-6">
+          
+          <!-- Concentric Radar Pulsing Waves (Center Anchor) -->
+          <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-64 h-64 sm:w-80 sm:h-80 pointer-events-none">
+            <div class="radar-wave-1 absolute inset-0 rounded-full border-2 border-cyan-400/40"></div>
+            <div class="radar-wave-2 absolute inset-0 rounded-full border-2 border-emerald-400/35"></div>
+            <div class="radar-wave-3 absolute inset-0 rounded-full border-2 border-teal-400/30"></div>
+          </div>
+
+          <!-- Floating Interactive Message Chips (Positioned around the card) -->
+          <!-- Chip 1: Top Left -->
+          <button type="button" onclick="selectQuickTopic('ভর্তি তথ্য ও আবেদন')" class="float-chip-1 absolute -top-3 left-2 sm:-left-4 z-30 px-3.5 py-1.5 rounded-full bg-white/95 text-slate-800 text-[11px] sm:text-xs font-bold border border-cyan-200 shadow-lg hover:border-cyan-500 hover:scale-105 transition-all flex items-center gap-1.5 cursor-pointer backdrop-blur-md">
+            <svg class="w-3.5 h-3.5 text-cyan-700 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 14l9-5-9-5-9 5 9 5z"/><path stroke-linecap="round" stroke-linejoin="round" d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z"/></svg>
+            <span>ভর্তি তথ্য ও আবেদন</span>
+          </button>
+
+          <!-- Chip 2: Top Right -->
+          <button type="button" onclick="selectQuickTopic('ক্যাম্পাস পরিদর্শন')" class="float-chip-2 absolute -top-2 right-2 sm:-right-4 z-30 px-3.5 py-1.5 rounded-full bg-white/95 text-slate-800 text-[11px] sm:text-xs font-bold border border-teal-200 shadow-lg hover:border-teal-500 hover:scale-105 transition-all flex items-center gap-1.5 cursor-pointer backdrop-blur-md">
+            <svg class="w-3.5 h-3.5 text-teal-700 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
+            <span>ক্যাম্পাস পরিদর্শন</span>
+          </button>
+
+          <!-- Chip 3: Bottom Left -->
+          <button type="button" onclick="selectQuickTopic('হিফযুল কুরআন শাখা')" class="float-chip-3 absolute -bottom-4 left-4 sm:left-0 z-30 px-3.5 py-1.5 rounded-full bg-white/95 text-slate-800 text-[11px] sm:text-xs font-bold border border-emerald-200 shadow-lg hover:border-emerald-500 hover:scale-105 transition-all flex items-center gap-1.5 cursor-pointer backdrop-blur-md">
+            <svg class="w-3.5 h-3.5 text-emerald-700 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/></svg>
+            <span>হিফয শাখা</span>
+          </button>
+
+          <!-- Chip 4: Bottom Right -->
+          <button type="button" onclick="selectQuickTopic('স্কুল পরিবহন ও বাস রুট')" class="float-chip-4 absolute -bottom-3 right-4 sm:right-0 z-30 px-3.5 py-1.5 rounded-full bg-white/95 text-slate-800 text-[11px] sm:text-xs font-bold border border-amber-200 shadow-lg hover:border-amber-500 hover:scale-105 transition-all flex items-center gap-1.5 cursor-pointer backdrop-blur-md">
+            <svg class="w-3.5 h-3.5 text-amber-700 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4"/></svg>
+            <span>পরিবহন রুট</span>
+          </button>
+
+          <!-- Main Interactive Glass Beacon Card -->
+          <div id="interactiveHubCard" class="hub-interactive-card relative z-20 w-full max-w-md rounded-3xl p-6 sm:p-7 bg-white/95 backdrop-blur-xl border-2 border-cyan-200/90 shadow-[0_20px_50px_rgba(14,116,144,0.14)] text-center space-y-5">
+            
+            <!-- Top Card Header: UKA Badge + Beacon Glow Indicator -->
+            <div class="flex items-center justify-between border-b border-slate-100 pb-3">
+              <div class="flex items-center gap-2">
+                <img src="uka school logo.png" alt="UKA Logo" class="w-7 h-7 object-contain">
+                <div class="text-left">
+                  <div class="text-xs font-black text-slate-900 leading-tight">ইউকা কলেজিয়েট স্কুল</div>
+                  <div class="text-[10px] text-cyan-700 font-semibold">ডিজিটাল সহায়তা স্টেশন</div>
+                </div>
+              </div>
+              <div class="flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-800 text-[11px] font-bold">
+                <span class="w-2 h-2 rounded-full bg-emerald-500 whatsapp-beacon-glow"></span>
+                <span>লাইভ সক্রিয়</span>
+              </div>
+            </div>
+
+            <!-- Central Animated WhatsApp Hub Icon -->
+            <div class="relative py-2 flex flex-col items-center">
+              <div class="w-20 h-20 sm:w-24 sm:h-24 rounded-full bg-gradient-to-tr from-emerald-600 via-teal-500 to-emerald-400 text-white flex items-center justify-center shadow-xl shadow-emerald-500/25 mb-3 group hover:scale-105 transition-transform duration-300">
+                <svg class="w-10 h-10 sm:w-12 sm:h-12" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.669-.699c.969.54 1.861.815 2.789.815 3.18 0 5.767-2.587 5.768-5.766.001-3.182-2.585-5.801-5.767-5.801zm3.377 8.21c-.149.421-.767.776-1.07.828-.291.049-.664.074-2.128-.53-1.871-.772-3.076-2.679-3.169-2.802-.093-.124-.757-1.008-.757-1.922 0-.915.48-1.365.651-1.551.171-.186.373-.233.498-.233.124 0 .248.001.356.006.115.006.269-.044.421.321.157.377.534 1.305.58 1.4.047.094.078.203.016.327-.062.124-.093.203-.186.312-.094.109-.197.243-.281.327-.094.093-.192.195-.083.382.109.186.483.797 1.037 1.29 1.144 1.019 1.574 1.137 1.776 1.23.202.093.32-.016.438-.156.12-.139.516-.601.654-.807.138-.205.277-.172.464-.102.187.07 1.185.559 1.388.66.202.102.337.152.387.236.05.084.05.487-.099.908z"/></svg>
+              </div>
+              <h3 class="text-lg sm:text-xl font-black text-slate-900">হোয়াটসঅ্যাপ অফিসিয়াল ডেস্ক</h3>
+              <p class="text-xs text-slate-500 font-mono mt-0.5 font-bold">+8801748580581</p>
+            </div>
+
+            <!-- Direct WhatsApp Action Buttons Grid -->
+            <div class="space-y-2.5 pt-1">
+              
+              <!-- Action 1: Direct WhatsApp Chat Message -->
+              <a href="https://wa.me/8801748580581" target="_blank" rel="noopener noreferrer" class="cms-whatsapp-link w-full py-3.5 px-4 rounded-2xl bg-gradient-to-r from-emerald-600 via-emerald-500 to-teal-600 hover:from-emerald-700 hover:to-teal-700 text-white font-bold text-sm shadow-md hover:shadow-emerald-600/30 transition-all flex items-center justify-center gap-2 group cursor-pointer">
+                <svg class="w-5 h-5 shrink-0 group-hover:scale-110 transition-transform" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.669-.699c.969.54 1.861.815 2.789.815 3.18 0 5.767-2.587 5.768-5.766.001-3.182-2.585-5.801-5.767-5.801zm3.377 8.21c-.149.421-.767.776-1.07.828-.291.049-.664.074-2.128-.53-1.871-.772-3.076-2.679-3.169-2.802-.093-.124-.757-1.008-.757-1.922 0-.915.48-1.365.651-1.551.171-.186.373-.233.498-.233.124 0 .248.001.356.006.115.006.269-.044.421.321.157.377.534 1.305.58 1.4.047.094.078.203.016.327-.062.124-.093.203-.186.312-.094.109-.197.243-.281.327-.094.093-.192.195-.083.382.109.186.483.797 1.037 1.29 1.144 1.019 1.574 1.137 1.776 1.23.202.093.32-.016.438-.156.12-.139.516-.601.654-.807.138-.205.277-.172.464-.102.187.07 1.185.559 1.388.66.202.102.337.152.387.236.05.084.05.487-.099.908z"/></svg>
+                <span>হোয়াটসঅ্যাপে সরাসরি মেসেজ দিন ↗</span>
+              </a>
+
+              <!-- Action 2: Direct WhatsApp Call or Audio Call Prompt -->
+              <a href="https://wa.me/8801748580581?text=%E0%A6%86%E0%A6%B8%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%81%20%E0%A6%86%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%81%E0%A6%AE%2C%20%E0%A6%86%E0%A6%AE%E0%A6%BF%20%E0%A6%B9%E0%A7%8B%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%9F%E0%A6%B8%E0%A6%85%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%AA%E0%A7%87%20%E0%A6%95%E0%A6%B2%20%E0%A6%95%E0%A6%B0%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87%E0%A5%A4" target="_blank" rel="noopener noreferrer" class="w-full py-2.5 px-4 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emerald-800 font-bold text-xs border border-emerald-200 transition-colors flex items-center justify-center gap-2 cursor-pointer">
+                <svg class="w-4 h-4 text-emerald-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                <span>হোয়াটসঅ্যাপে কল করুন</span>
+              </a>
+
+            </div>
+
+            <!-- Footer status notice inside card -->
+            <div class="pt-2 border-t border-slate-100 text-[11px] text-slate-400">
+              ক্লিক করলেই ফোনের হোয়াটসঅ্যাপ অ্যাপ বা ব্রাউজারে চালু হবে।
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========================================================
+       MAIN SECTION: CLEAN 3-CARD ESSENTIALS + SMART COMPOSER
+       ======================================================== -->
+  <main class="flex-grow font-bengali">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+      
+      <!-- 3 Clean Minimalist Contact Cards (No Hiji-Viji Clutter!) -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-16 sm:mb-20">
+        
+        <!-- Card 1: Campus Address -->
+        <div class="bg-white rounded-3xl p-6 sm:p-7 border border-slate-200/90 shadow-md hover:shadow-xl hover:-translate-y-1 transition-all text-left space-y-3 relative group">
+          <div class="w-12 h-12 rounded-2xl bg-cyan-50 text-cyan-700 flex items-center justify-center group-hover:bg-cyan-700 group-hover:text-white transition-colors shadow-2xs">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          </div>
+          <div>
+            <span class="text-[11px] font-bold text-cyan-800 uppercase tracking-wider">স্থায়ী ক্যাম্পাস অবস্থান</span>
+            <h3 class="text-lg font-extrabold text-slate-900 mt-0.5">বনশ্রী ক্যাম্পাস</h3>
+          </div>
+          <p id="campusAddressText" class="cms-campus-address text-xs text-slate-600 leading-relaxed font-sans">
+            বাড়ি: ১২, রোড: এভিনিউ-৮, ব্লক: এম, বনশ্রী, ঢাকা, বাংলাদেশ, ১২১৯
+          </p>
+          <div class="pt-3 border-t border-slate-100 flex items-center justify-between text-xs">
+            <a href="#locationMapSection" class="font-bold text-cyan-700 hover:text-cyan-800 inline-flex items-center gap-1">
+              <span>ম্যাপে রুট দেখুন</span>
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+            </a>
+            <button type="button" onclick="copyToClipboard('House: 12, Road: Avenue-8, Block: M, Banasree, Dhaka, Bangladesh, 1219', 'addrCopyToast')" class="font-semibold text-slate-500 hover:text-cyan-700 inline-flex items-center gap-1 cursor-pointer">
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
+              <span>কপি করুন</span>
+            </button>
+          </div>
+          <span id="addrCopyToast" class="copy-feedback-toast absolute bottom-2 right-4 text-[11px] font-bold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-lg border border-emerald-200">কপি হয়েছে!</span>
+        </div>
+
+        <!-- Card 2: Hotline & Phones -->
+        <div class="bg-white rounded-3xl p-6 sm:p-7 border border-slate-200/90 shadow-md hover:shadow-xl hover:-translate-y-1 transition-all text-left space-y-3 relative group">
+          <div class="w-12 h-12 rounded-2xl bg-teal-50 text-teal-700 flex items-center justify-center group-hover:bg-teal-700 group-hover:text-white transition-colors shadow-2xs">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+          </div>
+          <div>
+            <span class="text-[11px] font-bold text-teal-800 uppercase tracking-wider">জরুরি হেল্পলাইন</span>
+            <h3 class="text-lg font-extrabold text-slate-900 mt-0.5">ভর্তি ও পরামর্শ কল</h3>
+          </div>
+          <div class="space-y-1">
+            <a href="tel:+8801407063430" class="cms-helpline-phone-link block text-xs font-bold text-slate-800 hover:text-cyan-700 font-mono transition-colors">
+              <span class="cms-helpline-phone">01407063430</span> (প্রধান হটলাইন)
+            </a>
+            <a href="tel:+8801748580581" class="cms-helpline-phone-alt-link block text-xs font-medium text-slate-500 hover:text-cyan-700 font-mono transition-colors">
+              <span class="cms-helpline-phone-alt">01748580581</span> (হোয়াটসঅ্যাপ ও বিকল্প নম্বর)
+            </a>
+          </div>
+          <div class="pt-3 border-t border-slate-100 flex items-center justify-between text-xs">
+            <a href="tel:+8801407063430" class="font-bold text-teal-700 hover:text-teal-800 inline-flex items-center gap-1">
+              <span>সরাসরি কল করুন ↗</span>
+            </a>
+            <button type="button" onclick="copyToClipboard('+8801407063430', 'phoneCopyToast')" class="font-semibold text-slate-500 hover:text-teal-700 inline-flex items-center gap-1 cursor-pointer">
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
+              <span>কপি করুন</span>
+            </button>
+          </div>
+          <span id="phoneCopyToast" class="copy-feedback-toast absolute bottom-2 right-4 text-[11px] font-bold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-lg border border-emerald-200">কপি হয়েছে!</span>
+        </div>
+
+        <!-- Card 3: Direct WhatsApp Desk -->
+        <div class="bg-white rounded-3xl p-6 sm:p-7 border border-emerald-200/90 shadow-md hover:shadow-xl hover:-translate-y-1 transition-all text-left space-y-3 relative group">
+          <div class="w-12 h-12 rounded-2xl bg-emerald-50 text-emerald-600 flex items-center justify-center group-hover:bg-emerald-600 group-hover:text-white transition-colors shadow-2xs">
+            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.669-.699c.969.54 1.861.815 2.789.815 3.18 0 5.767-2.587 5.768-5.766.001-3.182-2.585-5.801-5.767-5.801zm3.377 8.21c-.149.421-.767.776-1.07.828-.291.049-.664.074-2.128-.53-1.871-.772-3.076-2.679-3.169-2.802-.093-.124-.757-1.008-.757-1.922 0-.915.48-1.365.651-1.551.171-.186.373-.233.498-.233.124 0 .248.001.356.006.115.006.269-.044.421.321.157.377.534 1.305.58 1.4.047.094.078.203.016.327-.062.124-.093.203-.186.312-.094.109-.197.243-.281.327-.094.093-.192.195-.083.382.109.186.483.797 1.037 1.29 1.144 1.019 1.574 1.137 1.776 1.23.202.093.32-.016.438-.156.12-.139.516-.601.654-.807.138-.205.277-.172.464-.102.187.07 1.185.559 1.388.66.202.102.337.152.387.236.05.084.05.487-.099.908z"/></svg>
+          </div>
+          <div>
+            <span class="text-[11px] font-bold text-emerald-700 uppercase tracking-wider">তাৎক্ষণিক হোয়াটসঅ্যাপ</span>
+            <h3 class="text-lg font-extrabold text-slate-900 mt-0.5">মেসেজ ও কল সাপোর্ট</h3>
+          </div>
+          <div class="space-y-1">
+            <span class="block text-xs font-bold text-slate-800 font-mono">+8801748580581</span>
+            <p class="text-xs text-slate-600 leading-relaxed font-sans">
+              যেকোনো তথ্য জানতে অভিভাবকগণ ২৪/৭ সরাসরি হোয়াটসঅ্যাপে বার্তা ও কল করতে পারেন।
+            </p>
+          </div>
+          <div class="pt-3 border-t border-slate-100 flex items-center justify-between text-xs">
+            <a href="https://wa.me/8801748580581" target="_blank" rel="noopener noreferrer" class="cms-whatsapp-link font-bold text-emerald-700 hover:text-emerald-800 inline-flex items-center gap-1.5">
+              <span>হোয়াটসঅ্যাপ চ্যাট ও কল ↗</span>
+            </a>
+            <span class="inline-flex items-center gap-1 text-[11px] font-semibold text-emerald-600">
+              <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>অনলাইন
+            </span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- ========================================================
+           SMART WHATSAPP & WEB INQUIRY COMPOSER (CLEAN & DIRECT)
+           ======================================================== -->
+      <div id="quickMessageComposer" class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start mb-20">
+        
+        <!-- Left 7 Cols: Interactive Smart Message Composer -->
+        <div class="lg:col-span-7 bg-white rounded-3xl p-6 sm:p-9 border border-slate-200/90 shadow-xl space-y-6 text-left">
+          
+          <div class="border-b border-slate-100 pb-4">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-50 text-emerald-800 border border-emerald-200 text-xs font-bold mb-2">
+              <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+              <span>এক ক্লিকে হোয়াটসঅ্যাপে বার্তা পাঠান</span>
+            </div>
+            <h2 class="text-2xl sm:text-3xl font-black text-slate-900">
+              সরাসরি বার্তা ও <span class="text-cyan-700">জিজ্ঞাসা পাঠান</span>
+            </h2>
+            <p class="text-xs text-slate-500 mt-1">
+              নিচে আপনার বিষয় নির্বাচন করে মেসেজ লিখুন। সবুজ বাটনে ক্লিক করলেই সরাসরি হোয়াটসঅ্যাপে সম্পূর্ণ টেক্সট চলে যাবে।
+            </p>
+          </div>
+
+          <!-- Quick Topic Selector Chips -->
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-2">বিষয় নির্বাচন করুন (Topic):</label>
+            <div class="flex flex-wrap gap-2" id="topicChipsContainer">
+              <button type="button" onclick="selectQuickTopic('ভর্তি তথ্য ও আবেদন')" class="topic-chip active px-3.5 py-2 rounded-xl text-xs font-bold border border-slate-200 bg-slate-50 hover:bg-slate-100 transition-all cursor-pointer inline-flex items-center gap-1.5">
+                <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 14l9-5-9-5-9 5 9 5z"/><path stroke-linecap="round" stroke-linejoin="round" d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z"/></svg>
+                <span>ভর্তি তথ্য ও আবেদন</span>
+              </button>
+              <button type="button" onclick="selectQuickTopic('ক্যাম্পাস পরিদর্শন')" class="topic-chip px-3.5 py-2 rounded-xl text-xs font-bold border border-slate-200 bg-slate-50 hover:bg-slate-100 transition-all cursor-pointer inline-flex items-center gap-1.5">
+                <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
+                <span>ক্যাম্পাস পরিদর্শন</span>
+              </button>
+              <button type="button" onclick="selectQuickTopic('ফি ও স্কলারশিপ')" class="topic-chip px-3.5 py-2 rounded-xl text-xs font-bold border border-slate-200 bg-slate-50 hover:bg-slate-100 transition-all cursor-pointer inline-flex items-center gap-1.5">
+                <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z"/></svg>
+                <span>ফি ও স্কলারশিপ</span>
+              </button>
+              <button type="button" onclick="selectQuickTopic('হিফযুল কুরআন শাখা')" class="topic-chip px-3.5 py-2 rounded-xl text-xs font-bold border border-slate-200 bg-slate-50 hover:bg-slate-100 transition-all cursor-pointer inline-flex items-center gap-1.5">
+                <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/></svg>
+                <span>হিফয শাখা</span>
+              </button>
+              <button type="button" onclick="selectQuickTopic('স্কুল পরিবহন ও বাস রুট')" class="topic-chip px-3.5 py-2 rounded-xl text-xs font-bold border border-slate-200 bg-slate-50 hover:bg-slate-100 transition-all cursor-pointer inline-flex items-center gap-1.5">
+                <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4"/></svg>
+                <span>পরিবহন রুট</span>
+              </button>
+              <button type="button" onclick="selectQuickTopic('সাধারণ প্রশ্ন')" class="topic-chip px-3.5 py-2 rounded-xl text-xs font-bold border border-slate-200 bg-slate-50 hover:bg-slate-100 transition-all cursor-pointer inline-flex items-center gap-1.5">
+                <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/></svg>
+                <span>অন্যান্য প্রশ্ন</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Form Fields -->
+          <form id="contactInquiryForm" class="space-y-4">
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1.5">আপনার পূর্ণ নাম <span class="text-rose-500">*</span></label>
+                <input type="text" id="contactGuardianName" required placeholder="অভিভাবকের নাম লিখুন" class="w-full px-4 py-2.5 text-xs sm:text-sm rounded-xl bg-slate-50 border border-slate-200 text-slate-800 focus:outline-none focus:border-cyan-600 focus:bg-white transition-all">
+              </div>
+
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1.5">মোবাইল নম্বর <span class="text-rose-500">*</span></label>
+                <input type="tel" id="contactPhone" required placeholder="০১xxxxxxxx" class="w-full px-4 py-2.5 text-xs sm:text-sm rounded-xl bg-slate-50 border border-slate-200 text-slate-800 focus:outline-none focus:border-cyan-600 focus:bg-white transition-all font-mono">
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1.5">সন্তানের আগ্রহের শ্রেণি/শাখা</label>
+                <select id="contactGradeSelect" class="w-full px-4 py-2.5 text-xs sm:text-sm rounded-xl bg-slate-50 border border-slate-200 text-slate-800 focus:outline-none focus:border-cyan-600 focus:bg-white transition-all">
+                  <option value="প্লে - কেজি (প্রাক-প্রাথমিক)">প্লে - কেজি (প্রাক-প্রাথমিক)</option>
+                  <option value="১ম - ৫ম শ্রেণি (প্রাথমিক শাখা)">১ম - ৫ম শ্রেণি (প্রাথমিক শাখা)</option>
+                  <option value="৬ষ্ঠ - ৯ম শ্রেণি (মাধ্যমিক শাখা)">৬ষ্ঠ - ৯ম শ্রেণি (মাধ্যমিক শাখা)</option>
+                  <option value="হিফযুল কুরআন স্কুল">হিফযুল কুরআন স্কুল</option>
+                  <option value="কারাতে বা কালচারাল একাডেমি">কারাতে বা কালচারাল একাডেমি</option>
+                  <option value="British Council CBT ও IELTS">British Council CBT ও IELTS</option>
+                </select>
+              </div>
+
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1.5">বর্তমান আবাসিক এলাকা</label>
+                <input type="text" id="contactAreaInput" placeholder="যেমন: বনশ্রী ব্লক-সি, আফতাবনগর, রামপুরা" class="w-full px-4 py-2.5 text-xs sm:text-sm rounded-xl bg-slate-50 border border-slate-200 text-slate-800 focus:outline-none focus:border-cyan-600 focus:bg-white transition-all">
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1.5">আপনার বার্তা বা প্রশ্ন <span class="text-rose-500">*</span></label>
+              <textarea id="contactMessage" required rows="3" placeholder="ভর্তি ফি, স্কলারশিপ, ক্লাসরুম পরিদর্শন বা আপনার যেকোনো প্রশ্ন এখানে লিখুন..." class="w-full px-4 py-2.5 text-xs sm:text-sm rounded-xl bg-slate-50 border border-slate-200 text-slate-800 focus:outline-none focus:border-cyan-600 focus:bg-white transition-all"></textarea>
+            </div>
+
+            <!-- Primary Direct WhatsApp Send Action (Zero Clutter) -->
+            <div class="pt-2">
+              <button type="button" id="btnSendWhatsAppAction" onclick="sendViaWhatsApp()" class="w-full py-4 px-6 rounded-2xl bg-gradient-to-r from-emerald-600 via-teal-600 to-emerald-700 hover:from-emerald-700 hover:to-teal-700 text-white font-extrabold text-sm sm:text-base shadow-lg hover:shadow-emerald-600/30 transition-all flex items-center justify-center gap-2.5 cursor-pointer">
+                <svg class="w-5 h-5 shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.669-.699c.969.54 1.861.815 2.789.815 3.18 0 5.767-2.587 5.768-5.766.001-3.182-2.585-5.801-5.767-5.801zm3.377 8.21c-.149.421-.767.776-1.07.828-.291.049-.664.074-2.128-.53-1.871-.772-3.076-2.679-3.169-2.802-.093-.124-.757-1.008-.757-1.922 0-.915.48-1.365.651-1.551.171-.186.373-.233.498-.233.124 0 .248.001.356.006.115.006.269-.044.421.321.157.377.534 1.305.58 1.4.047.094.078.203.016.327-.062.124-.093.203-.186.312-.094.109-.197.243-.281.327-.094.093-.192.195-.083.382.109.186.483.797 1.037 1.29 1.144 1.019 1.574 1.137 1.776 1.23.202.093.32-.016.438-.156.12-.139.516-.601.654-.807.138-.205.277-.172.464-.102.187.07 1.185.559 1.388.66.202.102.337.152.387.236.05.084.05.487-.099.908z"/></svg>
+                <span>হোয়াটসঅ্যাপে সরাসরি পাঠান</span>
+              </button>
+            </div>
+
+          </form>
+
+        </div>
+
+        <!-- Right 5 Cols: Google Map & Directions -->
+        <div id="locationMapSection" class="lg:col-span-5 space-y-6 text-left">
+          
+          <div class="bg-white rounded-3xl p-6 sm:p-7 border border-slate-200/90 shadow-xl space-y-4">
+            
+            <div class="flex items-center justify-between border-b border-slate-100 pb-3">
+              <div>
+                <h3 class="text-base font-black text-slate-900 flex items-center gap-2">
+                  <svg class="w-4 h-4 text-cyan-700" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7"/></svg>
+                  <span>ক্যাম্পাস লোকেশন ও ম্যাপ</span>
+                </h3>
+                <span class="text-[11px] text-slate-400">বনশ্রী এভিনিউ-৮, ব্লক-এম, ঢাকা</span>
+              </div>
+              <span class="text-xs font-semibold text-slate-400 font-sans">GPS 23.7644° N</span>
+            </div>
+
+            <!-- Map Container -->
+            <div class="rounded-2xl overflow-hidden border border-slate-200 bg-slate-100 relative h-64 group shadow-inner">
+              <iframe 
+                title="UKA Collegiate School Banasree Location"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3651.8488344558237!2d90.43265437533615!3d23.752769478668984!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755b80b72186987%3A0x7d025b6826372138!2sBanasree%2C%20Dhaka!5e0!3m2!1sen!2sbd!4v1700000000000!5m2!1sen!2sbd" 
+                class="w-full h-full border-0 filter contrast-105" 
+                loading="lazy">
+              </iframe>
+              <div class="absolute bottom-2 left-2 right-2 bg-slate-900/90 backdrop-blur-md text-white p-2.5 rounded-xl text-center flex items-center justify-between">
+                <span class="text-[11px] font-bold text-cyan-300">বনশ্রী ব্লক-এম (এভিনিউ-৮)</span>
+                <a href="https://maps.google.com/?q=Banasree+Dhaka" target="_blank" rel="noopener noreferrer" class="text-[11px] text-white hover:text-cyan-300 font-semibold underline">
+                  গুগল ম্যাপে বড় দেখুন ↗
+                </a>
+              </div>
+            </div>
+
+            <!-- Route Info -->
+            <div class="space-y-2 text-xs text-slate-600">
+              <div class="flex items-start gap-2">
+                <span class="w-2 h-2 rounded-full bg-cyan-600 shrink-0 mt-1"></span>
+                <span><strong>সহজ যাতায়াত:</strong> রামপুরা ব্রিজ, আফতাবনগর সংযোগ সড়ক বা খিলগাঁও হয়ে সরাসরি বনশ্রী মেইন এভিনিউ ধরে ক্যাম্পাসে পৌঁছানো যায়।</span>
+              </div>
+              <div class="flex items-start gap-2">
+                <span class="w-2 h-2 rounded-full bg-emerald-600 shrink-0 mt-1"></span>
+                <span><strong>স্কুল পরিবহন:</strong> রামপুরা, বাড্ডা, বনশ্রী ও পার্শ্ববর্তী সকল এলাকায় শিক্ষার্থীদের জন্য নিজস্ব শীতাতপ নিয়ন্ত্রিত নিরাপদ পরিবহন।</span>
+              </div>
+            </div>
+
+            <!-- External Navigation Buttons -->
+            <div class="pt-2 border-t border-slate-100 grid grid-cols-2 gap-2">
+              <a href="https://maps.google.com/?q=Banasree+Dhaka" target="_blank" rel="noopener noreferrer" class="py-2.5 px-3 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 font-bold text-xs flex items-center justify-center gap-1.5 transition-colors">
+                <svg class="w-3.5 h-3.5 text-cyan-700" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                <span>গুগল ম্যাপে রুট</span>
+              </a>
+              <a href="https://admissionform.ukacollegiate.school/" target="_blank" rel="noopener noreferrer" class="py-2.5 px-3 rounded-xl bg-cyan-50 hover:bg-cyan-100 text-cyan-800 font-bold text-xs flex items-center justify-center gap-1.5 transition-colors">
+                <svg class="w-3.5 h-3.5 text-cyan-700" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                <span>অনলাইন ভর্তি ফর্ম</span>
+              </a>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+  </main>
+
+  <!-- ========================================================
+       FAQ SECTION: CLEAN & COMPACT ACCORDION
+       ======================================================== -->
+  <section class="py-14 bg-white border-t border-slate-200/80 font-bengali">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center mb-8">
+        <span class="px-3.5 py-1 rounded-full text-xs font-bold bg-cyan-100 text-cyan-800 border border-cyan-200 inline-flex items-center shadow-2xs">
+          জরুরি প্রশ্নোত্তর
+        </span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-2">
+          ক্যাম্পাস ও ভর্তি সম্পর্কিত <span class="text-cyan-700">সাধারণ প্রশ্নোত্তর (FAQ)</span>
+        </h2>
+      </div>
+
+      <div class="space-y-3">
+        
+        <!-- FAQ 1 -->
+        <div class="bg-slate-50 rounded-2xl border border-slate-200 overflow-hidden shadow-2xs transition-all hover:border-cyan-300">
+          <button type="button" class="faq-toggle-btn w-full p-4 sm:p-5 text-left flex items-center justify-between gap-4 font-bold text-slate-900 text-sm sm:text-base focus:outline-none cursor-pointer">
+            <span class="flex items-center gap-2.5">
+              <span class="w-6 h-6 rounded-full bg-cyan-100 text-cyan-700 flex items-center justify-center text-xs font-bold shrink-0">১</span>
+              <span>বনশ্রী ক্যাম্পাসে সরাসরি এসে যোগাযোগের সময়সূচি কী?</span>
+            </span>
+            <svg class="faq-icon w-4 h-4 text-cyan-700 shrink-0 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+          </button>
+          <div class="faq-answer hidden px-5 pb-5 text-xs sm:text-sm text-slate-600 leading-relaxed border-t border-slate-200/60 pt-3">
+            আমাদের ক্যাম্পাসটি ঢাকা বনশ্রীতে (<strong class="text-slate-800">বাড়ি: ১২, রোড: এভিনিউ-৮, ব্লক: এম, বনশ্রী, ঢাকা, বাংলাদেশ, ১২১৯</strong>)-এ অবস্থিত। শনিবার থেকে বৃহস্পতিবার সকাল ৮:০০ টা থেকে বিকেল ৪:০০ টা পর্যন্ত অভিভাবকগণ সরাসরি ক্যাম্পাসে এসে ভর্তি ডেস্ক, ক্লাসরুম এবং অবকাঠামো ঘুরে দেখতে পারেন।
+          </div>
+        </div>
+
+        <!-- FAQ 2 -->
+        <div class="bg-slate-50 rounded-2xl border border-slate-200 overflow-hidden shadow-2xs transition-all hover:border-cyan-300">
+          <button type="button" class="faq-toggle-btn w-full p-4 sm:p-5 text-left flex items-center justify-between gap-4 font-bold text-slate-900 text-sm sm:text-base focus:outline-none cursor-pointer">
+            <span class="flex items-center gap-2.5">
+              <span class="w-6 h-6 rounded-full bg-cyan-100 text-cyan-700 flex items-center justify-center text-xs font-bold shrink-0">২</span>
+              <span>আফতাবনগর, রামপুরা, বাড্ডা ও খিলগাঁও থেকে যাতায়াত ব্যবস্থা কেমন?</span>
+            </span>
+            <svg class="faq-icon w-4 h-4 text-cyan-700 shrink-0 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+          </button>
+          <div class="faq-answer hidden px-5 pb-5 text-xs sm:text-sm text-slate-600 leading-relaxed border-t border-slate-200/60 pt-3">
+            বনশ্রী সংলগ্ন আফতাবনগর মেইন রোড, রামপুরা ব্রিজ ও ডিআইটি রোড, মধ্য ও দক্ষিণ বাড্ডা, খিলগাঁও তিলপাপাড়া ও রেলগেট, গোড়ান এবং স্টাফ কোয়ার্টার এলাকার শিক্ষার্থীদের জন্য ডেডিকেটেড স্কুল ভ্যান ও হোম-পিকআপ পরিবহন ব্যবস্থা চালু রয়েছে।
+          </div>
+        </div>
+
+        <!-- FAQ 3 -->
+        <div class="bg-slate-50 rounded-2xl border border-slate-200 overflow-hidden shadow-2xs transition-all hover:border-cyan-300">
+          <button type="button" class="faq-toggle-btn w-full p-4 sm:p-5 text-left flex items-center justify-between gap-4 font-bold text-slate-900 text-sm sm:text-base focus:outline-none cursor-pointer">
+            <span class="flex items-center gap-2.5">
+              <span class="w-6 h-6 rounded-full bg-cyan-100 text-cyan-700 flex items-center justify-center text-xs font-bold shrink-0">৩</span>
+              <span>অনলাইনে কীভাবে ভর্তি আবেদন করা যাবে?</span>
+            </span>
+            <svg class="faq-icon w-4 h-4 text-cyan-700 shrink-0 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+          </button>
+          <div class="faq-answer hidden px-5 pb-5 text-xs sm:text-sm text-slate-600 leading-relaxed border-t border-slate-200/60 pt-3">
+            অভিভাবকগণ আমাদের অফিসিয়াল অনলাইন ভর্তি পোর্টাল <a href="https://admissionform.ukacollegiate.school/" target="_blank" class="text-cyan-700 font-bold underline">admissionform.ukacollegiate.school</a>-এ গিয়ে সন্তানের প্রয়োজনীয় তথ্য দিয়ে মাত্র ২ মিনিটে আবেদন জমা দিতে পারবেন।
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Reusable Modular Footer Component Mount Point -->
+  <div id="footer-root"></div>
+
+  <!-- Smooth Inertia Scrolling & Global Component Loader -->
+  <script src="js/lenis.min.js"></script>
+  <script src="js/site-data.js?v=2028s40"></script>
+  <script src="js/translations_dict.js"></script>
+  <script src="js/i18n.js?v=2028z1"></script>
+  <script src="js/components.js?v=2028r"></script>
+  <script src="js/main.js?v=2028r"></script>
+
+  <!-- Interactive Scripts & Physics-based 3D Beacon Controller -->
+  <script>
+    let activeTopic = 'ভর্তি তথ্য ও আবেদন';
+
+    function selectQuickTopic(topic) {
+      activeTopic = topic;
+      // Update UI chips
+      document.querySelectorAll('.topic-chip').forEach(btn => {
+        if (btn.textContent.includes(topic)) {
+          btn.classList.add('active');
+        } else {
+          btn.classList.remove('active');
+        }
+      });
+
+      // Smooth highlight pulse on the card
+      const hub = document.getElementById('interactiveHubCard');
+      if (hub) {
+        hub.style.borderColor = '#10b981';
+        setTimeout(() => { hub.style.borderColor = ''; }, 700);
+      }
+
+      // Pre-fill message placeholder or suggestion if empty
+      const msgArea = document.getElementById('contactMessage');
+      if (msgArea && !msgArea.value.trim()) {
+        msgArea.placeholder = `আসসালামু আলাইকুম, আমি ${topic} সম্পর্কে বিস্তারিত জানতে চাই...`;
+      }
+    }
+
+    // Direct WhatsApp Message Builder & Sender
+    function sendViaWhatsApp() {
+      const name = document.getElementById('contactGuardianName')?.value.trim() || 'অভিভাবক';
+      const phone = document.getElementById('contactPhone')?.value.trim() || 'প্রযোজ্য নয়';
+      const grade = document.getElementById('contactGradeSelect')?.value || '';
+      const area = document.getElementById('contactAreaInput')?.value.trim() || '';
+      const userMsg = document.getElementById('contactMessage')?.value.trim() || 'ভর্তি সংক্রান্ত বিস্তারিত তথ্য জানতে চাই।';
+
+      let text = `আসসালামু আলাইকুম।\n\nআমি ইউকা কলেজিয়েট স্কুলে যোগাযোগ করছি:\n\n• অভিভাবকের নাম: ${name}\n• ফোন নম্বর: ${phone}\n• বিষয়: ${activeTopic}\n`;
+      if (grade) text += `• শ্রেণি/শাখা: ${grade}\n`;
+      if (area) text += `• এলাকা: ${area}\n`;
+      text += `\nবার্তা / জিজ্ঞাসা:\n${userMsg}\n\nঅনুগ্রহ করে বিস্তারিত জানিয়ে সহায়তা করবেন। ধন্যবাদ।`;
+
+      const encoded = encodeURIComponent(text);
+      const waUrl = `https://wa.me/8801748580581?text=${encoded}`;
+      window.open(waUrl, '_blank');
+    }
+
+    // Interactive 3D Card Physics Tilt
+    (function initHub3DPhysics() {
+      const hub = document.getElementById('interactiveHubCard');
+      if (!hub) return;
+
+      const wrap = hub.closest('.hub-perspective-wrap');
+      if (!wrap) return;
+
+      let currentX = 0, currentY = 0;
+      let targetX = 0, targetY = 0;
+
+      wrap.addEventListener('mousemove', (e) => {
+        const rect = wrap.getBoundingClientRect();
+        const x = e.clientX - rect.left - rect.width / 2;
+        const y = e.clientY - rect.top - rect.height / 2;
+        targetX = (y / (rect.height / 2)) * -9; // Max 9 deg tilt
+        targetY = (x / (rect.width / 2)) * 9;
+      });
+
+      wrap.addEventListener('mouseleave', () => {
+        targetX = 0;
+        targetY = 0;
+      });
+
+      function animateTilt() {
+        currentX += (targetX - currentX) * 0.12;
+        currentY += (targetY - currentY) * 0.12;
+        hub.style.transform = `rotateX(${currentX.toFixed(2)}deg) rotateY(${currentY.toFixed(2)}deg) translateZ(10px)`;
+        requestAnimationFrame(animateTilt);
+      }
+      animateTilt();
+    })();
+
+    // Clipboard Copy Helper with Visual Feedback
+    function copyToClipboard(text, toastId) {
+      navigator.clipboard.writeText(text).then(function() {
+        const toast = document.getElementById(toastId);
+        if (toast) {
+          toast.classList.add('show');
+          setTimeout(() => { toast.classList.remove('show'); }, 2500);
+        }
+      }).catch(function() {
+        const temp = document.createElement('textarea');
+        temp.value = text;
+        document.body.appendChild(temp);
+        temp.select();
+        document.execCommand('copy');
+        document.body.removeChild(temp);
+        const toast = document.getElementById(toastId);
+        if (toast) {
+          toast.classList.add('show');
+          setTimeout(() => { toast.classList.remove('show'); }, 2500);
+        }
+      });
+    }
+
+    // Contact Form Submission (Web fallback)
+    document.addEventListener('DOMContentLoaded', function () {
+      const form = document.getElementById('contactInquiryForm');
+      const toast = document.getElementById('contactToast');
+      if (form && toast) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          toast.classList.remove('hidden');
+          form.reset();
+          setTimeout(() => { toast.classList.add('hidden'); }, 6000);
+        });
+      }
+
+      // FAQ Accordion toggles
+      document.querySelectorAll('.faq-toggle-btn').forEach(btn => {
+        btn.addEventListener('click', function () {
+          const ans = this.parentElement.querySelector('.faq-answer');
+          const icon = this.querySelector('.faq-icon');
+          const isExpanded = !ans.classList.contains('hidden');
+
+          document.querySelectorAll('.faq-answer').forEach(a => a.classList.add('hidden'));
+          document.querySelectorAll('.faq-icon').forEach(i => i.classList.remove('rotate-180'));
+
+          if (!isExpanded) {
+            ans.classList.remove('hidden');
+            if (icon) icon.classList.add('rotate-180');
+          }
+        });
+      });
+    });
+  </script>
+</body>
+</html>
