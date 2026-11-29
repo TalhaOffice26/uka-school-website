@@ -631,6 +631,8 @@
         <a href="admission.html" class="text-slate-500 hover:text-cyan-700 transition-colors">ভর্তি নীতিমালা</a>
         <span>•</span>
         <a href="contact.html" class="text-slate-500 hover:text-cyan-700 transition-colors">সাইটম্যাপ</a>
+        <span>•</span>
+        <a href="faq.html" class="text-slate-500 hover:text-cyan-700 transition-colors">সচরাচর জিজ্ঞাসা (FAQ)</a>
       </div>
     </div>
   </div>
