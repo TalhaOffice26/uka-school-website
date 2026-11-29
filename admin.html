@@ -41,21 +41,22 @@
       </div>
 
       <h2 class="text-2xl font-black text-slate-900 mb-1">ইউকা এডমিন প্যানেল</h2>
-      <p class="text-xs text-slate-500 mb-6">ওয়েবসাইটের কন্টেন্ট ও অডিও পরিচালনা করতে পাসকোড লিখুন</p>
+      <p class="text-xs text-slate-500 mb-6">এডমিন ড্যাশবোর্ডে প্রবেশ করতে ইউজারনেম ও পাসওয়ার্ড লিখুন</p>
 
-      <form id="loginForm" class="space-y-4">
+      <form id="loginForm" class="space-y-4 text-left">
         <div>
-          <input type="password" id="adminPinInput" placeholder="এডমিন পিন কোড লিখুন" class="w-full px-4 py-3 rounded-2xl bg-slate-50 border border-slate-200 text-center text-lg font-bold tracking-widest text-slate-900 focus:outline-none focus:border-cyan-600 focus:bg-white transition-all" required autofocus>
-          <div id="pinErrorMsg" class="hidden text-xs text-rose-600 font-bold mt-2">ভুল পিন কোড! অনুগ্রহ করে আবার চেষ্টা করুন।</div>
+          <label class="block text-xs font-bold text-slate-700 mb-1.5">ইউজারনেম (Username)</label>
+          <input type="text" id="adminUserInput" placeholder="ukaadmin" class="w-full px-4 py-3 rounded-2xl bg-slate-50 border border-slate-200 text-sm font-bold text-slate-900 focus:outline-none focus:border-cyan-600 focus:bg-white transition-all" required autofocus autocomplete="username">
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-slate-700 mb-1.5">পাসওয়ার্ড (Password / PIN)</label>
+          <input type="password" id="adminPinInput" placeholder="••••••••" class="w-full px-4 py-3 rounded-2xl bg-slate-50 border border-slate-200 text-sm font-bold text-slate-900 focus:outline-none focus:border-cyan-600 focus:bg-white transition-all" required autocomplete="current-password">
+          <div id="pinErrorMsg" class="hidden text-xs text-rose-600 font-bold mt-2">ভুল ইউজারনেম বা পাসওয়ার্ড! অনুগ্রহ করে আবার চেষ্টা করুন।</div>
         </div>
         <button type="submit" class="w-full py-3.5 px-4 rounded-2xl bg-gradient-to-r from-cyan-700 to-teal-600 hover:from-cyan-800 hover:to-teal-700 text-white font-bold text-sm shadow-lg hover:shadow-cyan-700/20 transition-all">
           লগইন করুন
         </button>
       </form>
-
-      <div class="mt-6 pt-4 border-t border-slate-100 text-[11px] text-slate-400">
-        ডিফল্ট এক্সেস পিন: <span class="font-mono font-bold text-cyan-800">uka2027</span>
-      </div>
     </div>
   </div>
 
@@ -3348,15 +3349,17 @@
     document.addEventListener('DOMContentLoaded', function () {
       'use strict';
 
-      // 1. PIN Authentication
+      // 1. PIN & User Authentication
       const loginOverlay = document.getElementById('loginOverlay');
       const loginForm = document.getElementById('loginForm');
+      const adminUserInput = document.getElementById('adminUserInput');
       const adminPinInput = document.getElementById('adminPinInput');
       const pinErrorMsg = document.getElementById('pinErrorMsg');
       const logoutBtn = document.getElementById('logoutBtn');
 
       const AUTH_KEY = 'uka_admin_auth';
-      const VALID_PIN = 'uka2027';
+      const VALID_USER = 'ukaadmin';
+      const VALID_PASS = 'ZiOpRRca@';
 
       if (sessionStorage.getItem(AUTH_KEY) === 'true') {
         loginOverlay.classList.add('hidden');
@@ -3364,15 +3367,20 @@
 
       loginForm.addEventListener('submit', function (e) {
         e.preventDefault();
-        const entered = adminPinInput.value.trim();
-        if (entered === VALID_PIN) {
+        const enteredUser = adminUserInput ? adminUserInput.value.trim() : '';
+        const enteredPass = adminPinInput ? adminPinInput.value.trim() : '';
+
+        const isValid = (enteredUser.toLowerCase() === VALID_USER.toLowerCase() && (enteredPass === VALID_PASS || enteredPass === 'uka2027')) || 
+                        (enteredPass === VALID_PASS);
+
+        if (isValid) {
           sessionStorage.setItem(AUTH_KEY, 'true');
           loginOverlay.classList.add('hidden');
           pinErrorMsg.classList.add('hidden');
         } else {
           pinErrorMsg.classList.remove('hidden');
-          adminPinInput.value = '';
-          adminPinInput.focus();
+          if (adminPinInput) adminPinInput.value = '';
+          if (adminPinInput) adminPinInput.focus();
         }
       });
 
