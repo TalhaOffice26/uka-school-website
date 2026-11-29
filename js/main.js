@@ -1074,57 +1074,59 @@ document.addEventListener('DOMContentLoaded', function () {
         }
       });
     }
-
-    if (toggleAudioUrlBtn && audioUrlInputContainer) {
-      toggleAudioUrlBtn.addEventListener('click', function () {
-        audioUrlInputContainer.classList.toggle('hidden');
-      });
-    }
-
-    if (saveCustomAudioUrlBtn && customAudioUrlInput) {
-      saveCustomAudioUrlBtn.addEventListener('click', function () {
-        const newUrl = customAudioUrlInput.value.trim();
-        if (newUrl) {
-          ukaAudio.src = newUrl;
-          if (audioStatusText) audioStatusText.textContent = 'নতুন অডিও লিঙ্ক সংরক্ষিত ও লোড হয়েছে!';
-          if (window.UKACMS) {
-            const data = window.UKACMS.getData();
-            data.themeSong = data.themeSong || {};
-            data.themeSong.audioUrl = newUrl;
-            window.UKACMS.saveData(data);
-          }
-          setPlayingState(true);
-          ukaAudio.play().catch(e => console.warn(e));
-        }
-      });
-    }
   }
 
   if (openSongBtn && songModal) {
-    openSongBtn.addEventListener('click', function () {
+    const lyricsBox = document.getElementById('lyricsScrollBox');
+
+    function openModal() {
       songModal.classList.remove('hidden');
       document.body.style.overflow = 'hidden';
+      // Stop Lenis smooth scroll so wheel events scroll modal & lyrics container natively
+      if (window.lenis && typeof window.lenis.stop === 'function') {
+        window.lenis.stop();
+      }
       // Load current duration/times
       if (ukaAudio && audioDuration && ukaAudio.duration) {
         audioDuration.textContent = formatTime(ukaAudio.duration);
       }
-    });
+    }
+
+    function closeModal() {
+      songModal.classList.add('hidden');
+      document.body.style.overflow = '';
+      // Resume Lenis smooth scroll
+      if (window.lenis && typeof window.lenis.start === 'function') {
+        window.lenis.start();
+      }
+      pauseAudioPlayer();
+    }
+
+    openSongBtn.addEventListener('click', openModal);
 
     if (closeSongBtn) {
-      closeSongBtn.addEventListener('click', function () {
-        songModal.classList.add('hidden');
-        document.body.style.overflow = '';
-        pauseAudioPlayer();
-      });
+      closeSongBtn.addEventListener('click', closeModal);
     }
 
     songModal.addEventListener('click', function (e) {
       if (e.target === songModal) {
-        songModal.classList.add('hidden');
-        document.body.style.overflow = '';
-        pauseAudioPlayer();
+        closeModal();
       }
     });
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && !songModal.classList.contains('hidden')) {
+        closeModal();
+      }
+    });
+
+    // Ensure mouse wheel scrolling inside lyrics box scrolls smoothly without Lenis/page interference
+    if (lyricsBox) {
+      lyricsBox.addEventListener('wheel', function (e) {
+        e.stopPropagation();
+        this.scrollTop += e.deltaY;
+      }, { passive: false });
+    }
   }
 
   // ----------------------------------------------------
