@@ -597,90 +597,540 @@
     },
     faculty: [
       {
-        id: 'chairman-1',
-        category: 'chairman',
-        categoryName: 'প্রতিষ্ঠাতা ও সভাপতি',
-        name: 'প্রফেসর ডা. মো. মতিয়ার রহমান',
-        nameEn: 'Professor Dr. Md. Matiar Rahman',
-        designation: 'প্রতিষ্ঠাতা ও সভাপতি, গভর্নিং বডি',
-        designationEn: 'Founder & Chairman, Governing Body',
-        degrees: 'MBBS (DMC), FRCS (Glasgow)',
-        degreesEn: 'MBBS (DMC), FRCS (Glasgow)',
-        subject: 'গবেষক, শিক্ষাবিদ ও প্রতিষ্ঠাতা',
-        subjectEn: 'Researcher, Academician & Founder',
-        imageUrl: 'https://pub-cbb58afd409249cea8fad5b066187d44.r2.dev/leadership/UKA_Chairman_Professor_Dr_Md_Matiar_Rahman.jpg',
-        specialty: 'শিক্ষা জাতির মেরুদণ্ড। আর জ্ঞান হচ্ছে ব্যক্তি ও জাতির মর্যাদার প্রতীক। অর্থাৎ যে ব্যক্তি বা জাতি যত বেশি জ্ঞানী, সে ব্যক্তি বা জাতি তত বেশি মর্যাদাসম্পন্ন ও শক্তিধর। নৈতিকতা ও দক্ষতাসম্পন্ন দেশপ্রেমিক মানুষ তৈরি করাই ইউকার মূল উদ্দেশ্য।',
-        specialtyEn: 'Education is the backbone of a nation. Knowledge is the symbol of dignity and power for an individual and a nation. True education harmonizes worldly and moral values to build honest, patriotic human beings.',
-        tags: [
-          'প্রতিষ্ঠাতা ও সভাপতি',
-          'গবেষক ও শিক্ষাবিদ',
-          'FRCS (Glasgow)',
-          'ইউকা গভর্নিং বডি'
-        ],
-        tagsEn: [
-          'Founder & Chairman',
-          'Researcher & Academician',
-          'FRCS (Glasgow)',
-          'UKA Governing Body'
-        ]
+            "id": "chairman-1",
+            "category": "chairman",
+            "categoryName": "প্রতিষ্ঠাতা ও সভাপতি",
+            "name": "প্রফেসর ডা. মো. মতিয়ার রহমান",
+            "nameEn": "Professor Dr. Md. Matiar Rahman",
+            "designation": "প্রতিষ্ঠাতা ও সভাপতি, গভর্নিং বডি",
+            "designationEn": "Founder & Chairman, Governing Body",
+            "degrees": "MBBS (DMC), FRCS (Glasgow)",
+            "degreesEn": "MBBS (DMC), FRCS (Glasgow)",
+            "subject": "গবেষক, শিক্ষাবিদ ও প্রতিষ্ঠাতা",
+            "subjectEn": "Researcher, Academician & Founder",
+            "imageUrl": "https://pub-cbb58afd409249cea8fad5b066187d44.r2.dev/Chairman%20sir.jpg",
+            "specialty": "শিক্ষা জাতির মেরুদণ্ড। আর জ্ঞান হচ্ছে ব্যক্তি ও জাতির মর্যাদার প্রতীক। নৈতিকতা ও দক্ষতাসম্পন্ন দেশপ্রেমিক মানুষ তৈরি করাই ইউকার মূল উদ্দেশ্য।",
+            "specialtyEn": "True education harmonizes worldly and moral values to build honest, patriotic human beings.",
+            "tags": [
+                  "প্রতিষ্ঠাতা ও সভাপতি",
+                  "গবেষক ও শিক্ষাবিদ",
+                  "FRCS (Glasgow)",
+                  "ইউকা গভর্নিং বডি"
+            ],
+            "tagsEn": [
+                  "Founder & Chairman",
+                  "Researcher & Academician",
+                  "FRCS (Glasgow)",
+                  "UKA Governing Body"
+            ]
       },
       {
-        id: 'principal-1',
-        category: 'principal',
-        categoryName: 'অধ্যক্ষ মহোদয়',
-        name: 'সহকারী অধ্যাপক মো. মুহসীন',
-        nameEn: 'Assistant Professor Md. Mohsin',
-        designation: 'অধ্যক্ষ, ইউকা কলেজিয়েট স্কুল',
-        designationEn: 'Principal, UKA Collegiate School',
-        degrees: 'এম.এ, বি.এড, সহকারী অধ্যাপক',
-        degreesEn: 'M.A, B.Ed, Assistant Professor',
-        subject: 'অধ্যক্ষ দপ্তর ও অ্যাকাডেমিক প্রশাসন',
-        subjectEn: 'Office of the Principal & Academic Administration',
-        imageUrl: 'https://pub-cbb58afd409249cea8fad5b066187d44.r2.dev/leadership/UKA_Principal_Assistant_Professor_Md_Mohsin.jpg',
-        specialty: 'আমরা বিশ্বাস করি, যে শিক্ষা মানুষকে আল্লাহসচেতন, নৈতিকতা ও মানবকল্যাণের চেতনায় উদ্বুদ্ধ করে, সেই শিক্ষাই প্রকৃত শিক্ষা। একাডেমিক উৎকর্ষের পাশাপাশি চরিত্র গঠন ও নেতৃত্বের গুণাবলি বিকাশে আমরা অঙ্গীকারাবদ্ধ।',
-        specialtyEn: 'We believe that the education which inspires human consciousness of Allah, morality and welfare is true education. We are committed to developing moral character and leadership alongside academic excellence.',
-        tags: [
-          'অধ্যক্ষ',
-          'সহকারী অধ্যাপক',
-          'ইউকা কলেজিয়েট স্কুল',
-          'শিক্ষা প্রশাসন'
-        ],
-        tagsEn: [
-          'Principal',
-          'Assistant Professor',
-          'UKA Collegiate School',
-          'Academic Administration'
-        ]
+            "id": "principal-1",
+            "category": "principal",
+            "categoryName": "অধ্যক্ষ মহোদয়",
+            "name": "সহকারী অধ্যাপক মো. মুহসীন",
+            "nameEn": "Assistant Professor Md. Mohsin",
+            "designation": "অধ্যক্ষ, ইউকা কলেজিয়েট স্কুল",
+            "designationEn": "Principal, UKA Collegiate School",
+            "degrees": "এম.এ, বি.এড, সহকারী অধ্যাপক",
+            "degreesEn": "M.A, B.Ed, Assistant Professor",
+            "subject": "অধ্যক্ষ দপ্তর ও অ্যাকাডেমিক প্রশাসন",
+            "subjectEn": "Office of the Principal & Academic Administration",
+            "imageUrl": "https://pub-cbb58afd409249cea8fad5b066187d44.r2.dev/school%20picture/Principal%20page/principal%20sir%20picture.png",
+            "specialty": "আমরা বিশ্বাস করি, যে শিক্ষা মানুষকে আল্লাহসচেতন, নৈতিকতা ও মানবকল্যাণের চেতনায় উদ্বুদ্ধ করে, সেই শিক্ষাই প্রকৃত শিক্ষা।",
+            "specialtyEn": "We believe that education inspiring consciousness of Allah, morality and welfare is true education.",
+            "tags": [
+                  "অধ্যক্ষ",
+                  "সহকারী অধ্যাপক",
+                  "ইউকা কলেজিয়েট স্কুল",
+                  "শিক্ষা প্রশাসন"
+            ],
+            "tagsEn": [
+                  "Principal",
+                  "Assistant Professor",
+                  "UKA Collegiate School",
+                  "Academic Administration"
+            ]
       },
       {
-        id: 'advisor-1',
-        category: 'advisor',
-        categoryName: 'উপদেষ্টা ও গাইডেন্স',
-        name: 'ব্রিগেডিয়ার জেনারেল (এলপিআর) মোহাম্মদ জাবের হোসেন',
-        nameEn: 'Brigadier General (LPR) Mohammed Zaber Hossain, PhD, Post Doc',
-        designation: 'শিক্ষা উপদেষ্টা',
-        designationEn: 'Education Advisor',
-        degrees: 'পিএইচডি, পোস্ট ডক',
-        degreesEn: 'PhD, Post Doc',
-        subject: 'কুরআন রিসার্চ ফাউন্ডেশন',
-        subjectEn: 'Quran Research Foundation',
-        imageUrl: 'https://pub-cbb58afd409249cea8fad5b066187d44.r2.dev/leadership/UKA_Advisor_Brigadier_General_Mohammed_Zaber_Hossain.jpg',
-        specialty: 'বিশিষ্ট শিক্ষাবিদ ও জাতীয় শিক্ষা উপদেষ্টা। কুরআন রিসার্চ ফাউন্ডেশন এবং আধুনিক ও নৈতিক শিক্ষার সমন্বিত দিকনির্দেশনা প্রদানকারী।',
-        specialtyEn: 'Distinguished academician & Education Advisor. Guiding integrated modern Islamic education at Quran Research Foundation.',
-        tags: [
-          'শিক্ষা উপদেষ্টা',
-          'পিএইচডি',
-          'পোস্ট ডক',
-          'কুরআন রিসার্চ ফাউন্ডেশন'
-        ],
-        tagsEn: [
-          'Education Advisor',
-          'PhD',
-          'Post Doc',
-          'Quran Research Foundation'
-        ]
+            "id": "advisor-1",
+            "category": "advisor",
+            "categoryName": "শিক্ষা উপদেষ্টা",
+            "name": "ব্রিগেডিয়ার জেনারেল (এলপিআর) মোহাম্মদ জাবের হোসেন",
+            "nameEn": "Brigadier General (LPR) Mohammed Zaber Hossain, PhD, Post Doc",
+            "designation": "শিক্ষা উপদেষ্টা, ইউকা কলেজিয়েট স্কুল",
+            "designationEn": "Education Advisor, UKA Collegiate School",
+            "degrees": "পিএইচডি, পোস্ট ডক",
+            "degreesEn": "PhD, Post Doc",
+            "subject": "জাতীয় শিক্ষাক্রম ও প্রশিক্ষণ উপদেষ্টা",
+            "subjectEn": "National Curriculum & Training Advisor",
+            "imageUrl": "https://pub-cbb58afd409249cea8fad5b066187d44.r2.dev/Teacher%20apnnel/accademic%20advisor%20zaber%20sir.jpg",
+            "specialty": "আধুনিক যুগোপযোগী শিক্ষাপদ্ধতি ও সুশৃঙ্খল পরিবেশের মাধ্যমে শিশুদের মেধা ও মননের পরিপূর্ণ বিকাশ সাধনই আমাদের লক্ষ্য।",
+            "specialtyEn": "Nurturing children's intellect and character through disciplined modern pedagogy.",
+            "tags": [
+                  "শিক্ষা উপদেষ্টা",
+                  "পিএইচডি",
+                  "পোস্ট ডক",
+                  "কুরআন রিসার্চ ফাউন্ডেশন"
+            ],
+            "tagsEn": [
+                  "Education Advisor",
+                  "PhD",
+                  "Post Doc",
+                  "Quran Research Foundation"
+            ]
+      },
+      {
+            "id": "teacher-1",
+            "category": "assistant_teacher",
+            "categoryName": "সহকারী শিক্ষক",
+            "name": "Afsara Nisa",
+            "nameEn": "Afsara Nisa",
+            "designation": "Assistant Teacher",
+            "designationEn": "Assistant Teacher",
+            "imageUrl": "https://pub-cbb58afd409249cea8fad5b066187d44.r2.dev/teachers/afsara-nisa.jpg"
+      },
+      {
+            "id": "teacher-2",
+            "category": "assistant_teacher",
+            "categoryName": "সহকারী শিক্ষক",
+            "name": "Mahmuda Sharmin Akhi",
+            "nameEn": "Mahmuda Sharmin Akhi",
+            "designation": "Assistant Teacher",
+            "designationEn": "Assistant Teacher",
+            "imageUrl": "https://pub-cbb58afd409249cea8fad5b066187d44.r2.dev/teachers/mahmuda-sharmin-akhi.jpg"
+      },
+      {
+            "id": "teacher-3",
+            "category": "assistant_teacher",
+            "categoryName": "সহকারী শিক্ষক",
+            "name": "Anika Ibnat Raisa",
+            "nameEn": "Anika Ibnat Raisa",
+            "designation": "Assistant Teacher",
+            "designationEn": "Assistant Teacher",
+            "imageUrl": "https://pub-cbb58afd409249cea8fad5b066187d44.r2.dev/teachers/anika-ibnat-raisa.jpg"
+      },
+      {
+            "id": "teacher-4",
+            "category": "assistant_teacher",
+            "categoryName": "সহকারী শিক্ষক",
+            "name": "Ashrafun Nahar",
+            "nameEn": "Ashrafun Nahar",
+            "designation": "Assistant Teacher",
+            "designationEn": "Assistant Teacher",
+            "imageUrl": "https://pub-cbb58afd409249cea8fad5b066187d44.r2.dev/teachers/ashrafun-nahar.jpg"
+      },
+      {
+            "id": "teacher-5",
+            "category": "pre_primary",
+            "categoryName": "প্রাক-প্রাথমিক শিক্ষক",
+            "name": "Aysha Akter Eti",
+            "nameEn": "Aysha Akter Eti",
+            "designation": "Pre-primary Teacher",
+            "designationEn": "Pre-primary Teacher",
+            "imageUrl": "https://pub-cbb58afd409249cea8fad5b066187d44.r2.dev/teachers/aysha-akter-eti.jpg"
+      },
+      {
+            "id": "teacher-6",
+            "category": "pre_primary",
+            "categoryName": "প্রাক-প্রাথমিক শিক্ষক",
+            "name": "Aysha Akon Sarna",
+            "nameEn": "Aysha Akon Sarna",
+            "designation": "Pre-primary Teacher",
+            "designationEn": "Pre-primary Teacher",
+            "imageUrl": "https://pub-cbb58afd409249cea8fad5b066187d44.r2.dev/teachers/aysha-akon-sarna.jpg"
+      },
+      {
+            "id": "teacher-7",
+            "category": "assistant_teacher",
+            "categoryName": "সহকারী শিক্ষক",
+            "name": "Md. Biplob Miah",
+            "nameEn": "Md. Biplob Miah",
+            "designation": "Assistant Teacher",
+            "designationEn": "Assistant Teacher",
+            "imageUrl": "https://pub-cbb58afd409249cea8fad5b066187d44.r2.dev/teachers/md-biplob-miah.jpg"
+      },
+      {
+            "id": "teacher-8",
+            "category": "pre_primary",
+            "categoryName": "প্রাক-প্রাথমিক শিক্ষক",
+            "name": "Fateha Bhuiyan",
+            "nameEn": "Fateha Bhuiyan",
+            "designation": "Pre-primary Teacher",
+            "designationEn": "Pre-primary Teacher",
+            "imageUrl": "https://pub-cbb58afd409249cea8fad5b066187d44.r2.dev/teachers/fateha-bhuiyan.jpg"
+      },
+      {
+            "id": "teacher-9",
+            "category": "assistant_teacher",
+            "categoryName": "সহকারী শিক্ষক",
+            "name": "Faika Jahan Fansa",
+            "nameEn": "Faika Jahan Fansa",
+            "designation": "Assistant Teacher",
+            "designationEn": "Assistant Teacher",
+            "imageUrl": "https://pub-cbb58afd409249cea8fad5b066187d44.r2.dev/teachers/faika-jahan-fansa.jpg"
+      },
+      {
+            "id": "teacher-10",
+            "category": "assistant_teacher",
+            "categoryName": "সহকারী শিক্ষক",
+            "name": "Engr. Habibur Rahman",
+            "nameEn": "Engr. Habibur Rahman",
+            "designation": "Assistant Teacher",
+            "designationEn": "Assistant Teacher",
+            "imageUrl": "https://pub-cbb58afd409249cea8fad5b066187d44.r2.dev/teachers/habibur-rahman.jpg"
+      },
+      {
+            "id": "teacher-11",
+            "category": "pre_primary",
+            "categoryName": "প্রাক-প্রাথমিক শিক্ষক",
+            "name": "Halimatus Sadia",
+            "nameEn": "Halimatus Sadia",
+            "designation": "Pre-primary Teacher",
+            "designationEn": "Pre-primary Teacher",
+            "imageUrl": "https://pub-cbb58afd409249cea8fad5b066187d44.r2.dev/teachers/halimatus-sadia.jpg"
+      },
+      {
+            "id": "teacher-12",
+            "category": "assistant_teacher",
+            "categoryName": "সহকারী শিক্ষক",
+            "name": "Ahsan Habib Emroj",
+            "nameEn": "Ahsan Habib Emroj",
+            "designation": "Assistant Teacher",
+            "designationEn": "Assistant Teacher",
+            "imageUrl": "https://pub-cbb58afd409249cea8fad5b066187d44.r2.dev/teachers/ahsan-habib-emroj.jpg"
+      },
+      {
+            "id": "teacher-13",
+            "category": "assistant_teacher",
+            "categoryName": "সহকারী শিক্ষক",
+            "name": "Jafrin Sultana Rifa",
+            "nameEn": "Jafrin Sultana Rifa",
+            "designation": "Assistant Teacher",
+            "designationEn": "Assistant Teacher",
+            "imageUrl": "https://pub-cbb58afd409249cea8fad5b066187d44.r2.dev/teachers/jafrin-sultana-rifa.jpg"
+      },
+      {
+            "id": "teacher-14",
+            "category": "assistant_teacher",
+            "categoryName": "সহকারী শিক্ষক",
+            "name": "Md. Jahangir Kabir",
+            "nameEn": "Md. Jahangir Kabir",
+            "designation": "Assistant Teacher",
+            "designationEn": "Assistant Teacher",
+            "imageUrl": "https://pub-cbb58afd409249cea8fad5b066187d44.r2.dev/teachers/md-jahangir-kabir.jpg"
+      },
+      {
+            "id": "teacher-15",
+            "category": "assistant_teacher",
+            "categoryName": "সহকারী শিক্ষক",
+            "name": "Zahid Amin",
+            "nameEn": "Zahid Amin",
+            "designation": "Assistant Teacher",
+            "designationEn": "Assistant Teacher",
+            "imageUrl": "https://pub-cbb58afd409249cea8fad5b066187d44.r2.dev/teachers/zahid-amin.jpg"
+      },
+      {
+            "id": "teacher-16",
+            "category": "pre_primary",
+            "categoryName": "প্রাক-প্রাথমিক শিক্ষক",
+            "name": "Jannatul Ferdose",
+            "nameEn": "Jannatul Ferdose",
+            "designation": "Pre-primary Teacher",
+            "designationEn": "Pre-primary Teacher",
+            "imageUrl": "https://pub-cbb58afd409249cea8fad5b066187d44.r2.dev/teachers/jannatul-ferdose.jpg"
+      },
+      {
+            "id": "teacher-17",
+            "category": "assistant_teacher",
+            "categoryName": "সহকারী শিক্ষক",
+            "name": "Thasina Khan Liza",
+            "nameEn": "Thasina Khan Liza",
+            "designation": "Assistant Teacher",
+            "designationEn": "Assistant Teacher",
+            "imageUrl": "https://pub-cbb58afd409249cea8fad5b066187d44.r2.dev/teachers/thasina-khan-liza.jpg"
+      },
+      {
+            "id": "teacher-18",
+            "category": "pre_primary",
+            "categoryName": "প্রাক-প্রাথমিক শিক্ষক",
+            "name": "Maliha Binte Masum",
+            "nameEn": "Maliha Binte Masum",
+            "designation": "Pre-primary Teacher",
+            "designationEn": "Pre-primary Teacher",
+            "imageUrl": "https://pub-cbb58afd409249cea8fad5b066187d44.r2.dev/teachers/maliha-binte-masum.jpg"
+      },
+      {
+            "id": "teacher-19",
+            "category": "assistant_teacher",
+            "categoryName": "সহকারী শিক্ষক",
+            "name": "Mir Mohiuddin (Munna)",
+            "nameEn": "Mir Mohiuddin (Munna)",
+            "designation": "Assistant Teacher",
+            "designationEn": "Assistant Teacher",
+            "imageUrl": "https://pub-cbb58afd409249cea8fad5b066187d44.r2.dev/teachers/mir-mohiuddin-munna.jpg"
+      },
+      {
+            "id": "teacher-20",
+            "category": "pre_primary",
+            "categoryName": "প্রাক-প্রাথমিক শিক্ষক",
+            "name": "Momina Akhter (Suborna)",
+            "nameEn": "Momina Akhter (Suborna)",
+            "designation": "Pre-primary Teacher",
+            "designationEn": "Pre-primary Teacher",
+            "imageUrl": "https://pub-cbb58afd409249cea8fad5b066187d44.r2.dev/teachers/momina-akhter-suborna.jpg"
+      },
+      {
+            "id": "teacher-21",
+            "category": "assistant_teacher",
+            "categoryName": "সহকারী শিক্ষক",
+            "name": "Md. Monsur Ali",
+            "nameEn": "Md. Monsur Ali",
+            "designation": "Assistant Teacher",
+            "designationEn": "Assistant Teacher",
+            "imageUrl": "https://pub-cbb58afd409249cea8fad5b066187d44.r2.dev/teachers/md-monsur-ali.jpg"
+      },
+      {
+            "id": "teacher-22",
+            "category": "assistant_teacher",
+            "categoryName": "সহকারী শিক্ষক",
+            "name": "Most. Taslima Begum",
+            "nameEn": "Most. Taslima Begum",
+            "designation": "Assistant Teacher",
+            "designationEn": "Assistant Teacher",
+            "imageUrl": "https://pub-cbb58afd409249cea8fad5b066187d44.r2.dev/teachers/most-taslima-begum.jpg"
+      },
+      {
+            "id": "teacher-23",
+            "category": "assistant_teacher",
+            "categoryName": "সহকারী শিক্ষক",
+            "name": "Mustafizur Rahman",
+            "nameEn": "Mustafizur Rahman",
+            "designation": "Assistant Teacher",
+            "designationEn": "Assistant Teacher",
+            "imageUrl": "https://pub-cbb58afd409249cea8fad5b066187d44.r2.dev/teachers/mustafizur-rahman.jpg"
+      },
+      {
+            "id": "teacher-24",
+            "category": "assistant_teacher",
+            "categoryName": "সহকারী শিক্ষক",
+            "name": "Nuree Tabassum Shifa",
+            "nameEn": "Nuree Tabassum Shifa",
+            "designation": "Assistant Teacher",
+            "designationEn": "Assistant Teacher",
+            "imageUrl": "https://pub-cbb58afd409249cea8fad5b066187d44.r2.dev/teachers/nuree-tabassum-shifa.jpg"
+      },
+      {
+            "id": "teacher-25",
+            "category": "pre_primary",
+            "categoryName": "প্রাক-প্রাথমিক শিক্ষক",
+            "name": "Nilufa Hossain (Munni)",
+            "nameEn": "Nilufa Hossain (Munni)",
+            "designation": "Pre-primary Teacher",
+            "designationEn": "Pre-primary Teacher",
+            "imageUrl": "https://pub-cbb58afd409249cea8fad5b066187d44.r2.dev/teachers/nilufa-hossain-munni.jpg"
+      },
+      {
+            "id": "teacher-26",
+            "category": "assistant_teacher",
+            "categoryName": "সহকারী শিক্ষক",
+            "name": "Nourin Islam (Nila)",
+            "nameEn": "Nourin Islam (Nila)",
+            "designation": "Assistant Teacher",
+            "designationEn": "Assistant Teacher",
+            "imageUrl": "https://pub-cbb58afd409249cea8fad5b066187d44.r2.dev/teachers/nourin-islam-nila.jpg"
+      },
+      {
+            "id": "teacher-27",
+            "category": "assistant_teacher",
+            "categoryName": "সহকারী শিক্ষক",
+            "name": "Tamim Mohammad Papon",
+            "nameEn": "Tamim Mohammad Papon",
+            "designation": "Assistant Teacher",
+            "designationEn": "Assistant Teacher",
+            "imageUrl": "https://pub-cbb58afd409249cea8fad5b066187d44.r2.dev/teachers/tamim-mohammad-papon.jpg"
+      },
+      {
+            "id": "teacher-28",
+            "category": "pre_primary",
+            "categoryName": "প্রাক-প্রাথমিক শিক্ষক",
+            "name": "Rabeya Akter",
+            "nameEn": "Rabeya Akter",
+            "designation": "Pre-primary Teacher",
+            "designationEn": "Pre-primary Teacher",
+            "imageUrl": "https://pub-cbb58afd409249cea8fad5b066187d44.r2.dev/teachers/rabeya-akter.jpg"
+      },
+      {
+            "id": "teacher-29",
+            "category": "assistant_teacher",
+            "categoryName": "সহকারী শিক্ষক",
+            "name": "Sabiha Jahan",
+            "nameEn": "Sabiha Jahan",
+            "designation": "Assistant Teacher",
+            "designationEn": "Assistant Teacher",
+            "imageUrl": "https://pub-cbb58afd409249cea8fad5b066187d44.r2.dev/teachers/sabiha-jahan.jpg"
+      },
+      {
+            "id": "teacher-30",
+            "category": "pre_primary",
+            "categoryName": "প্রাক-প্রাথমিক শিক্ষক",
+            "name": "Mst. Shajida Akter",
+            "nameEn": "Mst. Shajida Akter",
+            "designation": "Pre-primary Teacher",
+            "designationEn": "Pre-primary Teacher",
+            "imageUrl": "https://pub-cbb58afd409249cea8fad5b066187d44.r2.dev/teachers/mst-shajida-akter.jpg"
+      },
+      {
+            "id": "teacher-31",
+            "category": "assistant_teacher",
+            "categoryName": "সহকারী শিক্ষক",
+            "name": "Salma Sultana Hasi",
+            "nameEn": "Salma Sultana Hasi",
+            "designation": "Assistant Teacher",
+            "designationEn": "Assistant Teacher",
+            "imageUrl": "https://pub-cbb58afd409249cea8fad5b066187d44.r2.dev/teachers/salma-sultana-hasi.jpg"
+      },
+      {
+            "id": "teacher-32",
+            "category": "pre_primary",
+            "categoryName": "প্রাক-প্রাথমিক শিক্ষক",
+            "name": "Salma Akter Shantona",
+            "nameEn": "Salma Akter Shantona",
+            "designation": "Pre-primary Teacher",
+            "designationEn": "Pre-primary Teacher",
+            "imageUrl": "https://pub-cbb58afd409249cea8fad5b066187d44.r2.dev/teachers/salma-akter-shantona.jpg"
+      },
+      {
+            "id": "teacher-33",
+            "category": "pre_primary_guide",
+            "categoryName": "প্রাক-প্রাথমিক শিক্ষার্থী গাইড",
+            "name": "Salma Begum",
+            "nameEn": "Salma Begum",
+            "designation": "Pre-primary Student Guide",
+            "designationEn": "Pre-primary Student Guide",
+            "imageUrl": "https://pub-cbb58afd409249cea8fad5b066187d44.r2.dev/teachers/salma-begum.jpg"
+      },
+      {
+            "id": "teacher-34",
+            "category": "pre_primary",
+            "categoryName": "প্রাক-প্রাথমিক শিক্ষক",
+            "name": "Samia Islam",
+            "nameEn": "Samia Islam",
+            "designation": "Pre-primary Teacher",
+            "designationEn": "Pre-primary Teacher",
+            "imageUrl": "https://pub-cbb58afd409249cea8fad5b066187d44.r2.dev/teachers/samia-islam.jpg"
+      },
+      {
+            "id": "teacher-35",
+            "category": "pre_primary",
+            "categoryName": "প্রাক-প্রাথমিক শিক্ষক",
+            "name": "Sanjana Sultana Torongo",
+            "nameEn": "Sanjana Sultana Torongo",
+            "designation": "Pre-primary Teacher",
+            "designationEn": "Pre-primary Teacher",
+            "imageUrl": "https://pub-cbb58afd409249cea8fad5b066187d44.r2.dev/teachers/sanjana-sultana-torongo.jpg"
+      },
+      {
+            "id": "teacher-36",
+            "category": "assistant_teacher",
+            "categoryName": "সহকারী শিক্ষক",
+            "name": "Sanjeda Ahsan Sara",
+            "nameEn": "Sanjeda Ahsan Sara",
+            "designation": "Assistant Teacher",
+            "designationEn": "Assistant Teacher",
+            "imageUrl": "https://pub-cbb58afd409249cea8fad5b066187d44.r2.dev/teachers/sanjeda-ahsan-sara.jpg"
+      },
+      {
+            "id": "teacher-37",
+            "category": "assistant_teacher",
+            "categoryName": "সহকারী শিক্ষক",
+            "name": "Sayeda Muhsina Tamanna",
+            "nameEn": "Sayeda Muhsina Tamanna",
+            "designation": "Assistant Teacher",
+            "designationEn": "Assistant Teacher",
+            "imageUrl": "https://pub-cbb58afd409249cea8fad5b066187d44.r2.dev/teachers/sayeda-muhsina-tamanna.jpg"
+      },
+      {
+            "id": "teacher-38",
+            "category": "assistant_teacher",
+            "categoryName": "সহকারী শিক্ষক",
+            "name": "Salim Shaikh",
+            "nameEn": "Salim Shaikh",
+            "designation": "Assistant Teacher",
+            "designationEn": "Assistant Teacher",
+            "imageUrl": "https://pub-cbb58afd409249cea8fad5b066187d44.r2.dev/teachers/salim-shaikh.jpg"
+      },
+      {
+            "id": "teacher-39",
+            "category": "pre_primary",
+            "categoryName": "প্রাক-প্রাথমিক শিক্ষক",
+            "name": "Mst. Shaba Khatun",
+            "nameEn": "Mst. Shaba Khatun",
+            "designation": "Pre-primary Teacher",
+            "designationEn": "Pre-primary Teacher",
+            "imageUrl": "https://pub-cbb58afd409249cea8fad5b066187d44.r2.dev/teachers/mst-shaba-khatun.jpg"
+      },
+      {
+            "id": "teacher-40",
+            "category": "assistant_teacher",
+            "categoryName": "সহকারী শিক্ষক",
+            "name": "Shafayet Ullah",
+            "nameEn": "Shafayet Ullah",
+            "designation": "Assistant Teacher",
+            "designationEn": "Assistant Teacher",
+            "imageUrl": "https://pub-cbb58afd409249cea8fad5b066187d44.r2.dev/teachers/shafayet-ullah.jpg"
+      },
+      {
+            "id": "teacher-41",
+            "category": "assistant_teacher",
+            "categoryName": "সহকারী শিক্ষক",
+            "name": "Toukir Ahmmed",
+            "nameEn": "Toukir Ahmmed",
+            "designation": "Assistant Teacher",
+            "designationEn": "Assistant Teacher",
+            "imageUrl": "https://pub-cbb58afd409249cea8fad5b066187d44.r2.dev/teachers/toukir-ahmmed.jpg"
+      },
+      {
+            "id": "teacher-42",
+            "category": "assistant_teacher",
+            "categoryName": "সহকারী শিক্ষক",
+            "name": "Abu Abdullah Jahangir",
+            "nameEn": "Abu Abdullah Jahangir",
+            "designation": "Assistant Teacher",
+            "designationEn": "Assistant Teacher",
+            "imageUrl": "https://pub-cbb58afd409249cea8fad5b066187d44.r2.dev/teachers/abu-abdullah-jahangir.jpg"
+      },
+      {
+            "id": "teacher-43",
+            "category": "assistant_teacher",
+            "categoryName": "সহকারী শিক্ষক",
+            "name": "Abdul Mannan",
+            "nameEn": "Abdul Mannan",
+            "designation": "Assistant Teacher",
+            "designationEn": "Assistant Teacher",
+            "imageUrl": "https://pub-cbb58afd409249cea8fad5b066187d44.r2.dev/teachers/abdul-mannan.jpg"
+      },
+      {
+            "id": "teacher-44",
+            "category": "assistant_teacher",
+            "categoryName": "সহকারী শিক্ষক",
+            "name": "Moin Uddin Borhan",
+            "nameEn": "Moin Uddin Borhan",
+            "designation": "Assistant Teacher",
+            "designationEn": "Assistant Teacher",
+            "imageUrl": "https://pub-cbb58afd409249cea8fad5b066187d44.r2.dev/teachers/moin-uddin-borhan.jpg"
+      },
+      {
+            "id": "teacher-45",
+            "category": "assistant_teacher",
+            "categoryName": "সহকারী শিক্ষক",
+            "name": "Reba Akter (Mumu)",
+            "nameEn": "Reba Akter (Mumu)",
+            "designation": "Assistant Teacher",
+            "designationEn": "Assistant Teacher",
+            "imageUrl": "https://pub-cbb58afd409249cea8fad5b066187d44.r2.dev/teachers/reba-akter-mumu.jpg"
       }
-    ],
+],
     leadership: {
       chairman: {
         name: 'প্রফেসর ডা. মো. মতিয়ার রহমান',

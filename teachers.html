@@ -150,17 +150,14 @@
           <button type="button" class="faculty-filter-btn active px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all bg-white text-cyan-900 shadow-xs border border-slate-200/60" data-filter="all">
             সকল শিক্ষক ও পরিষদ
           </button>
-          <button type="button" class="faculty-filter-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all text-slate-600 hover:text-slate-900 hover:bg-white/60" data-filter="principal">
-            ১. সম্মানিত অধ্যক্ষ
+          <button type="button" class="faculty-filter-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all text-slate-600 hover:text-slate-900 hover:bg-white/60" data-filter="leadership">
+            ১. সভাপতি, অধ্যক্ষ ও উপদেষ্টা
           </button>
-          <button type="button" class="faculty-filter-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all text-slate-600 hover:text-slate-900 hover:bg-white/60" data-filter="advisor">
-            ২. অ্যাকাডেমিক উপদেষ্টা
+          <button type="button" class="faculty-filter-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all text-slate-600 hover:text-slate-900 hover:bg-white/60" data-filter="assistant_teacher">
+            ২. সহকারী শিক্ষকবৃন্দ
           </button>
-          <button type="button" class="faculty-filter-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all text-slate-600 hover:text-slate-900 hover:bg-white/60" data-filter="coordinator">
-            ৩. অ্যাকাডেমিক কো-অর্ডিনেটর
-          </button>
-          <button type="button" class="faculty-filter-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all text-slate-600 hover:text-slate-900 hover:bg-white/60" data-filter="form_teacher">
-            ৪. ফর্ম টিচার ও বিষয় শিক্ষক
+          <button type="button" class="faculty-filter-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all text-slate-600 hover:text-slate-900 hover:bg-white/60" data-filter="pre_primary">
+            ৩. প্রাক-প্রাথমিক শিক্ষক ও গাইড
           </button>
         </div>
       </div>
@@ -342,7 +339,7 @@
 
   <!-- Smooth Inertia Scrolling & Global Component Loader -->
   <script src="js/lenis.min.js"></script>
-  <script src="js/site-data.js?v=2028s40"></script>
+  <script src="js/site-data.js?v=2028s48"></script>
   <script src="js/translations_dict.js?v=2028z4"></script>
   <script src="js/i18n.js?v=2028z4"></script>
   <script src="js/components.js?v=2028z4"></script>
@@ -364,12 +361,13 @@
       const chairmen = list.filter(m => m.category === 'chairman');
       const principals = list.filter(m => m.category === 'principal');
       const advisors = list.filter(m => m.category === 'advisor');
+      const assistantTeachers = list.filter(m => m.category === 'assistant_teacher');
+      const prePrimaryTeachers = list.filter(m => m.category === 'pre_primary' || m.category === 'pre_primary_guide');
       const coordinators = list.filter(m => m.category === 'coordinator');
       const formTeachers = list.filter(m => m.category === 'form_teacher');
 
       const isEn = (document.documentElement.lang === 'en' || (window.UKALanguageEngine && window.UKALanguageEngine.getLanguage() === 'en'));
 
-      
       function renderChairmanCard(m, idx) {
         const name = (isEn && m.nameEn) ? m.nameEn : (m.name || '');
         const designation = (isEn && m.designationEn) ? m.designationEn : (m.designation || '');
@@ -382,11 +380,9 @@
           : (m.imageUrl || (data.pageImages && data.pageImages['index.html'] && data.pageImages['index.html']['https://pub-cbb58afd409249cea8fad5b066187d44.r2.dev/leadership/UKA_Chairman_Professor_Dr_Md_Matiar_Rahman.jpg']?.src) || 'https://pub-cbb58afd409249cea8fad5b066187d44.r2.dev/Chairman%20sir.jpg');
         return `
           <div class="relative flex flex-col lg:flex-row items-center lg:items-start gap-7 p-7 sm:p-9 rounded-[36px] bg-gradient-to-br from-white via-cyan-50/40 to-sky-50/30 border-2 border-cyan-300 shadow-xl hover:shadow-2xl hover:border-cyan-500 transition-all duration-500 group overflow-hidden reveal-scale delay-100">
-            <!-- Ambient Cyan Glow -->
             <div class="absolute -top-12 -right-12 w-48 h-48 bg-cyan-400/20 rounded-full blur-3xl pointer-events-none moving-object-1"></div>
             <div class="absolute -bottom-12 -left-12 w-48 h-48 bg-sky-400/15 rounded-full blur-3xl pointer-events-none moving-object-2"></div>
             
-            <!-- Circular Avatar with Cyan & Gold Royal Ring -->
             <div class="relative shrink-0 flex flex-col items-center">
               <div class="p-1.5 rounded-full bg-gradient-to-tr from-cyan-600 via-sky-400 to-amber-400 shadow-2xl ring-4 ring-cyan-100 group-hover:ring-cyan-300 transition-all duration-500">
                 <div class="w-32 h-32 sm:w-36 sm:h-36 rounded-full overflow-hidden bg-slate-100 flex items-center justify-center">
@@ -399,7 +395,6 @@
               </div>
             </div>
 
-            <!-- Profile Info & Speech -->
             <div class="space-y-3.5 text-center lg:text-left flex-1 relative z-10 pt-1 lg:pt-0">
               <div class="flex flex-wrap items-center justify-center lg:justify-start gap-2">
                 <span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-cyan-100/90 text-cyan-950 text-xs font-black border border-cyan-300/80 shadow-2xs">
@@ -453,11 +448,9 @@
           : (m.imageUrl || (data.pageImages && data.pageImages['index.html'] && data.pageImages['index.html']['https://pub-cbb58afd409249cea8fad5b066187d44.r2.dev/leadership/UKA_Principal_Assistant_Professor_Md_Mohsin.jpg']?.src) || 'https://pub-cbb58afd409249cea8fad5b066187d44.r2.dev/school%20picture/Principal%20page/principal%20sir%20picture.png');
         return `
           <div class="relative flex flex-col lg:flex-row items-center lg:items-start gap-7 p-7 sm:p-9 rounded-[36px] bg-gradient-to-br from-white via-emerald-50/40 to-teal-50/30 border-2 border-emerald-300 shadow-xl hover:shadow-2xl hover:border-emerald-500 transition-all duration-500 group overflow-hidden reveal-scale delay-100">
-            <!-- Ambient Emerald Glow -->
             <div class="absolute -top-12 -right-12 w-48 h-48 bg-emerald-400/20 rounded-full blur-3xl pointer-events-none moving-object-1"></div>
             <div class="absolute -bottom-12 -left-12 w-48 h-48 bg-teal-400/15 rounded-full blur-3xl pointer-events-none moving-object-2"></div>
             
-            <!-- Circular Avatar with Emerald & Gold Royal Ring -->
             <div class="relative shrink-0 flex flex-col items-center">
               <div class="p-1.5 rounded-full bg-gradient-to-tr from-emerald-600 via-teal-400 to-amber-400 shadow-2xl ring-4 ring-emerald-100 group-hover:ring-emerald-300 transition-all duration-500">
                 <div class="w-32 h-32 sm:w-36 sm:h-36 rounded-full overflow-hidden bg-slate-100 flex items-center justify-center">
@@ -470,7 +463,6 @@
               </div>
             </div>
 
-            <!-- Profile Info & Speech -->
             <div class="space-y-3.5 text-center lg:text-left flex-1 relative z-10 pt-1 lg:pt-0">
               <div class="flex flex-wrap items-center justify-center lg:justify-start gap-2">
                 <span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-emerald-100/90 text-emerald-950 text-xs font-black border border-emerald-300/80 shadow-2xs">
@@ -525,10 +517,8 @@
         const imgSrc = m.imageUrl || 'https://pub-cbb58afd409249cea8fad5b066187d44.r2.dev/leadership/UKA_Advisor_Brigadier_General_Mohammed_Zaber_Hossain.jpg';
         return `
           <div class="relative flex flex-col sm:flex-row items-center sm:items-start gap-6 p-6 sm:p-8 rounded-[32px] bg-gradient-to-br from-white via-amber-50/25 to-slate-50 border border-amber-200/90 shadow-md hover:shadow-2xl hover:border-amber-400 transition-all duration-500 hover:-translate-y-2 group overflow-hidden ${revealClass} ${delayClass}">
-            <!-- Ambient Corner Glow -->
             <div class="absolute -top-10 -right-10 w-40 h-40 bg-amber-400/15 rounded-full blur-2xl pointer-events-none moving-object-1"></div>
             
-            <!-- Circular Avatar with Golden Ring -->
             <div class="relative shrink-0 flex flex-col items-center">
               <div class="p-1.5 rounded-full bg-gradient-to-tr from-amber-500 via-amber-200 to-yellow-500 shadow-xl ring-4 ring-amber-100/90 group-hover:ring-amber-300 transition-all duration-500">
                 <div class="w-28 h-28 sm:w-32 sm:h-32 rounded-full overflow-hidden bg-slate-100 flex items-center justify-center">
@@ -541,7 +531,6 @@
               </div>
             </div>
 
-            <!-- Profile Info -->
             <div class="space-y-3 text-center sm:text-left flex-1 relative z-10 pt-1 sm:pt-0">
               <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-100/90 text-amber-950 text-xs font-bold border border-amber-200/70 shadow-2xs">
                 <span class="w-2 h-2 rounded-full bg-amber-600 animate-ping"></span>
@@ -571,6 +560,34 @@
         `;
       }
 
+      // Minimalist & Clean Teacher Card (Teacher Name : Designation ONLY as instructed)
+      function renderTeacherCard(m, idx) {
+        const delays = ['delay-100', 'delay-150', 'delay-200', 'delay-250'];
+        const delayClass = delays[idx % 4];
+        const name = (isEn && m.nameEn) ? m.nameEn : (m.name || '');
+        const designation = (isEn && m.designationEn) ? m.designationEn : (m.designation || '');
+        const imgSrc = m.imageUrl || 'assets/placeholder-teacher.jpg';
+        return `
+          <div class="relative p-5 sm:p-6 rounded-[26px] bg-white border border-slate-200/90 shadow-sm hover:shadow-xl hover:border-cyan-400 transition-all duration-300 hover:-translate-y-1.5 group flex flex-col items-center text-center overflow-hidden reveal-on-scroll ${delayClass}">
+            <div class="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-cyan-500 via-teal-400 to-sky-500"></div>
+            <!-- Photo -->
+            <div class="relative mb-3.5 mt-1">
+              <div class="p-1 rounded-full bg-gradient-to-tr from-cyan-500 via-teal-400 to-sky-500 shadow-md ring-4 ring-cyan-50 group-hover:ring-cyan-200 transition-all duration-500">
+                <div class="w-28 h-28 sm:w-32 sm:h-32 rounded-full overflow-hidden bg-slate-100 flex items-center justify-center">
+                  <img src="${imgSrc}" alt="${name}" class="w-full h-full object-cover rounded-full group-hover:scale-105 transition-transform duration-500" loading="lazy" onerror="this.onerror=null;this.src='assets/placeholder-teacher.jpg';">
+                </div>
+              </div>
+            </div>
+            <!-- Teacher Name -->
+            <h4 class="text-base sm:text-lg font-bold text-slate-900 group-hover:text-cyan-800 transition-colors mb-2 leading-snug line-clamp-2">${name}</h4>
+            <!-- Teacher Designation Only -->
+            <div class="mt-auto pt-1">
+              <span class="inline-block px-3 py-1 rounded-full bg-cyan-50 text-cyan-900 text-xs font-semibold border border-cyan-200/80 shadow-2xs">${designation}</span>
+            </div>
+          </div>
+        `;
+      }
+
       function renderCoordinatorCard(m, idx) {
         const delays = ['delay-100', 'delay-200', 'delay-300'];
         const delayClass = delays[idx % 3];
@@ -578,127 +595,39 @@
         const designation = (isEn && m.designationEn) ? m.designationEn : (m.designation || '');
         const degrees = (isEn && m.degreesEn) ? m.degreesEn : (m.degrees || '');
         const subject = (isEn && m.subjectEn) ? m.subjectEn : (m.subject || (isEn ? 'Department Head' : 'বিভাগীয় প্রধান'));
-        const specialty = (isEn && m.specialtyEn) ? m.specialtyEn : (m.specialty || '');
-        const tags = (isEn && m.tagsEn && m.tagsEn.length > 0) ? m.tagsEn : (m.tags || []);
         return `
           <div class="relative p-6 sm:p-7 rounded-[30px] bg-gradient-to-br from-white via-cyan-50/20 to-slate-50 border border-cyan-200/90 shadow-md hover:shadow-2xl hover:border-cyan-400 transition-all duration-500 hover:-translate-y-2 group flex flex-col justify-between overflow-hidden reveal-on-scroll ${delayClass}">
-            <!-- Top Gradient Accent Bar -->
             <div class="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-cyan-500 via-teal-500 to-cyan-600"></div>
-            <div class="absolute -top-10 -right-10 w-36 h-36 bg-cyan-400/15 rounded-full blur-2xl pointer-events-none moving-object-2"></div>
-
             <div class="flex flex-col items-center text-center space-y-3.5 relative z-10 pt-2">
-              <!-- Circular Avatar with Cyan/Teal Gradient Ring -->
               <div class="relative">
                 <div class="p-1.5 rounded-full bg-gradient-to-tr from-cyan-500 via-teal-300 to-cyan-600 shadow-xl ring-4 ring-cyan-50 group-hover:ring-cyan-200 transition-all duration-500">
                   <div class="w-28 h-28 sm:w-32 sm:h-32 rounded-full overflow-hidden bg-slate-100 flex items-center justify-center">
-                    ${m.imageUrl ? `
-                      <img src="${m.imageUrl}" alt="${name}" class="w-full h-full object-cover rounded-full group-hover:scale-110 transition-transform duration-700 ease-out" loading="lazy">
-                    ` : `
-                      <div class="w-full h-full flex flex-col items-center justify-center bg-gradient-to-br from-cyan-100 via-teal-100 to-cyan-200 text-cyan-900 select-none shadow-inner">
-                        <svg class="w-12 h-12 sm:w-14 sm:h-14 text-cyan-800/70" fill="currentColor" viewBox="0 0 24 24">
-                          <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/>
-                        </svg>
-                      </div>
-                    `}
+                    <img src="${m.imageUrl || 'assets/placeholder-teacher.jpg'}" alt="${name}" class="w-full h-full object-cover rounded-full group-hover:scale-110 transition-transform duration-700 ease-out" loading="lazy">
                   </div>
                 </div>
-                <div class="absolute -bottom-2 left-1/2 -translate-x-1/2 px-3.5 py-0.5 rounded-full bg-gradient-to-r from-cyan-700 to-teal-700 text-white text-[10px] font-black shadow-md border-2 border-white whitespace-nowrap moving-object-3">
+                <div class="absolute -bottom-2 left-1/2 -translate-x-1/2 px-3.5 py-0.5 rounded-full bg-gradient-to-r from-cyan-700 to-teal-700 text-white text-[10px] font-black shadow-md border-2 border-white whitespace-nowrap">
                   ${isEn ? 'Coordinator' : 'কো-অর্ডিনেটর'}
                 </div>
               </div>
-
-              <!-- Profile Details -->
               <div class="space-y-1.5 pt-1.5 w-full">
-                <span class="inline-block px-3 py-0.5 rounded-full bg-cyan-50 border border-cyan-200 text-[11px] font-extrabold text-cyan-800 shadow-2xs">
-                  ${subject}
-                </span>
+                <span class="inline-block px-3 py-0.5 rounded-full bg-cyan-50 border border-cyan-200 text-[11px] font-extrabold text-cyan-800 shadow-2xs">${subject}</span>
                 <h4 class="text-base sm:text-lg font-black text-slate-900 leading-snug group-hover:text-cyan-800 transition-colors">${name}</h4>
                 <p class="text-xs font-bold text-teal-800">${designation}</p>
-                <p class="text-[11px] text-slate-500 font-semibold flex items-center justify-center gap-1">
-                  <span>🎓</span> ${degrees}
-                </p>
+                ${degrees ? `<p class="text-[11px] text-slate-500 font-semibold flex items-center justify-center gap-1"><span>🎓</span> ${degrees}</p>` : ''}
               </div>
-
-              ${specialty ? `
-                <div class="p-3.5 rounded-2xl bg-cyan-50/70 border border-cyan-100 text-xs text-slate-700 leading-relaxed text-justify shadow-2xs w-full mt-1" style="text-align: justify; text-justify: inter-word;">
-                  ${specialty}
-                </div>
-              ` : ''}
-            </div>
-
-            <!-- Bottom Tags -->
-            <div class="relative z-10 pt-4 mt-3 border-t border-slate-100 flex flex-wrap justify-center gap-1.5">
-              ${(tags && tags.length > 0) ? tags.map(t => `<span class="px-2.5 py-0.5 rounded-full bg-white border border-cyan-200 text-[10px] font-bold text-cyan-800 shadow-2xs">${t}</span>`).join('') : ''}
             </div>
           </div>
         `;
       }
 
       function renderFormTeacherCard(m, idx) {
-        const delays = ['delay-100', 'delay-150', 'delay-200', 'delay-250'];
-        const delayClass = delays[idx % 4];
-        const name = (isEn && m.nameEn) ? m.nameEn : (m.name || '');
-        const designation = (isEn && m.designationEn) ? m.designationEn : (m.designation || '');
-        const degrees = (isEn && m.degreesEn) ? m.degreesEn : (m.degrees || '');
-        const subject = (isEn && m.subjectEn) ? m.subjectEn : (m.subject || (isEn ? 'Form Guidance' : 'শ্রেণি তত্ত্বাবধান'));
-        const specialty = (isEn && m.specialtyEn) ? m.specialtyEn : (m.specialty || '');
-        const tags = (isEn && m.tagsEn && m.tagsEn.length > 0) ? m.tagsEn : (m.tags || []);
-        return `
-          <div class="relative p-5 sm:p-6 rounded-[28px] bg-white border border-slate-200 shadow-sm hover:shadow-2xl hover:border-teal-400 transition-all duration-500 hover:-translate-y-2 group flex flex-col justify-between overflow-hidden reveal-on-scroll ${delayClass}">
-            <!-- Top Gradient Accent Bar -->
-            <div class="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-teal-400 via-emerald-400 to-teal-600"></div>
-            <div class="absolute -top-8 -right-8 w-28 h-28 bg-teal-400/10 rounded-full blur-2xl pointer-events-none moving-object-1"></div>
-
-            <div class="flex flex-col items-center text-center space-y-3 relative z-10 pt-1">
-              <!-- Circular Avatar with Emerald/Teal Gradient Ring -->
-              <div class="relative">
-                <div class="p-1 rounded-full bg-gradient-to-tr from-teal-400 via-emerald-300 to-teal-500 shadow-lg ring-3 ring-teal-50 group-hover:ring-teal-200 transition-all duration-500">
-                  <div class="w-24 h-24 sm:w-26 sm:h-26 rounded-full overflow-hidden bg-slate-100 flex items-center justify-center">
-                    ${m.imageUrl ? `
-                      <img src="${m.imageUrl}" alt="${name}" class="w-full h-full object-cover rounded-full group-hover:scale-110 transition-transform duration-700 ease-out" loading="lazy">
-                    ` : `
-                      <div class="w-full h-full flex flex-col items-center justify-center bg-gradient-to-br from-teal-50 via-emerald-100 to-teal-100 text-teal-900 select-none shadow-inner">
-                        <svg class="w-10 h-10 sm:w-12 sm:h-12 text-teal-800/70" fill="currentColor" viewBox="0 0 24 24">
-                          <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/>
-                        </svg>
-                      </div>
-                    `}
-                  </div>
-                </div>
-                <div class="absolute -bottom-1.5 left-1/2 -translate-x-1/2 px-3 py-0.5 rounded-full bg-gradient-to-r from-teal-700 to-emerald-700 text-white text-[9px] font-black shadow-md border border-white whitespace-nowrap moving-object-3">
-                  ${isEn ? 'Form Teacher' : 'ফর্ম টিচার'}
-                </div>
-              </div>
-
-              <!-- Profile Details -->
-              <div class="space-y-1 pt-1 w-full">
-                <span class="inline-block px-2.5 py-0.5 rounded-full bg-teal-50 border border-teal-200/80 text-[10px] font-bold text-teal-800 shadow-2xs">
-                  ${subject}
-                </span>
-                <h4 class="text-sm sm:text-base font-black text-slate-900 leading-snug group-hover:text-teal-800 transition-colors">${name}</h4>
-                <p class="text-xs font-bold text-slate-700">${designation}</p>
-                <p class="text-[11px] text-slate-500 font-semibold flex items-center justify-center gap-1">
-                  <span>🎓</span> ${degrees}
-                </p>
-              </div>
-
-              ${specialty ? `
-                <p class="text-xs text-slate-600 leading-relaxed text-justify line-clamp-3 pt-2.5 border-t border-slate-100 w-full" style="text-align: justify; text-justify: inter-word;">
-                  ${specialty}
-                </p>
-              ` : ''}
-            </div>
-
-            <!-- Bottom Tags -->
-            <div class="relative z-10 pt-3.5 mt-3 border-t border-slate-100 flex flex-wrap justify-center gap-1">
-              ${(tags && tags.length > 0) ? tags.map(t => `<span class="px-2.5 py-0.5 rounded-full bg-slate-50 border border-slate-200 text-[10px] font-medium text-slate-600 shadow-2xs">${t}</span>`).join('') : ''}
-            </div>
-          </div>
-        `;
+        return renderTeacherCard(m, idx);
       }
 
       let html = '';
-      if (currentFacultyFilter === 'all' || currentFacultyFilter === 'chairman') {
+
+      // Section 1: Chairman
+      if (currentFacultyFilter === 'all' || currentFacultyFilter === 'leadership' || currentFacultyFilter === 'chairman') {
         if (chairmen.length > 0) {
           html += `
             <div class="space-y-6">
@@ -719,8 +648,8 @@
         }
       }
 
-
-      if (currentFacultyFilter === 'all' || currentFacultyFilter === 'principal') {
+      // Section 2: Principal
+      if (currentFacultyFilter === 'all' || currentFacultyFilter === 'leadership' || currentFacultyFilter === 'principal') {
         if (principals.length > 0) {
           html += `
             <div class="space-y-6">
@@ -738,17 +667,11 @@
               </div>
             </div>
           `;
-        } else if (currentFacultyFilter === 'principal') {
-          html += `
-            <div class="text-center py-16 px-4 rounded-3xl bg-slate-50 border border-slate-200/80">
-              <div class="w-16 h-16 rounded-2xl bg-emerald-100 text-emerald-700 text-2xl flex items-center justify-center mx-auto mb-3 shadow-xs">🎖️</div>
-              <h4 class="text-base font-bold text-slate-800">${isEn ? 'Principal Profile Updating' : 'অধ্যক্ষ প্রোফাইল আপডেট হচ্ছে'}</h4>
-            </div>
-          `;
         }
       }
 
-      if (currentFacultyFilter === 'all' || currentFacultyFilter === 'advisor') {
+      // Section 3: Advisor
+      if (currentFacultyFilter === 'all' || currentFacultyFilter === 'leadership' || currentFacultyFilter === 'advisor') {
         if (advisors.length > 0) {
           html += `
             <div class="space-y-6">
@@ -770,76 +693,87 @@
         }
       }
 
-      if (currentFacultyFilter === 'all' || currentFacultyFilter === 'coordinator') {
-        if (coordinators.length > 0) {
+      // Section 4: Assistant Teachers (32 teachers)
+      if (currentFacultyFilter === 'all' || currentFacultyFilter === 'assistant_teacher') {
+        if (assistantTeachers.length > 0) {
           html += `
             <div class="space-y-6">
               <div class="flex items-center gap-3.5 border-b-2 border-cyan-200/80 pb-3.5 reveal-on-scroll">
                 <span class="w-8 h-8 rounded-xl bg-gradient-to-br from-cyan-600 to-teal-700 text-white font-black text-xs flex items-center justify-center shadow-sm">৪</span>
                 <div>
-                  <h3 class="text-xl sm:text-2xl font-black text-slate-900">${isEn ? 'Academic Coordinators & Department Heads' : 'অ্যাকাডেমিক কো-অর্ডিনেটর ও বিভাগীয় প্রধান'}</h3>
+                  <h3 class="text-xl sm:text-2xl font-black text-slate-900">${isEn ? 'Assistant Teachers' : 'সহকারী শিক্ষকবৃন্দ'}</h3>
                   <div class="text-xs text-cyan-800 font-bold">
-                    <span>${isEn ? 'Experienced Departmental In-Charges & Academic Supervisors' : 'অভিজ্ঞ বিভাগীয় ইনচার্জ ও একাডেমিক তত্ত্বাবধায়ক'}</span> 
-                    <span class="text-cyan-700/80 font-semibold">(${coordinators.length} ${isEn ? 'Members' : 'জন'})</span>
+                    <span>${isEn ? 'Dedicated and Qualified Assistant Teachers of UKA Collegiate School' : 'ইউকা কলেজিয়েট স্কুলের নিবেদিতপ্রাণ ও দক্ষ সহকারী শিক্ষকবৃন্দ'}</span> 
+                    <span class="text-cyan-700/80 font-semibold">(${assistantTeachers.length} ${isEn ? 'Teachers' : 'জন'})</span>
                   </div>
                 </div>
               </div>
-              <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                ${coordinators.map(renderCoordinatorCard).join('')}
+              <div class="grid grid-cols-2 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 sm:gap-6">
+                ${assistantTeachers.map(renderTeacherCard).join('')}
               </div>
             </div>
           `;
-        } else if (currentFacultyFilter === 'coordinator') {
+        } else if (currentFacultyFilter === 'assistant_teacher') {
           html += `
             <div class="text-center py-16 px-4 rounded-3xl bg-slate-50 border border-slate-200/80">
-              <div class="w-16 h-16 rounded-2xl bg-cyan-100 text-cyan-700 text-2xl flex items-center justify-center mx-auto mb-3 shadow-xs">📋</div>
-              <h4 class="text-base font-bold text-slate-800">${isEn ? 'Academic Coordinators Updating' : 'অ্যাকাডেমিক কো-অর্ডিনেটর তালিকা আপডেট হচ্ছে'}</h4>
-              <p class="text-xs text-slate-500 mt-1">${isEn ? 'Departmental head profiles will be published soon.' : 'খুব শীঘ্রই সম্মানিত বিভাগীয় কো-অর্ডিনেটরগণের প্রোফাইল এখানে প্রকাশিত হবে।'}</p>
+              <div class="w-16 h-16 rounded-2xl bg-cyan-100 text-cyan-700 text-2xl flex items-center justify-center mx-auto mb-3 shadow-xs">👨‍🏫</div>
+              <h4 class="text-base font-bold text-slate-800">${isEn ? 'Assistant Teachers List Updating' : 'সহকারী শিক্ষক তালিকা আপডেট হচ্ছে'}</h4>
             </div>
           `;
         }
       }
 
-      if (currentFacultyFilter === 'all' || currentFacultyFilter === 'form_teacher') {
-        if (formTeachers.length > 0) {
+      // Section 5: Pre-primary Teachers & Guides (13 teachers)
+      if (currentFacultyFilter === 'all' || currentFacultyFilter === 'pre_primary') {
+        if (prePrimaryTeachers.length > 0) {
           html += `
             <div class="space-y-6">
               <div class="flex items-center gap-3.5 border-b-2 border-teal-200/80 pb-3.5 reveal-on-scroll">
                 <span class="w-8 h-8 rounded-xl bg-gradient-to-br from-teal-600 to-emerald-700 text-white font-black text-xs flex items-center justify-center shadow-sm">৫</span>
                 <div>
-                  <h3 class="text-xl sm:text-2xl font-black text-slate-900">${isEn ? 'Class Form Teachers & Subject Specialists' : 'ক্লাস ফর্ম টিচার ও বিষয়ভিত্তিক বিশেষজ্ঞ'}</h3>
+                  <h3 class="text-xl sm:text-2xl font-black text-slate-900">${isEn ? 'Pre-Primary Teachers & Guides' : 'প্রাক-প্রাথমিক শিক্ষকবৃন্দ ও গাইড'}</h3>
                   <div class="text-xs text-teal-800 font-bold">
-                    <span>${isEn ? 'Dedicated Teachers for In-Depth Class Care & Supervision' : 'শ্রেণিকক্ষে নিবিড় পরিচর্যা ও সার্বক্ষণিক তত্ত্বাবধানে নিয়োজিত শিক্ষকবৃন্দ'}</span> 
-                    <span class="text-teal-700/80 font-semibold">(${formTeachers.length} ${isEn ? 'Members' : 'জন'})</span>
+                    <span>${isEn ? 'Nurturing early childhood education with care, compassion and joy' : 'স্নেহময় ও আনন্দঘন পরিবেশে প্রাক-প্রাথমিক পাঠদানে নিয়োজিত শিক্ষক ও গাইড'}</span> 
+                    <span class="text-teal-700/80 font-semibold">(${prePrimaryTeachers.length} ${isEn ? 'Teachers' : 'জন'})</span>
                   </div>
                 </div>
               </div>
-              <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-                ${formTeachers.map(renderFormTeacherCard).join('')}
+              <div class="grid grid-cols-2 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 sm:gap-6">
+                ${prePrimaryTeachers.map(renderTeacherCard).join('')}
               </div>
             </div>
           `;
-        } else if (currentFacultyFilter === 'form_teacher') {
+        } else if (currentFacultyFilter === 'pre_primary') {
           html += `
             <div class="text-center py-16 px-4 rounded-3xl bg-slate-50 border border-slate-200/80">
-              <div class="w-16 h-16 rounded-2xl bg-teal-100 text-teal-700 text-2xl flex items-center justify-center mx-auto mb-3 shadow-xs">👨‍🏫</div>
-              <h4 class="text-base font-bold text-slate-800">${isEn ? 'Form Teachers List Updating' : 'শ্রেণি শিক্ষক ও বিষয় বিশেষজ্ঞদের তালিকা আপডেট হচ্ছে'}</h4>
-              <p class="text-xs text-slate-500 mt-1">${isEn ? 'New faculty profiles will be published soon.' : 'খুব শীঘ্রই নতুন সম্মানিত শিক্ষকদের প্রোফাইল এখানে প্রকাশিত হবে।'}</p>
+              <div class="w-16 h-16 rounded-2xl bg-teal-100 text-teal-700 text-2xl flex items-center justify-center mx-auto mb-3 shadow-xs">🌱</div>
+              <h4 class="text-base font-bold text-slate-800">${isEn ? 'Pre-Primary Faculty List Updating' : 'প্রাক-প্রাথমিক শিক্ষক তালিকা আপডেট হচ্ছে'}</h4>
             </div>
           `;
         }
       }
 
-      if (currentFacultyFilter === 'all' && coordinators.length === 0 && formTeachers.length === 0) {
+      // Optional Backwards Compatibility for Coordinators if any
+      if (coordinators.length > 0 && (currentFacultyFilter === 'all' || currentFacultyFilter === 'coordinator')) {
         html += `
-          <div class="p-8 rounded-3xl bg-gradient-to-br from-cyan-50/40 via-white to-teal-50/30 border border-dashed border-cyan-200 text-center space-y-2 mt-8">
-            <div class="w-12 h-12 rounded-full bg-cyan-100 text-cyan-700 flex items-center justify-center mx-auto text-xl">🎓</div>
-            <h4 class="text-sm font-bold text-slate-800">${isEn ? 'Departmental Faculty & Form Teachers Updating' : 'বিভাগীয় শিক্ষক ও ফর্ম টিচার তালিকা আপডেট চলছে'}</h4>
-            <p class="text-xs text-slate-500 max-w-md mx-auto">${isEn ? 'New faculty members and subject specialist profiles are being added.' : 'আমাদের সম্মানিত বিষয়ভিত্তিক শিক্ষক ও শ্রেণি তত্ত্বাবধায়কদের প্রোফাইল সংযোজন প্রক্রিয়া চলছে।'}</p>
+          <div class="space-y-6">
+            <div class="flex items-center gap-3.5 border-b-2 border-cyan-200/80 pb-3.5 reveal-on-scroll">
+              <span class="w-8 h-8 rounded-xl bg-gradient-to-br from-cyan-600 to-teal-700 text-white font-black text-xs flex items-center justify-center shadow-sm">৬</span>
+              <div>
+                <h3 class="text-xl sm:text-2xl font-black text-slate-900">${isEn ? 'Academic Coordinators' : 'অ্যাকাডেমিক কো-অর্ডিনেটর'}</h3>
+                <div class="text-xs text-cyan-800 font-bold">
+                  <span>${isEn ? 'Departmental Supervisors' : 'বিভাগীয় তত্ত্বাবধায়ক'}</span> 
+                  <span class="text-cyan-700/80 font-semibold">(${coordinators.length} ${isEn ? 'Members' : 'জন'})</span>
+                </div>
+              </div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+              ${coordinators.map(renderCoordinatorCard).join('')}
+            </div>
           </div>
         `;
       }
-
+      
       container.innerHTML = html;
 
       // Immediate Smooth Scroll Observation & Lenis Auto-Resize

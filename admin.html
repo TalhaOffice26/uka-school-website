@@ -1038,6 +1038,8 @@
             <button type="button" class="admin-faculty-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold text-slate-600 hover:text-slate-900 hover:bg-white" data-filter="advisor">উপদেষ্টা মণ্ডলী</button>
             <button type="button" class="admin-faculty-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold text-slate-600 hover:text-slate-900 hover:bg-white" data-filter="coordinator">কো-অর্ডিনেটর</button>
             <button type="button" class="admin-faculty-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold text-slate-600 hover:text-slate-900 hover:bg-white" data-filter="form_teacher">ফর্ম টিচার</button>
+            <button type="button" class="admin-faculty-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold text-slate-600 hover:text-slate-900 hover:bg-white" data-filter="assistant_teacher">সহকারী শিক্ষক</button>
+            <button type="button" class="admin-faculty-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-bold text-slate-600 hover:text-slate-900 hover:bg-white" data-filter="pre_primary">প্রাক-প্রাথমিক শিক্ষক ও গাইড</button>
           </div>
 
           <!-- Dynamic Faculty List Container -->
@@ -3331,7 +3333,7 @@
   </div>
 
   <!-- Global Component Loader & Scripts -->
-  <script src="js/site-data.js?v=2028s45"></script>
+  <script src="js/site-data.js?v=2028s48"></script>
   <script src="js/admin-page-images.js?v=2028s45"></script>
   <script>
     function setVal(id, val) {
@@ -3628,7 +3630,10 @@
             principal: '<span class="px-2 py-0.5 rounded-md bg-emerald-100 text-emerald-900 font-bold text-[10px]">অধ্যক্ষ</span>',
             advisor: '<span class="px-2 py-0.5 rounded-md bg-amber-100 text-amber-900 font-bold text-[10px]">উপদেষ্টা</span>',
             coordinator: '<span class="px-2 py-0.5 rounded-md bg-cyan-100 text-cyan-900 font-bold text-[10px]">কো-অর্ডিনেটর</span>',
-            form_teacher: '<span class="px-2 py-0.5 rounded-md bg-teal-100 text-teal-900 font-bold text-[10px]">ফর্ম টিচার</span>'
+            form_teacher: '<span class="px-2 py-0.5 rounded-md bg-teal-100 text-teal-900 font-bold text-[10px]">ফর্ম টিচার</span>',
+            assistant_teacher: '<span class="px-2 py-0.5 rounded-md bg-blue-100 text-blue-900 font-bold text-[10px]">সহকারী শিক্ষক</span>',
+            pre_primary: '<span class="px-2 py-0.5 rounded-md bg-purple-100 text-purple-900 font-bold text-[10px]">প্রাক-প্রাথমিক</span>',
+            pre_primary_guide: '<span class="px-2 py-0.5 rounded-md bg-pink-100 text-pink-900 font-bold text-[10px]">শিক্ষার্থী গাইড</span>'
           };
 
           return `
@@ -3665,6 +3670,9 @@
                     <select class="input-faculty-category w-full px-3 py-1.5 rounded-lg border border-slate-200 bg-white text-xs font-semibold text-slate-800 focus:outline-none focus:ring-1 focus:ring-emerald-500" data-idx="${realIdx}">
                       <option value="principal" ${item.category === 'principal' ? 'selected' : ''}>অধ্যক্ষ (Principal)</option>
                       <option value="advisor" ${item.category === 'advisor' ? 'selected' : ''}>উপদেষ্টা ও গাইডেন্স (Advisors)</option>
+                      <option value="assistant_teacher" ${item.category === 'assistant_teacher' ? 'selected' : ''}>সহকারী শিক্ষক (Assistant Teacher)</option>
+                      <option value="pre_primary" ${item.category === 'pre_primary' ? 'selected' : ''}>প্রাক-প্রাথমিক শিক্ষক (Pre-primary Teacher)</option>
+                      <option value="pre_primary_guide" ${item.category === 'pre_primary_guide' ? 'selected' : ''}>প্রাক-প্রাথমিক শিক্ষার্থী গাইড (Pre-primary Guide)</option>
                       <option value="coordinator" ${item.category === 'coordinator' ? 'selected' : ''}>অ্যাকাডেমিক কো-অর্ডিনেটর (Coordinators)</option>
                       <option value="form_teacher" ${item.category === 'form_teacher' ? 'selected' : ''}>শ্রেণি শিক্ষক / বিষয় শিক্ষক (Form Teachers)</option>
                     </select>
