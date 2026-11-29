@@ -11,7 +11,7 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://ukacollegiate.school/transport.html">
   <meta property="og:title" content="স্কুল পরিবহন ও ই-বাস সুবিধা | ইউকা কলেজিয়েট স্কুল">
-  <meta property="og:description" content="ইউকা কলেজিয়েট স্কুলের পরিবেশবান্ধব ই-বাস (E-Bus) ও প্রাতিষ্ঠানিক মাইক্রোবাস সার্ভিস। প্রসপেক্টাস অনুযায়ী স্বচ্ছ ভাড়া ও নিরাপদ যাতায়াত।">
+  <meta property="og:description" content="ইউকা কলেজিয়েট স্কুলের পরিবেশবান্ধব ই-বাস (E-Bus) ও প্রাতিষ্ঠানিক মাইক্রোবাস সার্ভিস। সুনির্দিষ্ট দূরত্বভিত্তিক স্বচ্ছ ভাড়া ও নিরাপদ যাতায়াত।">
   <meta property="og:image" content="https://images.unsplash.com/photo-1557223562-6c77ef16210f?auto=format&fit=crop&w=1200&q=80">
 
   <!-- Favicon -->
@@ -524,7 +524,7 @@
             পরিবহনের মাসিক ভাড়া ও ক্যালকুলেটর
           </h2>
           <p class="text-xs sm:text-sm text-slate-600 mt-2 max-w-2xl mx-auto leading-relaxed">
-            ইউকা কলেজিয়েট স্কুল প্রসপেক্টাসে উল্লেখিত সুনির্দিষ্ট দূরত্বভিত্তিক মাসিক ভাড়ার কাঠামো:
+            ইউকা কলেজিয়েট স্কুলের সুনির্দিষ্ট দূরত্বভিত্তিক মাসিক ভাড়ার কাঠামো:
           </p>
         </div>
 
@@ -981,7 +981,7 @@
         const km = parseInt(range.value, 10) || 1;
         kmDisplay.textContent = toBengaliNum(km) + ' কি.মি.';
 
-        // Formula from Prospectus Page 30: 1st km = 1500, every next km = 500
+        // Fare calculation formula: 1st km = 1500, every next km = 500
         const total = 1500 + Math.max(0, km - 1) * 500;
         const totalFormatted = total.toLocaleString('en-IN');
         fareResult.innerHTML = '৳ ' + toBengaliNum(totalFormatted) + ' <span class="text-xs font-bold text-slate-500">/মাস</span>';
