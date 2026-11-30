@@ -5,6 +5,10 @@
   RewriteEngine On
   RewriteBase /
 
+  # Redirect /index.html or /index to pure root domain /
+  RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s/+index(?:\.html)?[\s?] [NC]
+  RewriteRule ^ / [R=301,L]
+
   # Redirect trailing slash if not a real directory
   RewriteCond %{REQUEST_FILENAME} !-d
   RewriteCond %{REQUEST_URI} (.+)/$
@@ -16,6 +20,10 @@
   RewriteRule ^ - [L]
 
   # Rewrite clean URLs to .html (e.g., /admin -> /admin.html)
+  RewriteCond %{REQUEST_FILENAME}.html -f
+  RewriteRule ^(.*)$ $1.html [L,QSA]
+
+  # Also try document root if relative check doesn't catch
   RewriteCond %{REQUEST_DOCUMENT_ROOT}/$1.html -f
   RewriteRule ^(.*)$ $1.html [L,QSA]
 </IfModule>
