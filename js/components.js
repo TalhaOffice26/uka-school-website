@@ -794,7 +794,7 @@
   }
 
   document.addEventListener('DOMContentLoaded', async function () {
-    const version = 'v=2028z5';
+    const version = 'v=2028z99';
     await Promise.all([
       loadComponent('navbar-root', 'components/navbar.html?' + version, NAVBAR_TEMPLATE),
       loadComponent('footer-root', 'components/footer.html?' + version, FOOTER_TEMPLATE)

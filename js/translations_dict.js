@@ -2839,4 +2839,7 @@ window.UKA_TRANSLATIONS = {
   "আমি ইউকা কলেজিয়েট স্কুলের উত্তরোত্তর সাফল্য ও সমৃদ্ধি কামনা করছি। মহান আল্লাহ আমাদের সকল সৎ প্রচেষ্টা কবুল করুন।": "I pray for the continuous success and prosperity of UKA Collegiate School. May Almighty Allah graciously accept all our sincere endeavors.",
   "শিক্ষা উপদেষ্টা, কুরআন রিসার্চ ফাউন্ডেশন (QRF) ও ইউকা কলেজিয়েট স্কুল": "Academic Advisor, Quran Research Foundation (QRF) & UKA Collegiate School",
   "শিক্ষা উপদেষ্টার দিকনির্দেশনামূলক বাণী পড়ুন": "Read Academic Advisor's Message",
+  "শিক্ষা উপদেষ্টার পূর্ণাঙ্গ বাণী পড়ুন": "Read Academic Advisor's Full Message",
+  "শিক্ষা উপদেষ্টার সম্পূর্ণ লিখিত বাণী পড়ুন": "Read Academic Advisor's Full Written Message",
+  "শিক্ষা উপদেষ্টার দিকনির্দেশনামূলক বাণী পড়ুন": "Read Academic Advisor's Guidance Message",
 };
