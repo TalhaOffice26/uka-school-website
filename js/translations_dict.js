@@ -2905,4 +2905,5 @@ window.UKA_TRANSLATIONS = {
   "সচরাচর জিজ্ঞাসা (FAQ)": "Frequently Asked Questions (FAQ)",
   "আপডেটেড নলেজ একাডেমি (ইউকা) কলেজিয়েট স্কুল": "Updated Knowledge Academy (UKA) Collegiate School",
   "ব্রিগেডিয়ার জেনারেল (এলপিআর) ড. মোহাম্মদ জাবের হোসেন": "Brigadier General (LPR) Mohammad Jaber Hossain, PhD",
+  "ইউকা কলেজিয়েট স্কুল (UKA) — সেরা স্কুল ও হিফয, বনশ্রী": "UKA Collegiate School (UKA) — Best School & Hifz, Banasree",
 };
