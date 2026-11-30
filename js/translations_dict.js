@@ -2842,4 +2842,11 @@ window.UKA_TRANSLATIONS = {
   "শিক্ষা উপদেষ্টার পূর্ণাঙ্গ বাণী পড়ুন": "Read Academic Advisor's Full Message",
   "শিক্ষা উপদেষ্টার সম্পূর্ণ লিখিত বাণী পড়ুন": "Read Academic Advisor's Full Written Message",
   "শিক্ষা উপদেষ্টার দিকনির্দেশনামূলক বাণী পড়ুন": "Read Academic Advisor's Guidance Message",
+  "ব্রিগেডিয়ার জেনারেল (এলপিআর) মোহাম্মদ জাবের হোসেন, পিএইচডি": "Brigadier General (LPR) Mohammad Jaber Hossain, PhD",
+  "ব্রিগেডিয়ার জেনারেল (এলপিআর) মোহাম্মদ জাবের হোসেন, পিএইচডি, পোস্ট ডক্টরাল": "Brigadier General (LPR) Mohammad Jaber Hossain, PhD, Post-Doc",
+  "— ব্রিগেডিয়ার জেনারেল (এলপিআর) মোহাম্মদ জাবের হোসেন, পিএইচডি, পোস্ট ডক্টরাল": "— Brigadier General (LPR) Mohammad Jaber Hossain, PhD, Post-Doc",
+  "Post-Doc (Educational Leadership)": "Post-Doc (Educational Leadership)",
+  "বাংলাদেশ মিলিটারি একাডেমি ও বাংলাদেশ সেনাবাহিনীর গুরুত্বপূর্ণ পদে কর্মরত থাকার পাশাপাশি অধ্যক্ষ হিসেবে দেশের কয়েকটি অন্যতম শ্রেষ্ঠ বিদ্যাপীঠে দায়িত্ব পালন।": "In addition to serving in prestigious positions at the Bangladesh Military Academy and the Bangladesh Army, served as Principal in several of the nation's premier institutions.",
+  "শিক্ষা ব্যবস্থাপনা ও রূপান্তরমূলক নেতৃত্বের ওপর পিএইচডি এবং পোস্ট-ডক্টরাল গবেষণা। ২০২৬ সালে জাতীয় শিক্ষা সপ্তাহে জাতীয় পর্যায়ে শ্রেষ্ঠ কলেজ অধ্যক্ষ হিসেবে স্বীকৃতি লাভ।": "PhD and Post-Doctoral research in Educational Management & Transformational Leadership. Recognized as the Best College Principal at the national level in National Education Week 2026.",
+  "সেবামূলক ও রূপান্তরমূলক নেতৃত্বের সাথে ধর্মীয় ও নৈতিক মূল্যবোধের মেলবন্ধন": "Synthesis of servant and transformational leadership with religious and moral values.",
 };
