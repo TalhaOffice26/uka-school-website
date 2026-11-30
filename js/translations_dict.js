@@ -2850,4 +2850,8 @@ window.UKA_TRANSLATIONS = {
   "শিক্ষা ব্যবস্থাপনা ও রূপান্তরমূলক নেতৃত্বের ওপর পিএইচডি এবং পোস্ট-ডক্টরাল গবেষণা। ২০২৬ সালে জাতীয় শিক্ষা সপ্তাহে জাতীয় পর্যায়ে শ্রেষ্ঠ কলেজ অধ্যক্ষ হিসেবে স্বীকৃতি লাভ।": "PhD and Post-Doctoral research in Educational Management & Transformational Leadership. Recognized as the Best College Principal at the national level in National Education Week 2026.",
   "সেবামূলক ও রূপান্তরমূলক নেতৃত্বের সাথে ধর্মীয় ও নৈতিক মূল্যবোধের মেলবন্ধন": "Synthesis of servant and transformational leadership with religious and moral values.",
   "শিক্ষা উপদেষ্টার বাণী (মোহাম্মদ জাবের হোসেন)": "Academic Advisor's Message (Mohammad Jaber Hossain)",
+  "শিক্ষা উপদেষ্টার বাণী": "Academic Advisor's Message",
+  "উপদেষ্টার বাণী": "Advisor's Message",
+  "শিক্ষা উপদেষ্টার তথ্য ও বাণী": "Academic Advisor's Information & Message",
+  "শিক্ষা উপদেষ্টার বাণী | ইউকা কলেজিয়েট স্কুল বনশ্রী | Academic Advisor's Message": "Academic Advisor's Message | UKA Collegiate School Banasree",
 };
