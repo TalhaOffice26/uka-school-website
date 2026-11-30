@@ -521,7 +521,7 @@
         const subject = (isEn && m.subjectEn) ? m.subjectEn : (m.subject || (isEn ? 'National Curriculum & Education' : 'জাতীয় কারিকুলাম ও শিক্ষা'));
         const specialty = (isEn && m.specialtyEn) ? m.specialtyEn : (m.specialty || '');
         const tags = (isEn && m.tagsEn && m.tagsEn.length > 0) ? m.tagsEn : (m.tags || []);
-        const imgSrc = m.imageUrl || 'https://pub-cbb58afd409249cea8fad5b066187d44.r2.dev/leadership/UKA_Advisor_Brigadier_General_Mohammed_Zaber_Hossain.jpg';
+        const imgSrc = m.imageUrl || 'https://pub-cbb58afd409249cea8fad5b066187d44.r2.dev/Teacher%20apnnel/accademic%20advisor%20zaber%20sir.jpg';
         return `
           <div class="relative flex flex-col sm:flex-row items-center sm:items-start gap-6 p-6 sm:p-8 rounded-[32px] bg-gradient-to-br from-white via-amber-50/25 to-slate-50 border border-amber-200/90 shadow-md hover:shadow-2xl hover:border-amber-400 transition-all duration-500 hover:-translate-y-2 group overflow-hidden ${revealClass} ${delayClass}">
             <div class="absolute -top-10 -right-10 w-40 h-40 bg-amber-400/15 rounded-full blur-2xl pointer-events-none moving-object-1"></div>
@@ -562,6 +562,13 @@
                   ${tags.map(t => `<span class="px-3 py-0.5 rounded-full bg-white border border-amber-200/90 text-[11px] font-bold text-amber-900 shadow-2xs">${t}</span>`).join('')}
                 </div>
               ` : ''}
+
+              <div class="pt-2 flex justify-center sm:justify-start">
+                <a href="advisor-message" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-gradient-to-r from-amber-600 to-yellow-600 hover:from-amber-700 hover:to-yellow-700 text-white font-extrabold text-xs shadow-md transition-all hover:-translate-y-0.5">
+                  <span>${isEn ? "Read Academic Advisor's Message" : "শিক্ষা উপদেষ্টার দিকনির্দেশনামূলক বাণী পড়ুন"}</span>
+                  <span>↗</span>
+                </a>
+              </div>
             </div>
           </div>
         `;
