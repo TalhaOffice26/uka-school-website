@@ -59,6 +59,26 @@ const server = http.createServer((req, res) => {
 
   if (reqPath === '/' || reqPath === '') reqPath = '/index.html';
 
+  // Common URL aliases & singular/plural redirects
+  const URL_ALIASES = {
+    '/notices': '/notice',
+    '/notices/': '/notice',
+    '/teacher': '/teachers',
+    '/teacher/': '/teachers',
+    '/admissions': '/admission',
+    '/admissions/': '/admission',
+    '/publications': '/publication',
+    '/publications/': '/publication',
+    '/advisor': '/advisor-message',
+    '/advisor/': '/advisor-message'
+  };
+
+  if (URL_ALIASES[reqPath]) {
+    res.writeHead(301, { 'Location': URL_ALIASES[reqPath] });
+    res.end();
+    return;
+  }
+
   const filePath = path.join(__dirname, reqPath);
 
   // Security: prevent directory traversal
