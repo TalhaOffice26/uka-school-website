@@ -1200,6 +1200,44 @@
             <input type="text" id="inputAdvisorSubtitle" class="w-full px-4 py-3 rounded-2xl bg-slate-50 border border-slate-200 text-sm text-slate-800 focus:outline-none focus:border-indigo-600 focus:bg-white">
           </div>
 
+          <!-- 3 Highlights Points -->
+          <div class="p-4 sm:p-5 rounded-2xl bg-indigo-50/50 border border-indigo-200/80 space-y-4">
+            <div>
+              <h4 class="text-xs font-extrabold text-indigo-950">সংক্ষিপ্ত জীবনী ও বিশেষত্ব (উপদেষ্টা কার্ডের ৩টি পয়েন্ট)</h4>
+              <p class="text-[11px] text-slate-600 mt-0.5">advisor-message পেইজের বাম পাশের কার্ডে প্রদর্শিত ৩টি মূল পয়েন্ট</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-3 items-start">
+              <div class="md:col-span-1">
+                <label class="block text-[11px] font-bold text-slate-700 mb-1">পয়েন্ট ১ শিরোনাম</label>
+                <input type="text" id="inputAdvisorH1Label" class="w-full px-3 py-2.5 rounded-xl bg-white border border-slate-200 text-xs font-bold text-slate-800 focus:outline-none focus:border-indigo-600">
+              </div>
+              <div class="md:col-span-3">
+                <label class="block text-[11px] font-bold text-slate-700 mb-1">পয়েন্ট ১ বিবরণ</label>
+                <textarea id="inputAdvisorH1Text" rows="2" class="w-full px-3 py-2.5 rounded-xl bg-white border border-slate-200 text-xs text-slate-800 focus:outline-none focus:border-indigo-600"></textarea>
+              </div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-3 items-start">
+              <div class="md:col-span-1">
+                <label class="block text-[11px] font-bold text-slate-700 mb-1">পয়েন্ট ২ শিরোনাম</label>
+                <input type="text" id="inputAdvisorH2Label" class="w-full px-3 py-2.5 rounded-xl bg-white border border-slate-200 text-xs font-bold text-slate-800 focus:outline-none focus:border-indigo-600">
+              </div>
+              <div class="md:col-span-3">
+                <label class="block text-[11px] font-bold text-slate-700 mb-1">পয়েন্ট ২ বিবরণ</label>
+                <textarea id="inputAdvisorH2Text" rows="2" class="w-full px-3 py-2.5 rounded-xl bg-white border border-slate-200 text-xs text-slate-800 focus:outline-none focus:border-indigo-600"></textarea>
+              </div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-3 items-start">
+              <div class="md:col-span-1">
+                <label class="block text-[11px] font-bold text-slate-700 mb-1">পয়েন্ট ৩ শিরোনাম</label>
+                <input type="text" id="inputAdvisorH3Label" class="w-full px-3 py-2.5 rounded-xl bg-white border border-slate-200 text-xs font-bold text-slate-800 focus:outline-none focus:border-indigo-600">
+              </div>
+              <div class="md:col-span-3">
+                <label class="block text-[11px] font-bold text-slate-700 mb-1">পয়েন্ট ৩ বিবরণ</label>
+                <textarea id="inputAdvisorH3Text" rows="2" class="w-full px-3 py-2.5 rounded-xl bg-white border border-slate-200 text-xs text-slate-800 focus:outline-none focus:border-indigo-600"></textarea>
+              </div>
+            </div>
+          </div>
+
           <div>
             <label class="block text-xs font-bold text-slate-700 mb-1.5">সংক্ষিপ্ত উক্তি (কার্ডে প্রদর্শিত)</label>
             <textarea id="inputAdvisorQuote" rows="2" class="w-full px-4 py-3 rounded-2xl bg-slate-50 border border-slate-200 text-sm text-slate-800 focus:outline-none focus:border-indigo-600 focus:bg-white"></textarea>
@@ -3396,7 +3434,7 @@
   </div>
 
   <!-- Global Component Loader & Scripts -->
-  <script src="js/site-data.js?v=2028s50"></script>
+  <script src="js/site-data.js?v=2028s51"></script>
   <script src="js/admin-page-images.js?v=2028s45"></script>
   <script>
     function setVal(id, val) {
@@ -5749,6 +5787,15 @@
             if (inSub) inSub.value = a.bioSubtitle || defAdvisor.bioSubtitle || '';
             if (inQ) inQ.value = a.quote || defAdvisor.quote || '';
             if (inSp) inSp.value = a.speech || defAdvisor.speech || '';
+
+            const hList = (Array.isArray(a.highlights) && a.highlights.length >= 3) ? a.highlights : (defAdvisor.highlights || []);
+            for (let i = 0; i < 3; i++) {
+              const lEl = document.getElementById(`inputAdvisorH${i + 1}Label`);
+              const tEl = document.getElementById(`inputAdvisorH${i + 1}Text`);
+              const hItem = hList[i] || (defAdvisor.highlights && defAdvisor.highlights[i]) || {};
+              if (lEl) lEl.value = hItem.label || '';
+              if (tEl) tEl.value = hItem.text || '';
+            }
           }
         }
       }
@@ -6036,6 +6083,10 @@
         if (inAdvSub) data.leadership.advisor.bioSubtitle = inAdvSub.value.trim();
         if (inAdvQ) data.leadership.advisor.quote = inAdvQ.value.trim();
         if (inAdvSp) data.leadership.advisor.speech = inAdvSp.value.trim();
+        data.leadership.advisor.highlights = [1, 2, 3].map(idx => ({
+          label: (document.getElementById(`inputAdvisorH${idx}Label`)?.value || '').trim(),
+          text: (document.getElementById(`inputAdvisorH${idx}Text`)?.value || '').trim()
+        }));
 
         // Save Principal Video Data
         data.principalVideo = data.principalVideo || {};
