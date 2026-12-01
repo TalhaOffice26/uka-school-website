@@ -175,11 +175,11 @@
           <span class="flex-1">যোগাযোগ ও সোশ্যাল</span>
         </button>
 
-        <!-- 7. নেতৃত্ব ও বাণী (সভাপতি ও অধ্যক্ষ) -->
+        <!-- 7. নেতৃত্ব ও বাণী (সভাপতি, অধ্যক্ষ ও শিক্ষা উপদেষ্টা) -->
         <button type="button" class="sidebar-link w-full flex items-center gap-3 px-3.5 py-3 rounded-2xl text-slate-700 hover:bg-slate-100 transition-all text-left" data-target="tab-leadership">
           <svg class="w-4 h-4 text-amber-600 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/></svg>
           <span class="flex-1">নেতৃত্ব ও বাণী</span>
-          <span class="px-1.5 py-0.5 rounded text-[10px] bg-amber-100 text-amber-800 font-bold">সভাপতি ও অধ্যক্ষ</span>
+          <span class="px-1.5 py-0.5 rounded text-[10px] bg-amber-100 text-amber-800 font-bold">সভাপতি, অধ্যক্ষ ও উপদেষ্টা</span>
         </button>
 
         <!-- 8. সিস্টেম ব্যাকআপ ও রিসেট -->
@@ -1208,6 +1208,16 @@
           <div>
             <label class="block text-xs font-bold text-slate-700 mb-1.5">বিস্তারিত বাণী (Speech / Address)</label>
             <textarea id="inputAdvisorSpeech" rows="8" class="w-full px-4 py-3 rounded-2xl bg-slate-50 border border-slate-200 text-sm text-slate-800 focus:outline-none focus:border-indigo-600 focus:bg-white font-serif leading-relaxed"></textarea>
+          </div>
+
+          <div class="pt-4 border-t border-slate-100 flex flex-wrap items-center justify-between gap-3">
+            <a href="advisor-message" target="_blank" class="px-4 py-2.5 rounded-xl bg-indigo-50 hover:bg-indigo-100 text-indigo-800 font-bold text-xs transition-all inline-flex items-center gap-1.5">
+              <span>শিক্ষা উপদেষ্টার পেজ প্রিভিউ দেখুন ↗</span>
+            </a>
+            <button type="button" onclick="document.getElementById('saveAllChangesBtn').click()" class="px-6 py-3 rounded-2xl bg-indigo-700 hover:bg-indigo-800 text-white font-black text-xs shadow-md transition-all flex items-center gap-2">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+              <span>নেতৃত্ব ও উপদেষ্টার তথ্য সেভ করুন</span>
+            </button>
           </div>
         </div>
 
@@ -3386,7 +3396,7 @@
   </div>
 
   <!-- Global Component Loader & Scripts -->
-  <script src="js/site-data.js?v=2028s48"></script>
+  <script src="js/site-data.js?v=2028s50"></script>
   <script src="js/admin-page-images.js?v=2028s45"></script>
   <script>
     function setVal(id, val) {
@@ -3476,7 +3486,7 @@
         'tab-hero': { title: 'হিরো সেকশন কনটেন্ট ও ট্যাগলাইন', breadcrumb: 'হিরো সেকশন' },
         'tab-gallery': { title: 'ক্যাম্পাস চিত্রশালা ও ছবি পরিচালনা', breadcrumb: 'ক্যাম্পাস চিত্রশালা' },
         'tab-contact': { title: 'ক্যাম্পাস যোগাযোগ ও সোশ্যাল লিংক', breadcrumb: 'যোগাযোগ ও সোশ্যাল' },
-        'tab-leadership': { title: 'নেতৃত্ব ও দিকনির্দেশনামূলক বাণী (সভাপতি ও অধ্যক্ষ)', breadcrumb: 'নেতৃত্ব ও বাণী' },
+        'tab-leadership': { title: 'নেতৃত্ব ও দিকনির্দেশনামূলক বাণী (সভাপতি, অধ্যক্ষ ও শিক্ষা উপদেষ্টা)', breadcrumb: 'নেতৃত্ব ও বাণী' },
         'tab-pillars': { title: 'কোয়ালিটি এডুকেশনের ১০টি অনন্য স্তম্ভ ব্যবস্থাপনা', breadcrumb: '১০টি অনন্য স্তম্ভ' },
         'tab-video': { title: 'অধ্যক্ষের ভিডিও বার্তা ও শিক্ষাদর্শন ব্যবস্থাপনা', breadcrumb: 'ভিডিও বার্তা' },
         'tab-faculty': { title: 'শিক্ষক প্যানেল, কো-অর্ডিনেটর ও উপদেষ্টা ব্যবস্থাপনা', breadcrumb: 'শিক্ষক প্যানেল' },
@@ -5715,8 +5725,9 @@
             if (inSp) inSp.value = p.speech || '';
           }
 
-          if (data.leadership.advisor) {
-            const a = data.leadership.advisor;
+          const defAdvisor = (window.DEFAULT_SITE_DATA && window.DEFAULT_SITE_DATA.leadership && window.DEFAULT_SITE_DATA.leadership.advisor) || {};
+          const a = data.leadership.advisor || defAdvisor;
+          if (a) {
             const inName = document.getElementById('inputAdvisorName');
             const inDeg = document.getElementById('inputAdvisorDegrees');
             const inDes = document.getElementById('inputAdvisorDesignation');
@@ -5726,17 +5737,18 @@
             const inQ = document.getElementById('inputAdvisorQuote');
             const inSp = document.getElementById('inputAdvisorSpeech');
 
-            if (inName) inName.value = a.name || '';
-            if (inDeg) inDeg.value = a.degrees || '';
-            if (inDes) inDes.value = a.designation || '';
+            if (inName) inName.value = a.name || defAdvisor.name || '';
+            if (inDeg) inDeg.value = a.degrees || defAdvisor.degrees || '';
+            if (inDes) inDes.value = a.designation || defAdvisor.designation || '';
+            const advImgVal = a.imageUrl || defAdvisor.imageUrl || '';
             if (inImg) {
-              inImg.value = a.imageUrl || '';
+              inImg.value = advImgVal;
               inImg.oninput = () => { if (preImg) preImg.src = inImg.value; };
             }
-            if (preImg) preImg.src = a.imageUrl || '';
-            if (inSub) inSub.value = a.bioSubtitle || '';
-            if (inQ) inQ.value = a.quote || '';
-            if (inSp) inSp.value = a.speech || '';
+            if (preImg) preImg.src = advImgVal;
+            if (inSub) inSub.value = a.bioSubtitle || defAdvisor.bioSubtitle || '';
+            if (inQ) inQ.value = a.quote || defAdvisor.quote || '';
+            if (inSp) inSp.value = a.speech || defAdvisor.speech || '';
           }
         }
       }
